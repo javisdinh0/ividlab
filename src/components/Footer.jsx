@@ -33,6 +33,13 @@ export default function Footer({ t }) {
         }}>
           {t?.footer?.rights || '© 2026 iViDLab. All rights reserved.'}
         </p>
+        <a href="/privacy/" style={{
+          fontFamily: 'var(--font-mono)',
+          fontSize: '0.8rem',
+          color: 'var(--text-muted)'
+        }}>
+          {t?.footer?.privacy || 'Privacy policy'}
+        </a>
       </div>
     </footer>
   );

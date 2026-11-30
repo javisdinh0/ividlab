@@ -106,7 +106,8 @@ export const translations = {
       content_2: 'Nhóm hoạt động phi lợi nhuận phục vụ cộng đồng trên cơ sở tuân thủ tuyệt đối quy định và luật pháp về sở hữu trí tuệ và bản quyền.'
     },
     footer: {
-      rights: '© 2026 iViDLab. All rights reserved.'
+      rights: '© 2026 iViDLab. All rights reserved.',
+      privacy: 'Chính sách bảo mật'
     }
   },
   en: {
@@ -216,7 +217,8 @@ export const translations = {
       content_2: 'Our team operates on a non-profit basis serving the engineering community, strictly complying with intellectual property and copyright laws.'
     },
     footer: {
-      rights: '© 2026 iViDLab. All rights reserved.'
+      rights: '© 2026 iViDLab. All rights reserved.',
+      privacy: 'Privacy policy'
     }
   }
 };
