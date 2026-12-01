@@ -22,7 +22,8 @@ const PRODUCTS = [
   { key: 'bolt', label: 'Bolt Quick Dim V2', cover: '/tekla/component/img/bolt-quick-dim-v2-drawing.webp', intro: '/tekla/component/bolt-quick-dim.html', license: 'free' },
   { key: 'stay', label: 'Stay Hole', cover: '/tekla/component/img/stay-hole-icon.png', intro: '/tekla/component/stay-hole.html', license: 'free' },
   { key: 'shear', label: 'Shear (CC1)', cover: '/tekla/component/img/shear-cc1-icon.webp', intro: '/tekla/component/shear-cc1.html', license: 'trial' },
-  { key: 'bracket', label: 'PEB Bracket', cover: '/tekla/component/img/peb-bracket-icon.webp', intro: '/tekla/component/peb-bracket.html', license: 'trial' }
+  { key: 'bracket', label: 'PEB Bracket', cover: '/tekla/component/img/peb-bracket-icon.webp', intro: '/tekla/component/peb-bracket.html', license: 'trial' },
+  { key: 'xbrace', label: 'X Brace Stiff to Stiff (CC5)', cover: '/tekla/component/img/x-brace-cc5-cover.png', intro: '/tekla/component/x-brace-stiff-to-stiff.html', license: 'free' }
 ];
 const NS = 'teklacomponent';
 

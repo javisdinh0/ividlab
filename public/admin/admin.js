@@ -160,6 +160,7 @@ const DOWNLOAD_MANIFESTS = [
   { url: '/tekla/component/downloads-stay-hole.json', product: 'Stay Hole' },
   { url: '/tekla/component/downloads-shear-cc1.json', product: 'Shear (CC1)' },
   { url: '/tekla/component/downloads-peb-bracket.json', product: 'PEB Bracket' },
+  { url: '/tekla/component/downloads-x-brace-stiff.json', product: 'X Brace Stiff to Stiff' },
   { url: '/autocad/downloads-xbc.json', product: 'XBC Explode Clipped Block' }
 ];
 
