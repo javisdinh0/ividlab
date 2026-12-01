@@ -9,7 +9,7 @@
  */
 (function () {
   var CLIENT = 'ca-pub-1234924381658348';
-  var SLOT = ''; // mã đơn vị quảng cáo "Trong bài viết" (data-ad-slot); để trống = tắt
+  var SLOT = '7904026005'; // đơn vị "Trong bài viết" (tên "as" trong AdSense); để trống = tắt
 
   if (!SLOT || !document.querySelector('script[src*="adsbygoogle.js"]')) return;
 
