@@ -1,16 +1,16 @@
 {
-  "version": "1.52",
-  "released": "2026-11-16",
+  "version": "1.55P",
+  "released": "2026-12-01",
   "baseUrl": "/fordownload/tekla-component/",
   "title": {
-    "vi": "Tải 2V Cross Anti-Sag Roof",
-    "en": "Download 2V Cross Anti-Sag Roof"
+    "vi": "Tải 2V Purlin Bracing (CC4)",
+    "en": "Download 2V Purlin Bracing (CC4)"
   },
   "packages": {
     "2v-cross": {
-      "file": "iVidLab.AntiSag2VCross_1.52P.tsep",
-      "size": "154 KB",
-      "bytes": 157368,
+      "file": "iVidLab.AntiSag2VCross_1.55P.tsep",
+      "size": "162 KB",
+      "bytes": 166263,
       "range": "2016+"
     }
   },
@@ -81,10 +81,14 @@
   ],
   "notes": {
     "vi": [
+      "1.55P: tên mới 2V Purlin Bracing (CC4), thêm tab About và License; cần license miễn phí 180 ngày qua email.",
+      "Máy đang cài 1.52 trở về trước: gỡ gói cũ \"iVidLab 2V Cross Anti-Sag Roof\" trước khi cài.",
       "Site weld: thanh giằng và klip nhận assembly riêng để gửi ra công trường.",
       "Klip flip: lật đối xứng klip xen kẽ giữa các khoang xà gồ."
     ],
     "en": [
+      "1.55P: new name 2V Purlin Bracing (CC4), adds About and License tabs; needs a free 180-day license by email.",
+      "If 1.52 or older is installed: uninstall the old \"iVidLab 2V Cross Anti-Sag Roof\" package first.",
       "Site weld: braces and clips get separate assemblies to ship to site.",
       "Klip flip: clips are mirrored alternately between purlin bays."
     ]
