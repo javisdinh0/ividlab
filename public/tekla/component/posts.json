@@ -1,5 +1,24 @@
 [
   {
+    "id": "x-brace-stiff-to-stiff",
+    "link": "/tekla/component/x-brace-stiff-to-stiff.html",
+    "product": "X Brace Stiff to Stiff (CC5)",
+    "title": {
+      "vi": "X Brace Stiff to Stiff (CC5) — Giằng chữ X nối sườn hai dầm song song, có bản đệm và bu-lông giữa",
+      "en": "X Brace Stiff to Stiff (CC5) — X-bracing between the stiffeners of two parallel beams, with a filler plate and a middle bolt"
+    },
+    "description": {
+      "vi": "Chọn hai sườn là có giằng chữ X thép góc hoặc thép dẹt, bản đệm, bu-lông đầu thanh và bu-lông giữa; tự dựng lại khi sửa dầm hay sườn. Miễn phí 180 ngày qua email.",
+      "en": "Pick two stiffeners to get an angle or flat-bar X-brace with filler plate, end bolts and a middle bolt; it rebuilds when the beams or stiffeners change. Free 180-day activation by email."
+    },
+    "tag": {
+      "vi": "Giới thiệu",
+      "en": "Introduction"
+    },
+    "date": "2026-12-01",
+    "cover": "/tekla/component/img/x-brace-cc5-cover.png"
+  },
+  {
     "id": "cap-nhat-2v-purlin-bracing-cc4-1-55",
     "link": "/tekla/component/cap-nhat-2v-purlin-bracing-cc4-1-55.html",
     "product": "2V Purlin Bracing (CC4)",

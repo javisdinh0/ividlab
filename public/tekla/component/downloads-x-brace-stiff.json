@@ -1,0 +1,94 @@
+{
+  "version": "1.03P",
+  "released": "2026-12-01",
+  "baseUrl": "/fordownload/tekla-component/",
+  "title": {
+    "vi": "Tải X Brace Stiff to Stiff (CC5)",
+    "en": "Download X Brace Stiff to Stiff (CC5)"
+  },
+  "packages": {
+    "xbrace": {
+      "file": "iVidLab.XBraceStiffToStiff_1.03P.tsep",
+      "size": "150 KB",
+      "bytes": 153676,
+      "range": "2016+"
+    }
+  },
+  "tekla": [
+    {
+      "value": "2026",
+      "label": "Tekla Structures 2026",
+      "package": "xbrace"
+    },
+    {
+      "value": "2025",
+      "label": "Tekla Structures 2025",
+      "package": "xbrace"
+    },
+    {
+      "value": "2024",
+      "label": "Tekla Structures 2024",
+      "package": "xbrace"
+    },
+    {
+      "value": "2023",
+      "label": "Tekla Structures 2023",
+      "package": "xbrace"
+    },
+    {
+      "value": "2022",
+      "label": "Tekla Structures 2022",
+      "package": "xbrace"
+    },
+    {
+      "value": "2021",
+      "label": "Tekla Structures 2021",
+      "package": "xbrace"
+    },
+    {
+      "value": "2020",
+      "label": "Tekla Structures 2020",
+      "package": "xbrace"
+    },
+    {
+      "value": "2019",
+      "label": "Tekla Structures 2019 / 2019i",
+      "package": "xbrace"
+    },
+    {
+      "value": "2018",
+      "label": "Tekla Structures 2018 / 2018i",
+      "package": "xbrace"
+    },
+    {
+      "value": "2017",
+      "label": "Tekla Structures 2017 / 2017i",
+      "package": "xbrace"
+    },
+    {
+      "value": "2016",
+      "label": "Tekla Structures 2016 / 2016i",
+      "package": "xbrace"
+    },
+    {
+      "value": "2027+",
+      "label": {
+        "vi": "Tekla Structures 2027 trở lên",
+        "en": "Tekla Structures 2027 or newer"
+      },
+      "package": "xbrace"
+    }
+  ],
+  "notes": {
+    "vi": [
+      "Giằng chữ X thép góc / thép dẹt nối sườn hai dầm song song, có bản đệm và bu-lông giữa.",
+      "1.03P: tên mới X Brace Stiff to Stiff (CC5) (tìm bằng 'cc5'); bu-lông giữa và bản đệm đặt đúng tâm vùng giao hai thanh; miễn phí 180 ngày qua email.",
+      "Yêu cầu Tekla 2016 trở lên."
+    ],
+    "en": [
+      "Angle / flat-bar X-bracing between the stiffeners of two parallel beams, with a filler plate and a middle bolt.",
+      "1.03P: new name X Brace Stiff to Stiff (CC5) (search 'cc5'); middle bolt and filler at the centre of the overlap of the two braces; free 180-day activation by email.",
+      "Requires Tekla 2016 or newer."
+    ]
+  }
+}
