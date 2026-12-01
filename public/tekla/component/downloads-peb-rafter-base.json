@@ -1,16 +1,16 @@
 {
-  "version": "2.5",
+  "version": "2.6P",
   "released": "2026-12-01",
   "baseUrl": "/fordownload/tekla-component/",
   "title": {
-    "vi": "Tải PEB Rafter Base",
-    "en": "Download PEB Rafter Base"
+    "vi": "Tải PEB Rafter Base (CC7)",
+    "en": "Download PEB Rafter Base (CC7)"
   },
   "packages": {
     "rafterbase": {
-      "file": "PEBRafterBase_2.5.tsep",
-      "size": "513 KB",
-      "bytes": 524850,
+      "file": "iVidLab.PEBRafterBase_2.6P.tsep",
+      "size": "[CHỜ GÓI 2.6P]",
+      "bytes": 0,
       "range": "2016 – 2026"
     }
   },
@@ -30,13 +30,13 @@
   "notes": {
     "vi": [
       "Gối kèo dốc lên đầu cột bê tông bằng bản mã nằm ngang: cắt đầu kèo, tấm phủ, gân, bu lông neo, bản đệm, cảnh báo bố trí.",
-      "2.5: số phiên bản trùng số hiển thị trong Tekla.",
-      "Một gói cho Tekla 2016 – 2026; dùng chung license PEB 2.0."
+      "2.6: tên mới PEB Rafter Base (CC7) (tìm bằng 'cc7'), nhóm iViDLab; miễn phí 180 ngày qua email; liên kết tạo bằng tên cũ cần chèn lại.",
+      "Một gói cho Tekla 2016 – 2026."
     ],
     "en": [
       "Seats a sloped rafter on a concrete column with a horizontal base plate: end cuts, cover plate, stiffeners, anchor bolts, washer plates, layout warnings.",
-      "2.5: the version number now matches the one Tekla shows.",
-      "One package for Tekla 2016 – 2026; same license as PEB 2.0."
+      "2.6: new name PEB Rafter Base (CC7) (search 'cc7'), iViDLab group; free 180-day activation by email; connections made with the old name must be inserted again.",
+      "One package for Tekla 2016 – 2026."
     ]
   }
 }

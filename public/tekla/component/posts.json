@@ -2,14 +2,14 @@
   {
     "id": "peb-rafter-base",
     "link": "/tekla/component/peb-rafter-base.html",
-    "product": "PEB Rafter Base",
+    "product": "PEB Rafter Base (CC7)",
     "title": {
-      "vi": "PEB Rafter Base — Gối kèo dốc lên đầu cột bê tông bằng bản mã nằm ngang",
-      "en": "PEB Rafter Base — Seat a sloped rafter on a concrete column with a horizontal base plate"
+      "vi": "PEB Rafter Base (CC7) — Gối kèo dốc lên đầu cột bê tông bằng bản mã nằm ngang",
+      "en": "PEB Rafter Base (CC7) — Seat a sloped rafter on a concrete column with a horizontal base plate"
     },
     "description": {
-      "vi": "Chọn kèo PEB và pick một điểm: bản mã nằm ngang, cắt đầu kèo, tấm phủ, gân, bu lông neo và bản đệm được dựng ngay trong Tekla. Tekla 2016 – 2026, dùng chung license PEB 2.0.",
-      "en": "Select a PEB rafter and pick one point: horizontal base plate, end cuts, cover plate, stiffeners, anchor bolts and washer plates are created in Tekla. Tekla 2016 – 2026, same license as PEB 2.0."
+      "vi": "Chọn kèo PEB và pick một điểm: bản mã nằm ngang, cắt đầu kèo, tấm phủ, gân, bu lông neo và bản đệm được dựng ngay trong Tekla. Miễn phí 180 ngày qua email, Tekla 2016 – 2026.",
+      "en": "Select a PEB rafter and pick one point: horizontal base plate, end cuts, cover plate, stiffeners, anchor bolts and washer plates are created in Tekla. Free 180-day activation by email, Tekla 2016 – 2026."
     },
     "tag": {
       "vi": "Giới thiệu",
