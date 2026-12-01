@@ -40,6 +40,8 @@
       return !zone || visible(zone);
     })) return;
     var scope = document.querySelector('article') || document.querySelector('main') || document.body;
+    // Chưa có bề rộng (tab/khung bị thu nhỏ): AdSense sẽ báo "availableWidth=0" — chờ resize rồi đặt.
+    if (scope.getBoundingClientRect().width < 250) return;
     // h2 nội dung: nằm trong (hoặc chính là) phần tử có data-lang; bỏ h2 trung tính như "Tải về".
     var heads = [].filter.call(scope.querySelectorAll('h2'), function (h) {
       return visible(h) && h.closest('[data-lang]');
@@ -54,17 +56,19 @@
       while (at.previousElementSibling && at.previousElementSibling.tagName === 'H2' &&
              !visible(at.previousElementSibling)) at = at.previousElementSibling;
       at.parentNode.insertBefore(adUnit(), at);
-      (window.adsbygoogle = window.adsbygoogle || []).push({});
+      try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) { /* lỗi AdSense không chặn ô kế tiếp */ }
     });
   }
 
-  place();
   var pending = false;
-  var watch = new MutationObserver(function () {
+  var later = function () {
     if (pending) return;
     pending = true;
     requestAnimationFrame(function () { pending = false; place(); });
-  });
+  };
+  place();
+  window.addEventListener('resize', later);
+  var watch = new MutationObserver(later);
   watch.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
   watch.observe(document.body, { attributes: true, attributeFilter: ['class'] });
 })();
