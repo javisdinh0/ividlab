@@ -14,7 +14,7 @@ const COUNT = 6;
 // Thẻ công cụ (Tekla App & Component). `product` khớp tên sản phẩm mà /admin/ gom lượt tải theo (DOWNLOAD_MANIFESTS).
 const TOOLS = [
   { id: 'peb', name: 'PEB Member', product: 'PEB Member', icon: '/tekla/peb-member/img/01-tong-quan.webp', link: '/tekla/peb-member/gioi-thieu-peb-member.html' },
-  { id: '2v', name: '2V Cross', product: '2V Cross Anti-Sag', icon: '/tekla/component/img/2v-cross-cover.webp', link: '/tekla/component/anti-sag-2v-cross.html' },
+  { id: '2v', name: '2V Purlin Bracing (CC4)', product: '2V Cross Anti-Sag', icon: '/tekla/component/img/2v-cross-cover.webp', link: '/tekla/component/anti-sag-2v-cross.html' },
   { id: 'tube', name: 'Tube Round Connect', product: 'Tube Round Connect', icon: '/tekla/component/img/tube-round-connect-1-12.webp', link: '/tekla/component/tube-round-connect.html' },
   { id: 'bolt', name: 'Bolt Quick Dim V2', product: 'Bolt Quick Dim', icon: '/tekla/component/img/bolt-quick-dim-v2-drawing.webp', link: '/tekla/component/bolt-quick-dim.html' },
   { id: 'stay', name: 'Stay Hole', product: 'Stay Hole', icon: '/tekla/component/img/stay-hole-icon.png', link: '/tekla/component/stay-hole.html' },

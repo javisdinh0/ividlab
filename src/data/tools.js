@@ -19,8 +19,8 @@ export const toolsData = [
   {
     id: 'anti-sag-2v-cross-tekla',
     title: {
-      vi: '2V Cross Anti-Sag Roof - Giằng Chéo Xà Gồ Cho Tekla',
-      en: '2V Cross Anti-Sag Roof - X Bracing for Purlins in Tekla'
+      vi: '2V Purlin Bracing (CC4) - Giằng Chéo Xà Gồ Cho Tekla',
+      en: '2V Purlin Bracing (CC4) - X Bracing for Purlins in Tekla'
     },
     category: 'Tekla Plugin',
     tag: 'Tekla Component',

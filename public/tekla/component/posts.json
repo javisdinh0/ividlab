@@ -1,5 +1,24 @@
 [
   {
+    "id": "cap-nhat-2v-purlin-bracing-cc4-1-55",
+    "link": "/tekla/component/cap-nhat-2v-purlin-bracing-cc4-1-55.html",
+    "product": "2V Purlin Bracing (CC4)",
+    "title": {
+      "vi": "2V Purlin Bracing (CC4) 1.55 — Tên mới cho 2V Cross Anti-Sag Roof, thêm tab About và License",
+      "en": "2V Purlin Bracing (CC4) 1.55 — New name for 2V Cross Anti-Sag Roof, with About and License tabs"
+    },
+    "description": {
+      "vi": "Từ 1.55 component cần license miễn phí 180 ngày qua email; hình học không đổi. Phải gỡ gói cũ \"iVidLab 2V Cross Anti-Sag Roof\" trước khi cài.",
+      "en": "From 1.55 the component needs a free 180-day license by email; the geometry is unchanged. Uninstall the old \"iVidLab 2V Cross Anti-Sag Roof\" package first."
+    },
+    "tag": {
+      "vi": "Cập nhật",
+      "en": "Release"
+    },
+    "date": "2026-12-01",
+    "cover": "/tekla/component/img/2v-cross-cover.webp"
+  },
+  {
     "id": "cap-nhat-peb-bracket-cc3-1-60",
     "link": "/tekla/component/cap-nhat-peb-bracket-cc3-1-60.html",
     "product": "PEB Bracket (CC3)",
@@ -40,7 +59,7 @@
   {
     "id": "cap-nhat-2v-cross-1-52",
     "link": "/tekla/component/cap-nhat-2v-cross-1-52.html",
-    "product": "2V Cross",
+    "product": "2V Purlin Bracing (CC4)",
     "title": {
       "vi": "2V Cross Anti-Sag Roof 1.52 — Site weld và Klip flip",
       "en": "2V Cross Anti-Sag Roof 1.52 — Site weld and Klip flip"
@@ -210,7 +229,7 @@
   {
     "id": "cap-nhat-2v-cross-1-44",
     "link": "/tekla/component/cap-nhat-2v-cross-1-44.html",
-    "product": "2V Cross",
+    "product": "2V Purlin Bracing (CC4)",
     "title": {
       "vi": "2V Cross Anti-Sag Roof 1.44 — có gì mới",
       "en": "2V Cross Anti-Sag Roof 1.44 — what's new"
@@ -229,7 +248,7 @@
   {
     "id": "cap-nhat-2v-cross-1-39",
     "link": "/tekla/component/cap-nhat-2v-cross-1-39.html",
-    "product": "2V Cross",
+    "product": "2V Purlin Bracing (CC4)",
     "title": {
       "vi": "2V Cross Anti-Sag Roof 1.39 — có gì mới",
       "en": "2V Cross Anti-Sag Roof 1.39 — what's new"
@@ -338,7 +357,7 @@
     },
     "date": "2026-10-04",
     "cover": "/tekla/component/img/2v-cross-cover.webp",
-    "product": "2V Cross"
+    "product": "2V Purlin Bracing (CC4)"
   },
   {
     "id": "anti-sag-2v-cross",
@@ -358,6 +377,6 @@
     "date": "2026-10-03",
     "cover": "/tekla/component/img/2v-cross-cover.webp",
     "featured": true,
-    "product": "2V Cross"
+    "product": "2V Purlin Bracing (CC4)"
   }
 ]
