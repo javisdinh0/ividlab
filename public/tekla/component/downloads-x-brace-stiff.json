@@ -14,6 +14,7 @@
       "range": "2016+"
     }
   },
+  "trialMail": { "to": "ividlab.com@gmail.com", "tag": "CC5", "days": 180, "product": "X Brace Stiff to Stiff (CC5)", "free": true },
   "tekla": [
     {
       "value": "2026",

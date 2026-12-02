@@ -3,8 +3,9 @@
  *  - công tắc Sáng/Tối và nút VN/EN (dùng chung key localStorage với SPA),
  *  - ảnh minh hoạ: phóng to khi bấm; ảnh chưa có thì hiện chỗ trống trên máy dev, ẩn trên site thật,
  *  - hộp Tải về: combobox phiên bản Tekla -> đúng gói .tsep (đọc downloads.json),
- *  - khối Dùng thử qua email (downloads-*.json có "trialMail"): tự hiện dưới hộp Tải về, soạn sẵn thư có
- *    Product Key gửi iViDLab; bot MailBot (repo A-Soft License) trả lời bằng Active Key,
+ *  - khối Dùng thử / Kích hoạt miễn phí qua email (downloads-*.json có "trialMail"; "free": true = sản phẩm
+ *    miễn phí): tự hiện dưới hộp Tải về, soạn sẵn thư có Product Key gửi iViDLab; bot MailBot (repo A-Soft License)
+ *    trả lời bằng Active Key,
  *  - mục "Bài viết khác trong chuyên mục" (đọc posts.json).
  * Theme/ngôn ngữ ban đầu do đoạn script nhỏ trong <head> đặt sẵn để trang không bị nháy.
  */
@@ -72,6 +73,11 @@
       mailBack: 'Sửa Product Key',
       mailSubject: '{product} trial {tag}',
       mailBody: 'Xin key dùng thử {product} / {product} trial request\r\n\r\nProduct Key: {key}\r\n\r\n(Thư được đọc tự động — vui lòng giữ nguyên dòng Product Key.)',
+      // Sản phẩm miễn phí ("free": true trong trialMail): thay các chuỗi "dùng thử" ở trên.
+      mailTitleFree: 'Kích hoạt miễn phí {days} ngày qua email',
+      mailNoteFree: 'Mỗi key dùng được {days} ngày; khi còn 7 ngày trở xuống, gửi lại Product Key để nhận key mới (miễn phí). Key gửi về đúng địa chỉ bạn dùng để gửi thư. Sau 15 phút chưa thấy thư trả lời: xem thư mục Spam, hoặc báo trong nhóm Zalo người dùng.',
+      mailSubjectFree: '{product} activation',
+      mailBodyFree: 'Xin key kích hoạt {product} / {product} activation request\r\n\r\nProduct Key: {key}\r\n\r\n(Thư được đọc tự động — vui lòng giữ nguyên dòng Product Key.)',
       copied: '✔ Đã chép'
     },
     en: {
@@ -128,6 +134,10 @@
       mailBack: 'Edit Product Key',
       mailSubject: '{product} trial {tag}',
       mailBody: 'Xin key dùng thử {product} / {product} trial request\r\n\r\nProduct Key: {key}\r\n\r\n(Thư được đọc tự động — vui lòng giữ nguyên dòng Product Key.)',
+      mailTitleFree: 'Free {days}-day activation by email',
+      mailNoteFree: 'Each key lasts {days} days; when 7 days or less are left, send your Product Key again for a new key (free). The key is sent to the address you email from. No reply after 15 minutes? Check your Spam folder, or ask in the Zalo user group.',
+      mailSubjectFree: '{product} activation',
+      mailBodyFree: 'Xin key kích hoạt {product} / {product} activation request\r\n\r\nProduct Key: {key}\r\n\r\n(Thư được đọc tự động — vui lòng giữ nguyên dòng Product Key.)',
       copied: '✔ Copied'
     }
   };
@@ -369,7 +379,9 @@
   }
 
   /* ---------- Dùng thử qua email ("trialMail" trong downloads-*.json) ----------
-   * { "to": hộp thư nhận, "tag": tag Product Key (vd SH1), "days": số ngày, "product": tên hiển thị }.
+   * { "to": hộp thư nhận, "tag": tag Product Key (vd SH1), "days": số ngày, "product": tên hiển thị,
+   *   "free": true nếu sản phẩm miễn phí — đổi tiêu đề, ghi chú và thư soạn sẵn từ "dùng thử" sang "kích hoạt miễn phí" }.
+   * MailBot tìm Product Key ở bất kỳ đâu trong tiêu đề + nội dung thư, nên chữ quanh dòng Product Key đổi được.
    * Trang chỉ kiểm định dạng + checksum để bắt lỗi chép thiếu sớm; cấp hay không do máy chủ quyết định
    * (A-Soft License: POST /api/keygen/trial-mail, bot MailBot đọc hộp thư và trả lời). */
   async function keyChecksum(fp) {
@@ -392,10 +404,11 @@
 
   function mailTrialCard(cfg, index, state, rerender) {
     const vars = { product: cfg.product, tag: cfg.tag, days: cfg.days, to: cfg.to };
+    const free = (key) => (cfg.free ? `${key}Free` : key);
     const head = h('div', { class: 'activate-card__head' },
       h('div', { class: 'activate-card__icon', 'aria-hidden': 'true', text: '✉️' }),
       h('div', {},
-        h('h3', { class: 'activate-card__title', text: t('mailTitle', vars) }),
+        h('h3', { class: 'activate-card__title', text: t(free('mailTitle'), vars) }),
         h('p', { text: t('mailIntro', vars) })));
 
     const copyButton = (label, value) => {
@@ -410,8 +423,8 @@
 
     let body;
     if (state.ready) {
-      const subject = t('mailSubject', vars);
-      const text = t('mailBody', { ...vars, key: state.ready });
+      const subject = t(free('mailSubject'), vars);
+      const text = t(free('mailBody'), { ...vars, key: state.ready });
       const enc = encodeURIComponent;
       const links = [
         [t('mailApp'), `mailto:${cfg.to}?subject=${enc(subject)}&body=${enc(text)}`],
@@ -435,7 +448,7 @@
         h('p', { class: 'activate-note', text: t('mailManual', vars) }),
         output,
         h('div', { class: 'activate-actions' }, copyButton('mailCopyAddr', cfg.to), copyButton('mailCopyBody', text), back),
-        h('p', { class: 'activate-note', text: t('mailNote') }));
+        h('p', { class: 'activate-note', text: t(free('mailNote'), vars) }));
     } else {
       const keyId = `mail-trial-key-${index}`;
       const input = h('textarea', { id: keyId, rows: 2, required: true, spellcheck: 'false', placeholder: t('mailKeyHint', vars) });
