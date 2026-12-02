@@ -1,6 +1,6 @@
 {
-  "version": "2.16P",
-  "released": "2026-11-25",
+  "version": "2.17P",
+  "released": "2026-12-03",
   "baseUrl": "/fordownload/tekla-component/",
   "title": {
     "vi": "Tải iVidLab Shear (CC1)",
@@ -9,9 +9,9 @@
   "packages": {
     "shear": {
       "file": "iVidLab.FloorBeamGusset.tsep",
-      "saveAs": "iVidLab.FloorBeamGusset_2.16P.tsep",
+      "saveAs": "iVidLab.FloorBeamGusset_2.17P.tsep",
       "size": "293 KB",
-      "bytes": 300102,
+      "bytes": 300132,
       "range": "2016+"
     }
   },

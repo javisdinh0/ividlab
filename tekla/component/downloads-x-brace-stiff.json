@@ -1,6 +1,6 @@
 {
-  "version": "1.05P",
-  "released": "2026-12-02",
+  "version": "1.06P",
+  "released": "2026-12-03",
   "baseUrl": "/fordownload/tekla-component/",
   "title": {
     "vi": "Tải X Brace Stiff to Stiff (CC5)",
@@ -8,9 +8,9 @@
   },
   "packages": {
     "xbrace": {
-      "file": "iVidLab.XBraceStiffToStiff_1.05P.tsep",
+      "file": "iVidLab.XBraceStiffToStiff_1.06P.tsep",
       "size": "150 KB",
-      "bytes": 153641,
+      "bytes": 153639,
       "range": "2016+"
     }
   },
@@ -83,6 +83,7 @@
   "notes": {
     "vi": [
       "Giằng chữ X thép góc / thép dẹt nối sườn hai dầm song song, có bản đệm và bu-lông giữa.",
+      "1.06P: component nằm trong nhóm iViDLab của Applications & components.",
       "1.05P: sửa chữ bị đè ở tiêu đề cột Finish (tab Parts) trong Tekla 2017; các tab dùng nền xám như hộp thoại Tekla.",
       "1.04P: sửa lỗi danh mục Applications & components trên Tekla 2017 (hộp lỗi NullReference, danh mục trống) của bản 1.03P.",
       "Từ 1.03P: tên mới X Brace Stiff to Stiff (CC5) (tìm bằng 'cc5'); bu-lông giữa và bản đệm đặt đúng tâm vùng giao hai thanh; miễn phí 180 ngày qua email.",
@@ -90,6 +91,7 @@
     ],
     "en": [
       "Angle / flat-bar X-bracing between the stiffeners of two parallel beams, with a filler plate and a middle bolt.",
+      "1.06P: the component now appears in the iViDLab group of Applications & components.",
       "1.05P: fixes overlapping text in the Finish column header (Parts tab) in Tekla 2017; tabs now use the grey Tekla dialog background.",
       "1.04P: fixes the Applications & components catalog error on Tekla 2017 (NullReference dialog, empty catalog) in 1.03P.",
       "Since 1.03P: new name X Brace Stiff to Stiff (CC5) (search 'cc5'); middle bolt and filler at the centre of the overlap of the two braces; free 180-day activation by email.",
