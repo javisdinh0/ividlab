@@ -1,0 +1,44 @@
+{
+  "version": "2.6P",
+  "released": "2026-12-02",
+  "baseUrl": "/fordownload/tekla-component/",
+  "title": {
+    "vi": "Tải PEB Rafter Base (CC7)",
+    "en": "Download PEB Rafter Base (CC7)"
+  },
+  "packages": {
+    "rafterbase": {
+      "file": "iVidLab.PEBRafterBase_2.6P.tsep",
+      "size": "521 KB",
+      "bytes": 533245,
+      "range": "2016 – 2026"
+    }
+  },
+  "tekla": [
+    { "value": "2026", "label": "Tekla Structures 2026", "package": "rafterbase" },
+    { "value": "2025", "label": "Tekla Structures 2025", "package": "rafterbase" },
+    { "value": "2024", "label": "Tekla Structures 2024", "package": "rafterbase" },
+    { "value": "2023", "label": "Tekla Structures 2023", "package": "rafterbase" },
+    { "value": "2022", "label": "Tekla Structures 2022", "package": "rafterbase" },
+    { "value": "2021", "label": "Tekla Structures 2021", "package": "rafterbase" },
+    { "value": "2020", "label": "Tekla Structures 2020", "package": "rafterbase" },
+    { "value": "2019", "label": "Tekla Structures 2019 / 2019i", "package": "rafterbase" },
+    { "value": "2018", "label": "Tekla Structures 2018 / 2018i", "package": "rafterbase" },
+    { "value": "2017", "label": "Tekla Structures 2017 / 2017i", "package": "rafterbase" },
+    { "value": "2016", "label": "Tekla Structures 2016 / 2016i", "package": "rafterbase" }
+  ],
+  "notes": {
+    "vi": [
+      "Gối kèo dốc lên đầu cột bê tông bằng bản mã nằm ngang: cắt đầu kèo, tấm phủ, gân, bu lông neo, bản đệm, cảnh báo bố trí.",
+      "2.6: tên mới PEB Rafter Base (CC7) (tìm bằng 'cc7'), nhóm iViDLab; miễn phí 180 ngày qua email; liên kết tạo bằng tên cũ cần chèn lại.",
+      "Đã cài bản trước (tên \"PEB Rafter Base\"): gỡ nó trong Tekla Extension Manager trước khi cài gói này.",
+      "Một gói cho Tekla 2016 – 2026."
+    ],
+    "en": [
+      "Seats a sloped rafter on a concrete column with a horizontal base plate: end cuts, cover plate, stiffeners, anchor bolts, washer plates, layout warnings.",
+      "2.6: new name PEB Rafter Base (CC7) (search 'cc7'), iViDLab group; free 180-day activation by email; connections made with the old name must be inserted again.",
+      "If an earlier build (named \"PEB Rafter Base\") is installed, uninstall it in Tekla Extension Manager before installing this package.",
+      "One package for Tekla 2016 – 2026."
+    ]
+  }
+}

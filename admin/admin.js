@@ -161,6 +161,7 @@ const DOWNLOAD_MANIFESTS = [
   { url: '/tekla/component/downloads-shear-cc1.json', product: 'Shear (CC1)' },
   { url: '/tekla/component/downloads-peb-bracket.json', product: 'PEB Bracket' },
   { url: '/tekla/component/downloads-x-brace-stiff.json', product: 'X Brace Stiff to Stiff' },
+  { url: '/tekla/component/downloads-peb-rafter-base.json', product: 'PEB Rafter Base' },
   { url: '/autocad/downloads-xbc.json', product: 'XBC Explode Clipped Block' }
 ];
 
