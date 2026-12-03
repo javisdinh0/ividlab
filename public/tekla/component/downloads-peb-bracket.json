@@ -1,6 +1,6 @@
 {
-  "version": "1.67P",
-  "released": "2026-11-28",
+  "version": "1.68P",
+  "released": "2026-12-03",
   "baseUrl": "/fordownload/tekla-component/",
   "title": {
     "vi": "Tải iVidLab PEB Bracket (CC3)",
@@ -8,9 +8,9 @@
   },
   "packages": {
     "bracket": {
-      "file": "iVidLab.PEBBracket_1.67P.tsep",
-      "size": "533 KB",
-      "bytes": 545813,
+      "file": "iVidLab.PEBBracket_1.68P.tsep",
+      "size": "538 KB",
+      "bytes": 550878,
       "range": "2016+"
     }
   },

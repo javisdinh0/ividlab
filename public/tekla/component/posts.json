@@ -61,18 +61,18 @@
     "link": "/tekla/component/cap-nhat-peb-bracket-cc3-1-60.html",
     "product": "PEB Bracket (CC3)",
     "title": {
-      "vi": "PEB Bracket (CC3) 1.67P — Sửa lỗi không nhận liên kết khi có End Plate to Flange cắt cánh cột chính",
-      "en": "PEB Bracket (CC3) 1.67P — Fix: connection not applied when an End Plate to Flange cuts the main column flange"
+      "vi": "PEB Bracket (CC3) 1.68P — Dầm vào bụng cột nhận liên kết khi End Plate to Flange cắt cả hai cánh cột",
+      "en": "PEB Bracket (CC3) 1.68P — Beam into the column web when an End Plate to Flange cuts both column flanges"
     },
     "description": {
-      "vi": "CC3 đo được cột khi cánh cột bị cắt ở liên kết End Plate to Flange; thêm offset cánh bracket trên/dưới riêng và bật tắt chamfer bụng từng phía.",
-      "en": "CC3 now measures the column when its flange is cut by an End Plate to Flange connection; plus separate top/bottom bracket-flange offsets and per-side web chamfer."
+      "vi": "CC3 tạo được liên kết khi cả hai cánh cột bị cắt ở liên kết End Plate to Flange; cánh bracket dừng ở gân có sẵn, không tạo gân trùng.",
+      "en": "CC3 now creates the connection when an End Plate to Flange cuts both column flanges; the bracket flange stops at the existing stiffener, with no duplicate."
     },
     "tag": {
       "vi": "Cập nhật",
       "en": "Release"
     },
-    "date": "2026-11-27",
+    "date": "2026-12-03",
     "cover": "/tekla/component/img/peb-bracket-icon.webp"
   },
   {
