@@ -5,6 +5,13 @@
     <!-- Áp theme/ngôn ngữ đã lưu trước khi vẽ trang, tránh nháy nền sáng khi đang dùng dark mode -->
     <script>
       try {
+        // ?lang=en|vi (link trong thư MailBot): ghi nhớ như nút chuyển ngôn ngữ rồi bỏ khỏi URL; App.jsx đọc lại từ localStorage.
+        var q = /[?&]lang=(en|vi)(?:&|$)/.exec(location.search);
+        if (q) {
+          var u = new URL(location.href); u.searchParams.delete('lang');
+          history.replaceState(history.state, '', u.pathname + u.search + u.hash);
+          localStorage.setItem('ividlab-lang', q[1]);
+        }
         var th = localStorage.getItem('ividlab-theme') === 'dark' ? 'dark' : 'light';
         document.documentElement.setAttribute('data-theme', th);
         if (localStorage.getItem('ividlab-lang') === 'en') document.documentElement.lang = 'en';

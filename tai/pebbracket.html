@@ -13,11 +13,18 @@
       var root = document.documentElement;
       try {
         root.setAttribute('data-theme', localStorage.getItem('ividlab-theme') || 'light');
-        if (localStorage.getItem('ividlab-lang') === 'en') root.classList.add('lang-en');
+        // ?lang=en|vi (link trong thư MailBot): ghi nhớ như nút chuyển ngôn ngữ rồi bỏ khỏi URL.
+        var q = /[?&]lang=(en|vi)(?:&|$)/.exec(location.search);
+        if (q) {
+          if (q[1] === 'en') root.classList.add('lang-en');
+          var u = new URL(location.href); u.searchParams.delete('lang');
+          history.replaceState(history.state, '', u.pathname + u.search + u.hash);
+          localStorage.setItem('ividlab-lang', q[1]);
+        } else if (localStorage.getItem('ividlab-lang') === 'en') root.classList.add('lang-en');
       } catch (e) { root.setAttribute('data-theme', 'light'); }
     })();
   </script>
-  <link rel="stylesheet" href="/tekla/peb-member/assets/article.css?v=ff6126e48b" />
+  <link rel="stylesheet" href="/tekla/peb-member/assets/article.css?v=bc538d2e94" />
 </head>
 <body data-slug="pebbracket">
   <header class="site-header">

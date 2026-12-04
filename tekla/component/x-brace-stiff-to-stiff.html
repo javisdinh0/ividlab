@@ -27,15 +27,22 @@
       var root = document.documentElement;
       try {
         root.setAttribute('data-theme', localStorage.getItem('ividlab-theme') || 'light');
-        if (localStorage.getItem('ividlab-lang') === 'en') root.classList.add('lang-en');
+        // ?lang=en|vi (link trong thư MailBot): ghi nhớ như nút chuyển ngôn ngữ rồi bỏ khỏi URL.
+        var q = /[?&]lang=(en|vi)(?:&|$)/.exec(location.search);
+        if (q) {
+          if (q[1] === 'en') root.classList.add('lang-en');
+          var u = new URL(location.href); u.searchParams.delete('lang');
+          history.replaceState(history.state, '', u.pathname + u.search + u.hash);
+          localStorage.setItem('ividlab-lang', q[1]);
+        } else if (localStorage.getItem('ividlab-lang') === 'en') root.classList.add('lang-en');
       } catch (e) {
         root.setAttribute('data-theme', 'light');
       }
     })();
   </script>
-  <link rel="stylesheet" href="/tekla/peb-member/assets/article.css?v=ff6126e48b" />
+  <link rel="stylesheet" href="/tekla/peb-member/assets/article.css?v=bc538d2e94" />
   <script src="/tekla/peb-member/assets/article.js?v=fc8b36f4d7" defer></script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"X Brace Stiff to Stiff (CC5) — Giằng chữ X nối sườn hai dầm song song, có bản đệm và bu-lông giữa","url":"https://ividlab.com/tekla/component/x-brace-stiff-to-stiff.html","description":"X Brace Stiff to Stiff (CC5): chọn hai sườn là có cặp giằng chữ X thép góc hoặc thép dẹt giữa hai dầm song song, kèm bản đệm, bu-lông đầu thanh và bu-lông giữa. Miễn phí 180 ngày, Tekla 2016 trở lên.","image":"https://ividlab.com/tekla/component/img/x-brace-cc5-cover.png","inLanguage":"vi","datePublished":"2026-12-01","dateModified":"2026-12-01","author":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com"},"publisher":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com","logo":{"@type":"ImageObject","url":"https://ividlab.com/logo.svg"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"X Brace Stiff to Stiff (CC5) — Giằng chữ X nối sườn hai dầm song song, có bản đệm và bu-lông giữa","url":"https://ividlab.com/tekla/component/x-brace-stiff-to-stiff.html","description":"X Brace Stiff to Stiff (CC5): chọn hai sườn là có cặp giằng chữ X thép góc hoặc thép dẹt giữa hai dầm song song, kèm bản đệm, bu-lông đầu thanh và bu-lông giữa. Miễn phí 180 ngày, Tekla 2016 trở lên.","image":"https://ividlab.com/tekla/component/img/x-brace-cc5-cover.png","inLanguage":"vi","datePublished":"2026-12-01","dateModified":"2026-12-04","author":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com"},"publisher":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com","logo":{"@type":"ImageObject","url":"https://ividlab.com/logo.svg"}}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"iViDLab","item":"https://ividlab.com/"},{"@type":"ListItem","position":2,"name":"Tekla App & Component","item":"https://ividlab.com/tekla-component/"},{"@type":"ListItem","position":3,"name":"X Brace Stiff to Stiff (CC5) — Giằng chữ X nối sườn hai dầm song song","item":"https://ividlab.com/tekla/component/x-brace-stiff-to-stiff.html"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"X Brace Stiff to Stiff (CC5)","applicationCategory":"DesignApplication","applicationSubCategory":"Tekla Structures plugin","operatingSystem":"Windows","url":"https://ividlab.com/tekla/component/x-brace-stiff-to-stiff.html","description":"Giằng chữ X thép góc hoặc thép dẹt nối sườn hai dầm song song, có bản đệm và bu-lông giữa. Tekla 2016 trở lên.","image":"https://ividlab.com/tekla/component/img/x-brace-cc5-cover.png","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com"}}</script>
 </head>
@@ -72,7 +79,7 @@
           <h1>X Brace Stiff to Stiff (CC5) — Giằng chữ X nối sườn hai dầm song song, có bản đệm và bu-lông giữa</h1>
           <p class="lead">Chọn hai sườn là có ngay cặp giằng chéo chữ X bằng thép góc hoặc thép dẹt giữa hai dầm song song (cấu tạo chống động đất): thanh giằng, bản đệm tại giao điểm, bu-lông đầu thanh và bu-lông giữa đều tự tạo.</p>
           <ul class="meta-row"><li>Phiên bản 1.06P</li><li>Tekla 2016 trở lên</li><li>Miễn phí</li></ul>
-          <div class="cta-row"><a class="btn btn--primary" href="#tai-ve">⬇ Tải X Brace Stiff to Stiff (CC5)</a></div>
+          <div class="cta-row"><a class="btn btn--primary" href="#tai-ve">⬇ Tải X Brace Stiff to Stiff (CC5)</a><a class="btn btn--ghost" href="#lich-su">Lịch sử phiên bản</a></div>
         </header>
 
         <div class="callout">
@@ -178,6 +185,19 @@
         <p>Liên hệ <a href="mailto:ividlab.com@gmail.com">ividlab.com@gmail.com</a> để chuyển license sang máy mới.</p>
         <h3>Gửi lại Product Key nhưng không nhận được key mới?</h3>
         <p>Có thể key hiện tại của bạn còn hơn 7 ngày. Thư trả lời cho biết key còn hạn đến ngày nào và từ ngày nào bạn có thể gửi lại; hãy tiếp tục dùng key đã được cấp.</p>
+        <h2 id="lich-su">8. Lịch sử phiên bản</h2>
+        <p>Mới nhất ở trên. Bài này luôn viết theo bản mới nhất; chi tiết và hình minh hoạ của từng đợt nâng cấp nằm ở bài cập nhật tương ứng.</p>
+        <div class="table-wrap">
+          <table class="version-history">
+            <thead><tr><th>Phiên bản</th><th>Ngày</th><th>Sửa lỗi, nâng cấp</th></tr></thead>
+            <tbody>
+              <tr><td><strong>1.06P</strong></td><td>03/12/2026</td><td>Component nằm trong nhóm iViDLab của Applications &amp; components.</td></tr>
+              <tr><td><strong>1.05P</strong></td><td>02/12/2026</td><td>Sửa chữ bị đè ở tiêu đề cột Finish (tab Parts) trong Tekla 2017; các tab dùng nền xám như hộp thoại Tekla.</td></tr>
+              <tr><td><strong>1.04P</strong></td><td>01/12/2026</td><td>Sửa lỗi danh mục Applications &amp; components trên Tekla 2017 (hộp lỗi NullReference, danh mục trống).</td></tr>
+              <tr><td><strong>1.03P</strong></td><td>01/12/2026</td><td>Bản đầu tiên trên ividlab.com: tên X Brace Stiff to Stiff (CC5), tìm bằng <code>cc5</code>; bu-lông giữa và bản đệm đặt đúng tâm vùng giao hai thanh; miễn phí 180 ngày qua email.</td></tr>
+            </tbody>
+          </table>
+        </div>
       </div>
 
       <div lang="en" data-lang="en">
@@ -186,7 +206,7 @@
           <h1>X Brace Stiff to Stiff (CC5) — X-bracing between the stiffeners of two parallel beams, with a filler plate and a middle bolt</h1>
           <p class="lead">Pick two stiffeners and get an angle or flat-bar X-brace between two parallel beams (seismic detail): braces, filler plate at the crossing, end bolts and the middle bolt are all created for you.</p>
           <ul class="meta-row"><li>Version 1.06P</li><li>Tekla 2016 or newer</li><li>Free</li></ul>
-          <div class="cta-row"><a class="btn btn--primary" href="#tai-ve">⬇ Download X Brace Stiff to Stiff (CC5)</a></div>
+          <div class="cta-row"><a class="btn btn--primary" href="#tai-ve">⬇ Download X Brace Stiff to Stiff (CC5)</a><a class="btn btn--ghost" href="#version-history">Version history</a></div>
         </header>
 
         <div class="callout">
@@ -292,6 +312,19 @@
         <p>Contact <a href="mailto:ividlab.com@gmail.com">ividlab.com@gmail.com</a> to move the license to the new machine.</p>
         <h3>I sent the Product Key again but did not get a new key?</h3>
         <p>Your current key may still have more than 7 days left. The reply tells you until when it is valid and from when you can send again; keep using the key you were issued.</p>
+        <h2 id="version-history">8. Version history</h2>
+        <p>Newest first. This article always describes the latest release; details and pictures of each upgrade are in the matching update article.</p>
+        <div class="table-wrap">
+          <table class="version-history">
+            <thead><tr><th>Version</th><th>Date</th><th>Fixes and upgrades</th></tr></thead>
+            <tbody>
+              <tr><td><strong>1.06P</strong></td><td>3 Dec 2026</td><td>The component now appears in the iViDLab group of Applications &amp; components.</td></tr>
+              <tr><td><strong>1.05P</strong></td><td>2 Dec 2026</td><td>Fixed overlapping text in the Finish column header (Parts tab) in Tekla 2017; tabs use the grey Tekla dialog background.</td></tr>
+              <tr><td><strong>1.04P</strong></td><td>1 Dec 2026</td><td>Fixed the Applications &amp; components catalog on Tekla 2017 (NullReference dialog, empty catalog).</td></tr>
+              <tr><td><strong>1.03P</strong></td><td>1 Dec 2026</td><td>First release on ividlab.com: named X Brace Stiff to Stiff (CC5), found by typing <code>cc5</code>; middle bolt and filler at the centre of the overlap of the two braces; free 180-day activation by email.</td></tr>
+            </tbody>
+          </table>
+        </div>
       </div>
 
       <section aria-labelledby="tai-ve">

@@ -27,13 +27,20 @@
       var root = document.documentElement;
       try {
         root.setAttribute('data-theme', localStorage.getItem('ividlab-theme') || 'light');
-        if (localStorage.getItem('ividlab-lang') === 'en') root.classList.add('lang-en');
+        // ?lang=en|vi (link trong thư MailBot): ghi nhớ như nút chuyển ngôn ngữ rồi bỏ khỏi URL.
+        var q = /[?&]lang=(en|vi)(?:&|$)/.exec(location.search);
+        if (q) {
+          if (q[1] === 'en') root.classList.add('lang-en');
+          var u = new URL(location.href); u.searchParams.delete('lang');
+          history.replaceState(history.state, '', u.pathname + u.search + u.hash);
+          localStorage.setItem('ividlab-lang', q[1]);
+        } else if (localStorage.getItem('ividlab-lang') === 'en') root.classList.add('lang-en');
       } catch (e) {
         root.setAttribute('data-theme', 'light');
       }
     })();
   </script>
-  <link rel="stylesheet" href="/tekla/peb-member/assets/article.css?v=ff6126e48b" />
+  <link rel="stylesheet" href="/tekla/peb-member/assets/article.css?v=bc538d2e94" />
   <script src="/tekla/peb-member/assets/article.js?v=fc8b36f4d7" defer></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Shear (CC1) 2.02 — có gì mới","url":"https://ividlab.com/tekla/component/cap-nhat-shear-cc1-2-02.html","description":"Shear (CC1) 2.02: liên kết dầm vào cột với bản mã, gân và bu-lông; offset chiều cao / chiều dài gân cho cả liên kết dầm-dầm; bản mã chạm sát hai cánh dầm PEB dốc, dầm tổ hợp thay đổi tiết diện; sửa lỗi Copy, Tekla 2022 và bảng Properties.","image":"https://ividlab.com/tekla/component/img/shear-cc1-2-02-peb-doc-3d.png","inLanguage":"vi","datePublished":"2026-11-05","dateModified":"2026-11-05","author":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com"},"publisher":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com","logo":{"@type":"ImageObject","url":"https://ividlab.com/logo.svg"}}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"iViDLab","item":"https://ividlab.com/"},{"@type":"ListItem","position":2,"name":"Tekla App & Component","item":"https://ividlab.com/tekla-component/"},{"@type":"ListItem","position":3,"name":"Shear (CC1) 2.02 — có gì mới","item":"https://ividlab.com/tekla/component/cap-nhat-shear-cc1-2-02.html"}]}</script>
