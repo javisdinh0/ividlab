@@ -1,6 +1,7 @@
 {
   "version": "1.26P",
   "released": "2026-11-15",
+  "guide": "/tekla/component/stay-hole.html",
   "baseUrl": "/fordownload/tekla-component/",
   "title": {
     "vi": "Tải iVidLab Stay Hole (CC2)",

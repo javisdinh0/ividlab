@@ -492,6 +492,8 @@ figure.media figcaption {
 }
 .table-wrap tr:last-child td { border-bottom: 0; }
 .table-wrap td:first-child { white-space: nowrap; }
+/* Bảng "Lịch sử phiên bản" của bài hướng dẫn tổng hợp: cột ngày không xuống dòng */
+.version-history td:nth-child(2) { white-space: nowrap; }
 
 /* Hộp ghi chú */
 .callout {

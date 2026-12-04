@@ -76,6 +76,30 @@ Script trong hộp thư đọc thư và gọi `POST /api/keygen/trial-mail` — 
 License, thư mục `MailBot/`. `days` chỉ để hiển thị; số ngày thật do máy chủ quyết định — đổi thì sửa cả hai.
 **Chỉ bật `trialMail` khi bot đã chạy**, nếu không khách gửi thư mà không ai trả lời.
 
+## Bài hướng dẫn tổng hợp + lịch sử phiên bản (link trong thư cấp key)
+
+Mỗi sản phẩm cấp key qua email có **một bài hướng dẫn tổng hợp, URL cố định** (bài giới thiệu của sản phẩm), ghi
+trong manifest bằng trường `"guide"` (đường dẫn bắt đầu bằng `/`). MailBot (repo A-Soft License, `MailBot/Code.gs`)
+đọc trường này để đặt link trong thư cấp key và nối thêm `?lang=en`; thiếu `guide` thì bot dùng link cố định trong Code.gs.
+
+| Tag | Bài (`guide`) | Manifest |
+|---|---|---|
+| SH1 | `/tekla/component/shear-cc1.html` | `downloads-shear-cc1.json` |
+| CC2 | `/tekla/component/stay-hole.html` | `downloads-stay-hole.json` |
+| CC3 | `/tekla/component/peb-bracket.html` | `downloads-peb-bracket.json` |
+| CC4 | `/tekla/component/anti-sag-2v-cross.html` | `downloads-2v-cross.json` |
+| CC5 | `/tekla/component/x-brace-stiff-to-stiff.html` | `downloads-x-brace-stiff.json` |
+| CC7 | `/tekla/component/peb-rafter-base.html` | `downloads-peb-rafter-base.json` |
+| PT1 | `/tekla/peb-member/gioi-thieu-peb-member.html` | `/tekla/peb-member/downloads.json` |
+
+**Mỗi lần phát hành bản mới:** giữ nguyên `guide`, sửa số phiên bản ở `meta-row` đầu bài và thêm **một dòng lên đầu**
+bảng "Lịch sử phiên bản" của bài đó (mục `#lich-su` bản vi và `#version-history` bản en; cột: phiên bản, ngày,
+sửa lỗi/nâng cấp, link "Bài cập nhật →" nếu có bài `cap-nhat-*`). Đổi tên bài thì đổi cả `guide`.
+
+**`?lang=en` / `?lang=vi`:** mọi trang bài (script đầu trang có `ividlab-lang`) và trang chủ SPA đọc tham số này, ghi vào
+`localStorage['ividlab-lang']` như nút chuyển ngôn ngữ rồi bỏ nó khỏi URL. Trang mới phải chép nguyên script đầu trang
+của một bài có sẵn.
+
 ## Video → GIF
 
 Cần `ffmpeg` trên PATH (`winget install Gyan.FFmpeg`).
@@ -103,7 +127,9 @@ GIF chỉ là file nguồn: `npm run optimize-media` đổi nó thành `.mp4` kh
    - `notes` — mục "Có gì mới" (vi/en);
    - `tekla` — nếu thay đổi phạm vi hỗ trợ (vd. có gói cho Tekla 2025 thì thêm gói vào `packages`
      và trỏ mục `2027+` sang gói đó thay vì `null`).
-4. Kiểm tra hộp Tải về trên `npm run dev`, rồi deploy.
+4. Thêm một dòng lên đầu bảng "Lịch sử phiên bản" của `gioi-thieu-peb-member.html` (vi + en), sửa bản trong `meta-row`
+   (xem mục "Bài hướng dẫn tổng hợp" ở trên).
+5. Kiểm tra hộp Tải về trên `npm run dev`, rồi deploy.
 
 Gói `2020_Under` (bản dùng chung 2017–2020 có Auto-Launcher) cố ý không đưa lên web: mỗi năm 2016–2020
 đã có gói build riêng đúng Tekla Open API của năm đó.

@@ -27,7 +27,14 @@
       var root = document.documentElement;
       try {
         root.setAttribute('data-theme', localStorage.getItem('ividlab-theme') || 'light');
-        if (localStorage.getItem('ividlab-lang') === 'en') root.classList.add('lang-en');
+        // ?lang=en|vi (link trong thư MailBot): ghi nhớ như nút chuyển ngôn ngữ rồi bỏ khỏi URL.
+        var q = /[?&]lang=(en|vi)(?:&|$)/.exec(location.search);
+        if (q) {
+          if (q[1] === 'en') root.classList.add('lang-en');
+          var u = new URL(location.href); u.searchParams.delete('lang');
+          history.replaceState(history.state, '', u.pathname + u.search + u.hash);
+          localStorage.setItem('ividlab-lang', q[1]);
+        } else if (localStorage.getItem('ividlab-lang') === 'en') root.classList.add('lang-en');
       } catch (e) {
         root.setAttribute('data-theme', 'light');
       }
@@ -96,6 +103,7 @@
             <thead><tr><th>Sản phẩm</th><th>Product Key bắt đầu bằng</th><th>Lấy Product Key ở đâu</th><th>Nhận được</th></tr></thead>
             <tbody>
               <tr><td><a href="shear-cc1.html">Shear (CC1)</a></td><td><code>SH1-</code></td><td>Hộp thoại Shear (CC1) › tab <strong>License</strong></td><td>Dùng thử <strong>15 ngày</strong>, mỗi máy một lần</td></tr>
+              <tr><td><a href="peb-bracket.html">PEB Bracket (CC3)</a></td><td><code>CC3-</code></td><td>Hộp thoại PEB Bracket (CC3) › tab <strong>License</strong></td><td>Dùng thử <strong>15 ngày</strong>, mỗi máy một lần</td></tr>
               <tr><td><a href="stay-hole.html">Stay Hole (CC2)</a></td><td><code>CC2-</code></td><td>Hộp thoại Stay Hole (CC2) › tab <strong>License</strong></td><td><strong>Miễn phí</strong>, mỗi key 180 ngày, kích hoạt lại được</td></tr>
               <tr><td><a href="anti-sag-2v-cross.html">2V Purlin Bracing (CC4)</a></td><td><code>CC4-</code></td><td>Thuộc tính 2V Purlin Bracing (CC4) › tab <strong>License</strong> (từ bản 1.55)</td><td><strong>Miễn phí</strong>, mỗi key 180 ngày, kích hoạt lại được</td></tr>
               <tr><td><a href="x-brace-stiff-to-stiff.html">X Brace Stiff to Stiff (CC5)</a></td><td><code>CC5-</code></td><td>Hộp thoại X Brace Stiff to Stiff (CC5) › tab <strong>License</strong></td><td><strong>Miễn phí</strong>, mỗi key 180 ngày, kích hoạt lại được</td></tr>
@@ -169,8 +177,8 @@
             <tbody>
               <tr><td>Thiết bị đã được kích hoạt</td><td>Máy này đã được cấp key và key còn hạn</td><td>Dùng lại Active Key đã nhận lần trước</td></tr>
               <tr><td>Kích hoạt lại từ ngày …</td><td>Stay Hole (CC2), 2V Purlin Bracing (CC4), X Brace Stiff to Stiff (CC5), PEB Rafter Base (CC7), PEB Member: key hiện tại còn hơn 7 ngày</td><td>Tiếp tục dùng key cũ; từ ngày ghi trong thư, gửi lại Product Key để nhận key 180 ngày mới</td></tr>
-              <tr><td>Thời gian dùng thử đã kết thúc</td><td>Shear (CC1): máy này đã dùng hết 15 ngày dùng thử</td><td>Trả lời thư hoặc liên hệ qua nhóm Zalo để mua license</td></tr>
-              <tr><td>Email đã được dùng cho máy khác</td><td>Shear (CC1): địa chỉ này đã xin dùng thử cho một máy khác</td><td>Trả lời thư nếu cần dùng thử thêm máy</td></tr>
+              <tr><td>Thời gian dùng thử đã kết thúc</td><td>Shear (CC1), PEB Bracket (CC3): máy này đã dùng hết 15 ngày dùng thử</td><td>Trả lời thư hoặc liên hệ qua nhóm Zalo để mua license</td></tr>
+              <tr><td>Email đã được dùng cho máy khác</td><td>Shear (CC1), PEB Bracket (CC3): địa chỉ này đã xin dùng thử cho một máy khác</td><td>Trả lời thư nếu cần dùng thử thêm máy</td></tr>
               <tr><td>Product Key không đọc được</td><td>Chuỗi bị thiếu hoặc thừa ký tự khi chép</td><td>Bấm Copy lại trong plugin, dán nguyên chuỗi vào một thư <strong>mới</strong></td></tr>
             </tbody>
           </table>
@@ -219,6 +227,7 @@
             <thead><tr><th>Product</th><th>Product Key starts with</th><th>Where to find it</th><th>You get</th></tr></thead>
             <tbody>
               <tr><td><a href="shear-cc1.html">Shear (CC1)</a></td><td><code>SH1-</code></td><td>Shear (CC1) dialog › <strong>License</strong> tab</td><td>A <strong>15-day</strong> trial, once per computer</td></tr>
+              <tr><td><a href="peb-bracket.html">PEB Bracket (CC3)</a></td><td><code>CC3-</code></td><td>PEB Bracket (CC3) dialog › <strong>License</strong> tab</td><td>A <strong>15-day</strong> trial, once per computer</td></tr>
               <tr><td><a href="stay-hole.html">Stay Hole (CC2)</a></td><td><code>CC2-</code></td><td>Stay Hole (CC2) dialog › <strong>License</strong> tab</td><td><strong>Free</strong>, 180 days per key, renewable</td></tr>
               <tr><td><a href="anti-sag-2v-cross.html">2V Purlin Bracing (CC4)</a></td><td><code>CC4-</code></td><td>2V Purlin Bracing (CC4) properties › <strong>License</strong> tab (from 1.55)</td><td><strong>Free</strong>, 180 days per key, renewable</td></tr>
               <tr><td><a href="x-brace-stiff-to-stiff.html">X Brace Stiff to Stiff (CC5)</a></td><td><code>CC5-</code></td><td>X Brace Stiff to Stiff (CC5) dialog › <strong>License</strong> tab</td><td><strong>Free</strong>, 180 days per key, renewable</td></tr>

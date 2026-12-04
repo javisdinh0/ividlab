@@ -27,7 +27,14 @@
       var root = document.documentElement;
       try {
         root.setAttribute('data-theme', localStorage.getItem('ividlab-theme') || 'light');
-        if (localStorage.getItem('ividlab-lang') === 'en') root.classList.add('lang-en');
+        // ?lang=en|vi (link trong thư MailBot): ghi nhớ như nút chuyển ngôn ngữ rồi bỏ khỏi URL.
+        var q = /[?&]lang=(en|vi)(?:&|$)/.exec(location.search);
+        if (q) {
+          if (q[1] === 'en') root.classList.add('lang-en');
+          var u = new URL(location.href); u.searchParams.delete('lang');
+          history.replaceState(history.state, '', u.pathname + u.search + u.hash);
+          localStorage.setItem('ividlab-lang', q[1]);
+        } else if (localStorage.getItem('ividlab-lang') === 'en') root.classList.add('lang-en');
       } catch (e) {
         root.setAttribute('data-theme', 'light');
       }
@@ -35,7 +42,7 @@
   </script>
   <link rel="stylesheet" href="/tekla/peb-member/assets/article.css" />
   <script src="/tekla/peb-member/assets/article.js" defer></script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"2V Purlin Bracing (CC4) – giằng chéo xà gồ cho Tekla","url":"https://ividlab.com/tekla/component/anti-sag-2v-cross.html","description":"Component Tekla dựng giằng chéo chữ X (hai thanh V thép góc, klip, bu-lông) giữa các xà gồ: chọn xà gồ, chạy một lần. Hỗ trợ Tekla 2016 – 2026, có link tải.","image":"https://ividlab.com/tekla/component/img/2v-cross-cover.png","inLanguage":"vi","datePublished":"2026-10-03","dateModified":"2026-10-04","author":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com"},"publisher":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com","logo":{"@type":"ImageObject","url":"https://ividlab.com/logo.svg"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"2V Purlin Bracing (CC4) – giằng chéo xà gồ cho Tekla","url":"https://ividlab.com/tekla/component/anti-sag-2v-cross.html","description":"Component Tekla dựng giằng chéo chữ X (hai thanh V thép góc, klip, bu-lông) giữa các xà gồ: chọn xà gồ, chạy một lần. Hỗ trợ Tekla 2016 – 2026, có link tải.","image":"https://ividlab.com/tekla/component/img/2v-cross-cover.png","inLanguage":"vi","datePublished":"2026-10-03","dateModified":"2026-12-04","author":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com"},"publisher":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com","logo":{"@type":"ImageObject","url":"https://ividlab.com/logo.svg"}}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"iViDLab","item":"https://ividlab.com/"},{"@type":"ListItem","position":2,"name":"Tekla App & Component","item":"https://ividlab.com/tekla-component/"},{"@type":"ListItem","position":3,"name":"2V Purlin Bracing (CC4) – giằng chéo xà gồ cho Tekla","item":"https://ividlab.com/tekla/component/anti-sag-2v-cross.html"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"2V Purlin Bracing (CC4)","applicationCategory":"DesignApplication","applicationSubCategory":"Tekla Structures plugin","operatingSystem":"Windows","url":"https://ividlab.com/tekla/component/anti-sag-2v-cross.html","description":"Component Tekla dựng giằng chéo chữ X (hai thanh V thép góc, klip, bu-lông) giữa các xà gồ: chọn xà gồ, chạy một lần. Hỗ trợ Tekla 2016 – 2026, có link tải.","image":"https://ividlab.com/tekla/component/img/2v-cross-cover.png","publisher":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com"}}</script>
 </head>
@@ -72,10 +79,11 @@
           <h1>2V Purlin Bracing (CC4) – giằng chéo chữ X giữa các xà gồ</h1>
           <p class="lead">Chọn các xà gồ liên tiếp trên mái, component tự dựng giữa từng cặp xà gồ kề nhau một cụm giằng chữ X: hai thanh V bằng thép góc, klip bắt vào bụng xà gồ và bu-lông. Một gói <code>.tsep</code>, cài được trên Tekla 2016 – 2026.</p>
           <ul class="meta-row">
-            <li>Phiên bản 1.20</li>
-            <li>Cập nhật 03/10/2026</li>
+            <li>Phiên bản 1.55P</li>
+            <li>Cập nhật 04/12/2026</li>
             <li>Tekla Structures 2016 – 2026</li>
           </ul>
+          <div class="cta-row"><a class="btn btn--primary" href="#tai-ve">⬇ Tải 2V Purlin Bracing (CC4)</a><a class="btn btn--ghost" href="#lich-su">Lịch sử phiên bản</a></div>
         </header>
 
         <div class="callout">
@@ -193,6 +201,21 @@
         </div>
         <p>Mọi giá trị đổi được trong dialog và lưu thành bộ cài đặt riêng bằng nút Save / Load của Tekla. Lưu ý: nếu model có file <code>standard</code> riêng trong thư mục <code>attributes</code> thì Tekla nạp file đó trước file của gói.</p>
 
+        <h2 id="lich-su">7. Lịch sử phiên bản</h2>
+        <p>Mới nhất ở trên. Bài này luôn viết theo bản mới nhất; chi tiết và hình minh hoạ của từng đợt nâng cấp nằm ở bài cập nhật tương ứng.</p>
+        <div class="table-wrap">
+          <table class="version-history">
+            <thead><tr><th>Phiên bản</th><th>Ngày</th><th>Sửa lỗi, nâng cấp</th></tr></thead>
+            <tbody>
+              <tr><td><strong>1.55P</strong></td><td>01/12/2026</td><td>Tên mới 2V Purlin Bracing (CC4), thêm tab About và License; cần license miễn phí 180 ngày qua email; hình học không đổi. Phải gỡ gói cũ "iVidLab 2V Cross Anti-Sag Roof" trước khi cài. <a href="cap-nhat-2v-purlin-bracing-cc4-1-55.html">Bài cập nhật →</a></td></tr>
+              <tr><td><strong>1.52P</strong></td><td>16/11/2026</td><td>Site weld: cấp rời thanh giằng và klip ra công trường; Klip flip: lật đối xứng klip xen kẽ giữa các khoang xà gồ; Klip bolt: Bolt hoặc No Bolt. <a href="cap-nhat-2v-cross-1-52.html">Bài cập nhật →</a></td></tr>
+              <tr><td><strong>1.44P</strong></td><td>19/10/2026</td><td>Slots in chính xác theo Klip / Purlin / All trên xà gồ giữa và xà gồ đầu/cuối; lỗ slot không còn nhảy khi đổi tuỳ chọn; Disconnect purlin. <a href="cap-nhat-2v-cross-1-44.html">Bài cập nhật →</a></td></tr>
+              <tr><td><strong>1.39P</strong></td><td>16/10/2026</td><td>Lỗ slot chọn theo Klip / Purlin / All; hàng bu-lông thứ hai ngang thanh giằng (Across row); sửa lỗi Modify. <a href="cap-nhat-2v-cross-1-39.html">Bài cập nhật →</a></td></tr>
+              <tr><td><strong>1.30P</strong></td><td>04/10/2026</td><td>Klip thép góc không đều cạnh; tab V Bolts: bu-lông bắt thanh giằng vào klip thay mối hàn; giằng profile thép hình và xà gồ tường; cảnh báo sớm; sửa lỗi. <a href="cap-nhat-2v-cross-1-30.html">Bài cập nhật →</a></td></tr>
+              <tr><td><strong>1.20</strong></td><td>03/10/2026</td><td>Bản đầu tiên trên ividlab.com, tên 2V Cross Anti-Sag Roof.</td></tr>
+            </tbody>
+          </table>
+        </div>
       </div>
 
       <div lang="en" data-lang="en">
@@ -201,10 +224,11 @@
           <h1>2V Purlin Bracing (CC4) – X bracing between purlins</h1>
           <p class="lead">Pick consecutive purlins on the roof and the component builds an X brace between each pair of adjacent purlins: two angle diagonals, clips fixed to the purlin webs, and bolts. One <code>.tsep</code> package for Tekla 2016 – 2026.</p>
           <ul class="meta-row">
-            <li>Version 1.20</li>
-            <li>Updated 3 Oct 2026</li>
+            <li>Version 1.55P</li>
+            <li>Updated 4 Dec 2026</li>
             <li>Tekla Structures 2016 – 2026</li>
           </ul>
+          <div class="cta-row"><a class="btn btn--primary" href="#tai-ve">⬇ Download 2V Purlin Bracing (CC4)</a><a class="btn btn--ghost" href="#version-history">Version history</a></div>
         </header>
 
         <div class="callout">
@@ -318,6 +342,21 @@
         </div>
         <p>Everything can be changed in the dialog and saved as your own set with Tekla's Save / Load. Note: if the model has its own <code>standard</code> file in its <code>attributes</code> folder, Tekla loads it before the package's file.</p>
 
+        <h2 id="version-history">7. Version history</h2>
+        <p>Newest first. This article always describes the latest release; details and pictures of each upgrade are in the matching update article.</p>
+        <div class="table-wrap">
+          <table class="version-history">
+            <thead><tr><th>Version</th><th>Date</th><th>Fixes and upgrades</th></tr></thead>
+            <tbody>
+              <tr><td><strong>1.55P</strong></td><td>1 Dec 2026</td><td>New name 2V Purlin Bracing (CC4), new About and License tabs; needs a free 180-day license by email; geometry unchanged. Uninstall the old "iVidLab 2V Cross Anti-Sag Roof" package before installing. <a href="cap-nhat-2v-purlin-bracing-cc4-1-55.html">Update article →</a></td></tr>
+              <tr><td><strong>1.52P</strong></td><td>16 Nov 2026</td><td>Site weld: braces and clips shipped separately to site; Klip flip: clips mirrored alternately between purlin bays; Klip bolt: Bolt or No Bolt. <a href="cap-nhat-2v-cross-1-52.html">Update article →</a></td></tr>
+              <tr><td><strong>1.44P</strong></td><td>19 Oct 2026</td><td>Slots in follows Klip / Purlin / All exactly on middle and first/last purlins; slotted holes no longer jump when the option changes; Disconnect purlin. <a href="cap-nhat-2v-cross-1-44.html">Update article →</a></td></tr>
+              <tr><td><strong>1.39P</strong></td><td>16 Oct 2026</td><td>Slotted holes by Klip / Purlin / All; a second bolt row across the brace (Across row); Modify fix. <a href="cap-nhat-2v-cross-1-39.html">Update article →</a></td></tr>
+              <tr><td><strong>1.30P</strong></td><td>4 Oct 2026</td><td>Unequal-leg angle clips; V Bolts tab: bolts instead of welds between brace and clip; section-profile braces and wall purlins; early warnings; bug fixes. <a href="cap-nhat-2v-cross-1-30.html">Update article →</a></td></tr>
+              <tr><td><strong>1.20</strong></td><td>3 Oct 2026</td><td>First release on ividlab.com, named 2V Cross Anti-Sag Roof.</td></tr>
+            </tbody>
+          </table>
+        </div>
       </div>
 
       <section aria-labelledby="tai-ve">

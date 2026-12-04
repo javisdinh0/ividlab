@@ -27,7 +27,14 @@
       var root = document.documentElement;
       try {
         root.setAttribute('data-theme', localStorage.getItem('ividlab-theme') || 'light');
-        if (localStorage.getItem('ividlab-lang') === 'en') root.classList.add('lang-en');
+        // ?lang=en|vi (link trong thư MailBot): ghi nhớ như nút chuyển ngôn ngữ rồi bỏ khỏi URL.
+        var q = /[?&]lang=(en|vi)(?:&|$)/.exec(location.search);
+        if (q) {
+          if (q[1] === 'en') root.classList.add('lang-en');
+          var u = new URL(location.href); u.searchParams.delete('lang');
+          history.replaceState(history.state, '', u.pathname + u.search + u.hash);
+          localStorage.setItem('ividlab-lang', q[1]);
+        } else if (localStorage.getItem('ividlab-lang') === 'en') root.classList.add('lang-en');
       } catch (e) {
         root.setAttribute('data-theme', 'light');
       }
@@ -35,7 +42,7 @@
   </script>
   <link rel="stylesheet" href="/tekla/peb-member/assets/article.css" />
   <script src="/tekla/peb-member/assets/article.js" defer></script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"iVidLab Shear (CC1) — Liên kết dầm sàn vào dầm chính - iViDLab","url":"https://ividlab.com/tekla/component/shear-cc1.html","description":"Shear (CC1): liên kết dầm sàn thép hình hoặc dầm tổ hợp PEB Member vào dầm chính, tự dựng bản mã, bu-lông và cắt cánh trong Tekla Structures. Tekla 2016 trở lên.","image":"https://ividlab.com/tekla/component/img/shear-cc1-icon.png","inLanguage":"vi","datePublished":"2026-11-04","dateModified":"2026-11-04","author":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com"},"publisher":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com","logo":{"@type":"ImageObject","url":"https://ividlab.com/logo.svg"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"iVidLab Shear (CC1) — Liên kết dầm sàn vào dầm chính - iViDLab","url":"https://ividlab.com/tekla/component/shear-cc1.html","description":"Shear (CC1): liên kết dầm sàn thép hình hoặc dầm tổ hợp PEB Member vào dầm chính, tự dựng bản mã, bu-lông và cắt cánh trong Tekla Structures. Tekla 2016 trở lên.","image":"https://ividlab.com/tekla/component/img/shear-cc1-icon.png","inLanguage":"vi","datePublished":"2026-11-04","dateModified":"2026-12-04","author":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com"},"publisher":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com","logo":{"@type":"ImageObject","url":"https://ividlab.com/logo.svg"}}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"iViDLab","item":"https://ividlab.com/"},{"@type":"ListItem","position":2,"name":"Tekla App & Component","item":"https://ividlab.com/tekla-component/"},{"@type":"ListItem","position":3,"name":"iVidLab Shear (CC1) — Liên kết dầm sàn vào dầm chính - iViDLab","item":"https://ividlab.com/tekla/component/shear-cc1.html"}]}</script>
 </head>
 <body>
@@ -70,8 +77,8 @@
           <div class="eyebrow">Tekla Component // Liên kết dầm sàn</div>
           <h1>iVidLab Shear (CC1) — Liên kết dầm sàn vào dầm chính, dựng bản mã và bu-lông trong một lần chọn</h1>
           <p class="lead">Liên kết mới khắc phục các điểm yếu của liên kết Shear trước đây, dùng cho dầm sàn thép hình hoặc thép tổ hợp PEB Member: chọn dầm chính và dầm sàn, bản mã, bu-lông và phần cắt cánh được dựng tự động.</p>
-          <ul class="meta-row"><li>Phiên bản 2.02P</li><li>Tekla 2016 trở lên</li></ul>
-          <div class="cta-row"><a class="btn btn--primary" href="#tai-ve">⬇ Tải Shear (CC1)</a></div>
+          <ul class="meta-row"><li>Phiên bản 2.17P</li><li>Tekla 2016 trở lên</li></ul>
+          <div class="cta-row"><a class="btn btn--primary" href="#tai-ve">⬇ Tải Shear (CC1)</a><a class="btn btn--ghost" href="#lich-su">Lịch sử phiên bản</a></div>
         </header>
 
         <div class="callout">
@@ -177,6 +184,25 @@
         <p>Liên hệ <a href="mailto:ividlab.com@gmail.com">ividlab.com@gmail.com</a> để chuyển license sang máy mới, giữ nguyên ngày hết hạn.</p>
         <h3>Hết hạn dùng thử rồi thì sao?</h3>
         <p>Liên hệ <a href="mailto:ividlab.com@gmail.com">ividlab.com@gmail.com</a> để được tư vấn license thương mại.</p>
+        <h2 id="lich-su">8. Lịch sử phiên bản</h2>
+        <p>Mới nhất ở trên. Bài này luôn viết theo bản mới nhất; chi tiết và hình minh hoạ của từng đợt nâng cấp nằm ở bài cập nhật tương ứng.</p>
+        <div class="table-wrap">
+          <table class="version-history">
+            <thead><tr><th>Phiên bản</th><th>Ngày</th><th>Sửa lỗi, nâng cấp</th></tr></thead>
+            <tbody>
+              <tr><td><strong>2.17P</strong></td><td>03/12/2026</td><td>Component nằm trong nhóm iViDLab của Applications &amp; components.</td></tr>
+              <tr><td><strong>2.16P</strong></td><td>25/11/2026</td><td>Tham số <code>lba</code> nhận giá trị âm; cụm bu-lông định tâm theo bụng dầm tổ hợp có tiết diện thay đổi nhiều lần; cách chọn đối tượng khi sao chép để giữ liên kết. <a href="cap-nhat-shear-cc1-2-16.html">Bài cập nhật →</a></td></tr>
+              <tr><td><strong>2.15P</strong></td><td>15/11/2026</td><td>Tab About và nhật ký chẩn đoán; ô tick lọc làm lại; nhận diện máy ổn định hơn (cài lại Windows vẫn dùng lại Active Key cũ). <a href="cap-nhat-shear-cc1-2-15.html">Bài cập nhật →</a></td></tr>
+              <tr><td><strong>2.14P</strong></td><td>11/11/2026</td><td>Tab Welds gọn hơn: nhãn No không còn đè tiêu đề Size above, bỏ nút Welds… thừa. <a href="cap-nhat-shear-cc1-2-15.html">Bài cập nhật →</a></td></tr>
+              <tr><td><strong>2.13P</strong></td><td>09/11/2026</td><td>Ô Assy Pos/No ở tab Parts cho tấm không hàn; ô Class ở tab General hoạt động lại. <a href="cap-nhat-shear-cc1-2-15.html">Bài cập nhật →</a></td></tr>
+              <tr><td><strong>2.07P</strong></td><td>07/11/2026</td><td>Sườn tăng cứng khít cánh cột vát; dầm PEB nhiều đoạn bụng/cánh không còn bị kéo dài tấm bụng; bản mã bám sát mặt cánh nghiêng của cột vát. <a href="cap-nhat-shear-cc1-2-07.html">Bài cập nhật →</a></td></tr>
+              <tr><td><strong>2.05P</strong></td><td>07/11/2026</td><td>Sửa lỗi Apply trên Tekla 2022 trở lên: giá trị nhập trên hộp thoại không tới được liên kết. Liên kết và file thuộc tính cũ vẫn dùng được. <a href="cap-nhat-shear-cc1-2-07.html">Bài cập nhật →</a></td></tr>
+              <tr><td><strong>2.04P</strong></td><td>06/11/2026</td><td>Tekla 2025/2026: hộp thoại CC1 tự đóng khi thoát Tekla.</td></tr>
+              <tr><td><strong>2.02P</strong></td><td>05/11/2026</td><td>Liên kết dầm vào cột với bản mã, gân và bu-lông; offset chiều cao / chiều dài gân cho liên kết dầm vào dầm; bản mã chạm sát hai cánh dầm PEB dốc và dầm tổ hợp thay đổi tiết diện; sửa lỗi Copy, Tekla 2022 và bảng Properties. <a href="cap-nhat-shear-cc1-2-02.html">Bài cập nhật →</a></td></tr>
+              <tr><td><strong>1.99P</strong></td><td>04/11/2026</td><td>Bản đầu tiên trên ividlab.com: liên kết dầm sàn thép hình hoặc dầm tổ hợp PEB Member vào dầm chính (bản mã, bu-lông, cắt cánh).</td></tr>
+            </tbody>
+          </table>
+        </div>
       </div>
 
       <div data-lang="en">
@@ -184,8 +210,8 @@
           <div class="eyebrow">Tekla Component // Floor beam connection</div>
           <h1>iVidLab Shear (CC1) — Connect floor beams to the main beam, with the gusset and bolts built in one pick</h1>
           <p class="lead">A new connection that fixes the weaknesses of the earlier Shear connection, for floor beams made of rolled sections or built-up PEB Member beams: pick the main beam and the floor beam, and the gusset, bolts and flange cuts are built automatically.</p>
-          <ul class="meta-row"><li>Version 2.02P</li><li>Tekla 2016 or newer</li></ul>
-          <div class="cta-row"><a class="btn btn--primary" href="#tai-ve">⬇ Download Shear (CC1)</a></div>
+          <ul class="meta-row"><li>Version 2.17P</li><li>Tekla 2016 or newer</li></ul>
+          <div class="cta-row"><a class="btn btn--primary" href="#tai-ve">⬇ Download Shear (CC1)</a><a class="btn btn--ghost" href="#version-history">Version history</a></div>
         </header>
 
         <div class="callout">
@@ -291,6 +317,25 @@
         <p>Contact <a href="mailto:ividlab.com@gmail.com">ividlab.com@gmail.com</a> to move the license to the new machine, keeping the same expiry date.</p>
         <h3>What happens when the trial ends?</h3>
         <p>Contact <a href="mailto:ividlab.com@gmail.com">ividlab.com@gmail.com</a> for advice on a commercial license.</p>
+        <h2 id="version-history">8. Version history</h2>
+        <p>Newest first. This article always describes the latest release; details and pictures of each upgrade are in the matching update article.</p>
+        <div class="table-wrap">
+          <table class="version-history">
+            <thead><tr><th>Version</th><th>Date</th><th>Fixes and upgrades</th></tr></thead>
+            <tbody>
+              <tr><td><strong>2.17P</strong></td><td>3 Dec 2026</td><td>The component now appears in the iViDLab group of Applications &amp; components.</td></tr>
+              <tr><td><strong>2.16P</strong></td><td>25 Nov 2026</td><td>The <code>lba</code> parameter accepts negative values; the bolt group is centred on the web of built-up beams with several section changes; how to select objects when copying so the connection is kept. <a href="cap-nhat-shear-cc1-2-16.html">Update article →</a></td></tr>
+              <tr><td><strong>2.15P</strong></td><td>15 Nov 2026</td><td>About tab and diagnostic log; reworked filter checkboxes; more stable machine identification (the old Active Key still works after reinstalling Windows). <a href="cap-nhat-shear-cc1-2-15.html">Update article →</a></td></tr>
+              <tr><td><strong>2.14P</strong></td><td>11 Nov 2026</td><td>Tidier Welds tab: the No label no longer covers the Size above heading; the redundant Welds… button is gone. <a href="cap-nhat-shear-cc1-2-15.html">Update article →</a></td></tr>
+              <tr><td><strong>2.13P</strong></td><td>9 Nov 2026</td><td>Assy Pos/No boxes on the Parts tab for plates that are not welded; the Class box on the General tab works again. <a href="cap-nhat-shear-cc1-2-15.html">Update article →</a></td></tr>
+              <tr><td><strong>2.07P</strong></td><td>7 Nov 2026</td><td>Stiffeners fit the flanges of tapered columns; PEB beams with several web/flange segments no longer get a stretched web plate; the plate follows the sloping flange face of a tapered column. <a href="cap-nhat-shear-cc1-2-07.html">Update article →</a></td></tr>
+              <tr><td><strong>2.05P</strong></td><td>7 Nov 2026</td><td>Apply fix for Tekla 2022 and newer: values entered in the dialog did not reach the connection. Existing connections and attribute files still work. <a href="cap-nhat-shear-cc1-2-07.html">Update article →</a></td></tr>
+              <tr><td><strong>2.04P</strong></td><td>6 Nov 2026</td><td>Tekla 2025/2026: the CC1 dialog closes when Tekla exits.</td></tr>
+              <tr><td><strong>2.02P</strong></td><td>5 Nov 2026</td><td>Beam-to-column connections with plate, stiffeners and bolts; stiffener height / length offsets for beam-to-beam connections; the plate reaches both flanges of sloped PEB and variable-section built-up beams; fixes for Copy, Tekla 2022 and the Properties panel. <a href="cap-nhat-shear-cc1-2-02.html">Update article →</a></td></tr>
+              <tr><td><strong>1.99P</strong></td><td>4 Nov 2026</td><td>First release on ividlab.com: connects rolled or PEB Member built-up floor beams to the main beam (plate, bolts, flange cuts).</td></tr>
+            </tbody>
+          </table>
+        </div>
       </div>
 
       <section aria-labelledby="tai-ve">

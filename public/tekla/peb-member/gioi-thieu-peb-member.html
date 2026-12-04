@@ -28,7 +28,14 @@
       var root = document.documentElement;
       try {
         root.setAttribute('data-theme', localStorage.getItem('ividlab-theme') || 'light');
-        if (localStorage.getItem('ividlab-lang') === 'en') root.classList.add('lang-en');
+        // ?lang=en|vi (link trong thư MailBot): ghi nhớ như nút chuyển ngôn ngữ rồi bỏ khỏi URL.
+        var q = /[?&]lang=(en|vi)(?:&|$)/.exec(location.search);
+        if (q) {
+          if (q[1] === 'en') root.classList.add('lang-en');
+          var u = new URL(location.href); u.searchParams.delete('lang');
+          history.replaceState(history.state, '', u.pathname + u.search + u.hash);
+          localStorage.setItem('ividlab-lang', q[1]);
+        } else if (localStorage.getItem('ividlab-lang') === 'en') root.classList.add('lang-en');
       } catch (e) {
         root.setAttribute('data-theme', 'light');
       }
@@ -88,14 +95,15 @@
           <h1>PEB Member – Dựng cấu kiện thép tiền chế trong Tekla Structures nhanh như nhập Excel</h1>
           <p class="lead"><strong>PEB Member</strong> (gói cài đặt <code>PEBToolsVN</code>) là plugin miễn phí của iViDLab dành cho kỹ sư mô hình hoá và chi tiết hoá kết cấu thép nhà xưởng tiền chế. Thay vì mở hộp thoại PEB Member của Tekla rồi gõ lại hàng chục ô thông số cho từng cấu kiện, bạn quản lý toàn bộ cột, kèo, dầm của dự án trong một bảng kiểu Excel, xem trước tiết diện 3D, rồi vẽ hoặc cập nhật hàng loạt vào model chỉ với một cú nhấp.</p>
           <ul class="meta-row">
-            <li>Tekla Structures 2016 – 2024</li>
+            <li>Tekla Structures 2016 – 2026</li>
             <li>Windows 10 / 11</li>
             <li>Miễn phí, kích hoạt 180 ngày</li>
-            <li>Cập nhật 19/09/2026</li>
+            <li>Bản 1.3.30 · cập nhật 04/12/2026</li>
           </ul>
           <div class="cta-row">
             <a class="btn btn--primary" href="#tai-ve">⬇ Tải về ngay</a>
             <a class="btn btn--ghost" href="#kich-hoat">🔑 Kích hoạt miễn phí</a>
+            <a class="btn btn--ghost" href="#lich-su">Lịch sử phiên bản</a>
           </div>
         </header>
 
@@ -395,6 +403,19 @@
             <div><p>Từ bản 1.3.23, gói <code>2021_Higher</code> cài đặt được trên Tekla 2025 và 2026. Nếu gặp lỗi khi dùng, vui lòng báo trong nhóm Zalo người dùng để được hỗ trợ.</p></div>
           </details>
         </div>
+        <h2 id="lich-su">9. Lịch sử phiên bản</h2>
+        <p>Mới nhất ở trên. Bài này luôn viết theo bản mới nhất; chi tiết và hình minh hoạ của từng đợt nâng cấp nằm ở bài cập nhật tương ứng.</p>
+        <div class="table-wrap">
+          <table class="version-history">
+            <thead><tr><th>Phiên bản</th><th>Ngày</th><th>Sửa lỗi, nâng cấp</th></tr></thead>
+            <tbody>
+              <tr><td><strong>1.3.30</strong></td><td>15/11/2026</td><td>Nhận diện máy ổn định hơn: cài lại Windows vẫn dùng lại được Active Key cũ.</td></tr>
+              <tr><td><strong>1.3.28 – 1.3.29</strong></td><td>04/10/2026</td><td>Bảng PEB Member thao tác như Excel: copy và dán theo ô hoặc cả hàng, dán vùng ô từ Excel, di chuyển bằng phím mũi tên, kéo điền, Ctrl+Z hoàn tác, cột Type gợi ý tự điền khi gõ. <a href="cap-nhat-v1-3-28.html">Bài cập nhật →</a></td></tr>
+              <tr><td><strong>1.3.23</strong></td><td>21/09/2026</td><td>Chọn Plate profile / Folded plate profile ngay trong Settings; đường gióng kèm độ dài khi chọn điểm vẽ; gói cho Tekla 2021 trở lên cài được tới Tekla 2026; cửa sổ Settings gọn hơn. <a href="cap-nhat-v1-3-23.html">Bài cập nhật →</a></td></tr>
+              <tr><td><strong>1.3.20</strong></td><td>19/09/2026</td><td>Bản đầu tiên trên ividlab.com.</td></tr>
+            </tbody>
+          </table>
+        </div>
       </div>
 
       <!-- =================================================================== -->
@@ -406,14 +427,15 @@
           <h1>PEB Member – Model pre-engineered steel members in Tekla Structures as fast as filling a spreadsheet</h1>
           <p class="lead"><strong>PEB Member</strong> (installed as the <code>PEBToolsVN</code> package) is a free plugin by iViDLab for engineers who model and detail pre-engineered steel buildings. Instead of opening Tekla's PEB Member dialog and retyping dozens of fields for every member, you manage all of the project's columns, rafters and beams in an Excel-like table, preview each section in 3D, then draw or batch-update them in the model with a single click.</p>
           <ul class="meta-row">
-            <li>Tekla Structures 2016 – 2024</li>
+            <li>Tekla Structures 2016 – 2026</li>
             <li>Windows 10 / 11</li>
             <li>Free, 180-day activation</li>
-            <li>Updated Sep 19, 2026</li>
+            <li>Version 1.3.30 · updated Dec 4, 2026</li>
           </ul>
           <div class="cta-row">
             <a class="btn btn--primary" href="#tai-ve">⬇ Download now</a>
             <a class="btn btn--ghost" href="#activation">🔑 Activate for free</a>
+            <a class="btn btn--ghost" href="#version-history">Version history</a>
           </div>
         </header>
 
@@ -713,13 +735,26 @@
             <div><p>From 1.3.23, the <code>2021_Higher</code> package installs on Tekla 2025 and 2026. If you run into a problem, please report it in the Zalo user group.</p></div>
           </details>
         </div>
+        <h2 id="version-history">9. Version history</h2>
+        <p>Newest first. This article always describes the latest release; details and pictures of each upgrade are in the matching update article.</p>
+        <div class="table-wrap">
+          <table class="version-history">
+            <thead><tr><th>Version</th><th>Date</th><th>Fixes and upgrades</th></tr></thead>
+            <tbody>
+              <tr><td><strong>1.3.30</strong></td><td>15 Nov 2026</td><td>More stable machine identification: the old Active Key still works after reinstalling Windows.</td></tr>
+              <tr><td><strong>1.3.28 – 1.3.29</strong></td><td>4 Oct 2026</td><td>An Excel-like PEB Member table: copy and paste by cell or whole row, paste cell ranges from Excel, arrow-key navigation, fill drag, Ctrl+Z undo, Type column suggestions while typing. <a href="cap-nhat-v1-3-28.html">Update article →</a></td></tr>
+              <tr><td><strong>1.3.23</strong></td><td>21 Sep 2026</td><td>Plate profile / Folded plate profile chosen right in Settings; extension lines with lengths while picking points; the Tekla 2021+ package installs up to Tekla 2026; a tidier Settings window. <a href="cap-nhat-v1-3-23.html">Update article →</a></td></tr>
+              <tr><td><strong>1.3.20</strong></td><td>19 Sep 2026</td><td>First release on ividlab.com.</td></tr>
+            </tbody>
+          </table>
+        </div>
       </div>
 
       <!-- =================================================================== -->
       <!-- TẢI VỀ — dùng chung 2 ngôn ngữ; danh sách gói đọc từ downloads.json    -->
       <!-- =================================================================== -->
       <section aria-labelledby="tai-ve">
-        <h2 id="tai-ve"><span lang="vi" data-lang="vi">9. Tải về</span><span lang="en" data-lang="en">9. Download</span></h2>
+        <h2 id="tai-ve"><span lang="vi" data-lang="vi">10. Tải về</span><span lang="en" data-lang="en">10. Download</span></h2>
         <p lang="vi" data-lang="vi">Chọn phiên bản Tekla Structures bạn đang dùng — nút tải sẽ tự trỏ tới đúng gói cài đặt.</p>
         <p lang="en" data-lang="en">Select the Tekla Structures version you use — the download button points to the matching package.</p>
 

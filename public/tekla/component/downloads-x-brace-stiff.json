@@ -1,6 +1,7 @@
 {
   "version": "1.06P",
   "released": "2026-12-03",
+  "guide": "/tekla/component/x-brace-stiff-to-stiff.html",
   "baseUrl": "/fordownload/tekla-component/",
   "title": {
     "vi": "Tải X Brace Stiff to Stiff (CC5)",

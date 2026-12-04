@@ -1,6 +1,7 @@
 {
   "version": "2.6P",
   "released": "2026-12-02",
+  "guide": "/tekla/component/peb-rafter-base.html",
   "baseUrl": "/fordownload/tekla-component/",
   "title": {
     "vi": "Tải PEB Rafter Base (CC7)",

@@ -1,6 +1,7 @@
 {
   "version": "1.55P",
   "released": "2026-12-01",
+  "guide": "/tekla/component/anti-sag-2v-cross.html",
   "baseUrl": "/fordownload/tekla-component/",
   "title": {
     "vi": "Tải 2V Purlin Bracing (CC4)",

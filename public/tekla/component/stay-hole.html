@@ -27,7 +27,14 @@
       var root = document.documentElement;
       try {
         root.setAttribute('data-theme', localStorage.getItem('ividlab-theme') || 'light');
-        if (localStorage.getItem('ividlab-lang') === 'en') root.classList.add('lang-en');
+        // ?lang=en|vi (link trong thư MailBot): ghi nhớ như nút chuyển ngôn ngữ rồi bỏ khỏi URL.
+        var q = /[?&]lang=(en|vi)(?:&|$)/.exec(location.search);
+        if (q) {
+          if (q[1] === 'en') root.classList.add('lang-en');
+          var u = new URL(location.href); u.searchParams.delete('lang');
+          history.replaceState(history.state, '', u.pathname + u.search + u.hash);
+          localStorage.setItem('ividlab-lang', q[1]);
+        } else if (localStorage.getItem('ividlab-lang') === 'en') root.classList.add('lang-en');
       } catch (e) {
         root.setAttribute('data-theme', 'light');
       }
@@ -35,7 +42,7 @@
   </script>
   <link rel="stylesheet" href="/tekla/peb-member/assets/article.css" />
   <script src="/tekla/peb-member/assets/article.js" defer></script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"iVidLab Stay Hole (CC2) — Mọi line xà gồ giống hệt nhau, cùng một mã chi tiết","url":"https://ividlab.com/tekla/component/stay-hole.html","description":"Stay Hole (CC2): tự tạo lỗ và bu-lông stay trên xà gồ ở chỗ không có thanh chống, để mọi line xà gồ cùng một mã chi tiết. Tekla 2016 trở lên.","image":"https://ividlab.com/tekla/component/img/stay-hole-model.jpg","inLanguage":"vi","datePublished":"2026-10-16","dateModified":"2026-10-20","author":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com"},"publisher":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com","logo":{"@type":"ImageObject","url":"https://ividlab.com/logo.svg"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"iVidLab Stay Hole (CC2) — Mọi line xà gồ giống hệt nhau, cùng một mã chi tiết","url":"https://ividlab.com/tekla/component/stay-hole.html","description":"Stay Hole (CC2): tự tạo lỗ và bu-lông stay trên xà gồ ở chỗ không có thanh chống, để mọi line xà gồ cùng một mã chi tiết. Tekla 2016 trở lên.","image":"https://ividlab.com/tekla/component/img/stay-hole-model.jpg","inLanguage":"vi","datePublished":"2026-10-16","dateModified":"2026-12-04","author":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com"},"publisher":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com","logo":{"@type":"ImageObject","url":"https://ividlab.com/logo.svg"}}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"iViDLab","item":"https://ividlab.com/"},{"@type":"ListItem","position":2,"name":"Tekla App & Component","item":"https://ividlab.com/tekla-component/"},{"@type":"ListItem","position":3,"name":"iVidLab Stay Hole (CC2) — Mọi line xà gồ giống hệt nhau, cùng một mã chi tiết","item":"https://ividlab.com/tekla/component/stay-hole.html"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"iVidLab Stay Hole (CC2)","applicationCategory":"DesignApplication","applicationSubCategory":"Tekla Structures plugin","operatingSystem":"Windows","url":"https://ividlab.com/tekla/component/stay-hole.html","description":"Stay Hole (CC2): tự tạo lỗ và bu-lông stay trên xà gồ ở chỗ không có thanh chống, để mọi line xà gồ cùng một mã chi tiết. Tekla 2016 trở lên.","image":"https://ividlab.com/tekla/component/img/stay-hole-model.jpg","publisher":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com"}}</script>
 </head>
@@ -72,7 +79,7 @@
           <h1>iVidLab Stay Hole (CC2) — Mọi line xà gồ giống hệt nhau, cùng một mã chi tiết</h1>
           <p class="lead">Tự tạo lỗ (và bu-lông) stay trên xà gồ ở những chỗ không có thanh chống, để các line xà gồ cùng loại giống hệt nhau và cùng một mã chi tiết.</p>
           <ul class="meta-row"><li>Phiên bản 1.26P</li><li>Tekla 2016 trở lên</li></ul>
-          <div class="cta-row"><a class="btn btn--primary" href="#tai-ve">⬇ Tải Stay Hole (CC2)</a></div>
+          <div class="cta-row"><a class="btn btn--primary" href="#tai-ve">⬇ Tải Stay Hole (CC2)</a><a class="btn btn--ghost" href="#lich-su">Lịch sử phiên bản</a></div>
         </header>
 
         <div class="callout">
@@ -162,6 +169,21 @@
         <p>Liên hệ <a href="mailto:ividlab.com@gmail.com">ividlab.com@gmail.com</a> để chuyển license sang máy mới.</p>
         <h3>Gửi lại Product Key nhưng không nhận được key mới?</h3>
         <p>Có thể key hiện tại của bạn còn hơn 7 ngày. Thư trả lời cho biết key còn hạn đến ngày nào và từ ngày nào bạn có thể gửi lại; hãy tiếp tục dùng key đã được cấp.</p>
+        <h2 id="lich-su">8. Lịch sử phiên bản</h2>
+        <p>Mới nhất ở trên. Bài này luôn viết theo bản mới nhất; chi tiết và hình minh hoạ của từng đợt nâng cấp nằm ở bài cập nhật tương ứng.</p>
+        <div class="table-wrap">
+          <table class="version-history">
+            <thead><tr><th>Phiên bản</th><th>Ngày</th><th>Sửa lỗi, nâng cấp</th></tr></thead>
+            <tbody>
+              <tr><td><strong>1.26P</strong></td><td>17/11/2026</td><td>Chọn hàng loạt: quét nhiều component Cold rolled overlap một lần, mỗi component chưa có chống nhận một CC2 riêng; sửa lỗi CC2 tạo khi chọn hàng loạt không theo tuỳ chọn hộp thoại; tab About ghi đường dẫn file log. <a href="cap-nhat-stay-hole-1-21.html">Bài cập nhật →</a></td></tr>
+              <tr><td><strong>1.23P</strong></td><td>15/11/2026</td><td>Nhận diện máy ổn định hơn: cài lại Windows vẫn dùng lại được Active Key cũ. <a href="cap-nhat-stay-hole-1-21.html">Bài cập nhật →</a></td></tr>
+              <tr><td><strong>1.22P</strong></td><td>08/11/2026</td><td>Chữ hướng dẫn license trong hộp thoại: tự kích hoạt miễn phí 180 ngày.</td></tr>
+              <tr><td><strong>1.21P</strong></td><td>08/11/2026</td><td>Vá lỗi chống lệch và chống nằm ngoài vùng lap; Bolt comment để kiểm soát các lỗ module đã thêm; kích hoạt miễn phí 180 ngày. <a href="cap-nhat-stay-hole-1-21.html">Bài cập nhật →</a></td></tr>
+              <tr><td><strong>1.11P</strong></td><td>20/10/2026</td><td>Tạo lỗ theo xà gồ lân cận; component đã có stay thì không làm gì; thêm lựa chọn Create (All bolts). <a href="cap-nhat-stay-hole-1-11.html">Bài cập nhật →</a></td></tr>
+              <tr><td><strong>1.05P</strong></td><td>16/10/2026</td><td>Bản đầu tiên trên ividlab.com.</td></tr>
+            </tbody>
+          </table>
+        </div>
       </div>
 
       <div lang="en" data-lang="en">
@@ -170,7 +192,7 @@
           <h1>iVidLab Stay Hole (CC2) — Every purlin line identical, one part mark</h1>
           <p class="lead">Automatically creates stay bolt holes (and bolts) on purlins where there is no strut, so purlin lines of the same type are identical and share one part mark.</p>
           <ul class="meta-row"><li>Version 1.26P</li><li>Tekla 2016 or newer</li></ul>
-          <div class="cta-row"><a class="btn btn--primary" href="#tai-ve">⬇ Download Stay Hole (CC2)</a></div>
+          <div class="cta-row"><a class="btn btn--primary" href="#tai-ve">⬇ Download Stay Hole (CC2)</a><a class="btn btn--ghost" href="#version-history">Version history</a></div>
         </header>
 
         <div class="callout">
@@ -260,6 +282,21 @@
         <p>Contact <a href="mailto:ividlab.com@gmail.com">ividlab.com@gmail.com</a> to move the license to the new machine.</p>
         <h3>I sent the Product Key again but did not get a new key?</h3>
         <p>Your current key may still have more than 7 days left. The reply tells you until when it is valid and from when you can send again; keep using the key you were issued.</p>
+        <h2 id="version-history">8. Version history</h2>
+        <p>Newest first. This article always describes the latest release; details and pictures of each upgrade are in the matching update article.</p>
+        <div class="table-wrap">
+          <table class="version-history">
+            <thead><tr><th>Version</th><th>Date</th><th>Fixes and upgrades</th></tr></thead>
+            <tbody>
+              <tr><td><strong>1.26P</strong></td><td>17 Nov 2026</td><td>Batch selection: sweep-select several Cold rolled overlap components, each one without a strut gets its own CC2; fixed CC2s created by batch selection not following the dialog options; the About tab shows the log file path. <a href="cap-nhat-stay-hole-1-21.html">Update article →</a></td></tr>
+              <tr><td><strong>1.23P</strong></td><td>15 Nov 2026</td><td>More stable machine identification: the old Active Key still works after reinstalling Windows. <a href="cap-nhat-stay-hole-1-21.html">Update article →</a></td></tr>
+              <tr><td><strong>1.22P</strong></td><td>8 Nov 2026</td><td>License text in the dialog: free self-activation for 180 days.</td></tr>
+              <tr><td><strong>1.21P</strong></td><td>8 Nov 2026</td><td>Fixes for offset struts and struts outside the lap zone; Bolt comment to keep track of the module holes added; free activation for 180 days. <a href="cap-nhat-stay-hole-1-21.html">Update article →</a></td></tr>
+              <tr><td><strong>1.11P</strong></td><td>20 Oct 2026</td><td>Holes follow the neighbouring purlins; a component that already has a stay is left alone; new Create options (All bolts). <a href="cap-nhat-stay-hole-1-11.html">Update article →</a></td></tr>
+              <tr><td><strong>1.05P</strong></td><td>16 Oct 2026</td><td>First release on ividlab.com.</td></tr>
+            </tbody>
+          </table>
+        </div>
       </div>
 
       <section aria-labelledby="tai-ve">

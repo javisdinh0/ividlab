@@ -1,6 +1,7 @@
 {
   "version": "2.17P",
   "released": "2026-12-03",
+  "guide": "/tekla/component/shear-cc1.html",
   "baseUrl": "/fordownload/tekla-component/",
   "title": {
     "vi": "Tải iVidLab Shear (CC1)",
