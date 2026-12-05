@@ -8,7 +8,8 @@ const path = require('path');
 const crypto = require('crypto');
 
 const DIST = path.join(__dirname, '..', 'dist');
-const ASSETS = ['/tekla/peb-member/assets/article.js', '/tekla/peb-member/assets/article.css', '/traffic-track.js'];
+const ASSETS = ['/tekla/peb-member/assets/article.js', '/tekla/peb-member/assets/article.css', '/traffic-track.js',
+  '/mua-key/style.css', '/mua-key/mua-key.js', '/mua-key/ket-qua/ket-qua.js'];
 
 function walk(dir, out = []) {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
