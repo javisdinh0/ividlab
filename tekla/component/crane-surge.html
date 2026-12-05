@@ -49,7 +49,7 @@
     .opt-head { margin: 26px 0 0; }
     .opt-grid { grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr)); margin-top: 10px; }
     .opt-grid .feature { padding: 12px; }
-    .opt-grid img { display: block; width: 100%; height: auto; image-rendering: pixelated; background: #fff; border: 1px solid var(--border-soft); border-radius: 6px; margin-bottom: 8px; }
+    .opt-grid img { display: block; width: 100%; height: auto; background: #fff; border: 1px solid var(--border-soft); border-radius: 6px; margin-bottom: 8px; }
     .opt-grid .feature p + p { margin-top: 4px; }
     .dlg-num { display: inline-flex; align-items: center; justify-content: center; min-width: 22px; height: 22px; padding: 0 5px; margin-right: 6px; border-radius: 11px; background: #d62828; color: #fff; font-size: 0.8rem; font-weight: 700; line-height: 1; vertical-align: 1px; }
   </style>
@@ -104,17 +104,17 @@
 
         <p class="opt-head"><strong>Sơ đồ dàn (nhìn từ trên xuống, cánh dầm cầu trục ở dưới)</strong></p>
         <div class="feature-grid opt-grid">
-          <div class="feature"><img src="img/crane-surge/sgPattern_0.png" width="256" height="128" alt="Warren" loading="lazy"><p><strong>Warren</strong></p><p>Thanh chéo đổi chiều liên tiếp (mặc định).</p></div>
-          <div class="feature"><img src="img/crane-surge/sgPattern_1.png" width="256" height="128" alt="Warren + verticals" loading="lazy"><p><strong>Warren + verticals</strong></p><p>Warren thêm thanh đứng tại mọi nút.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgPattern_2.png" width="256" height="128" alt="N (Pratt)" loading="lazy"><p><strong>N (Pratt)</strong></p><p>Mỗi khoang một thanh đứng, một thanh chéo.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgPattern_3.png" width="256" height="128" alt="X" loading="lazy"><p><strong>X</strong></p><p>Mỗi khoang hai thanh chéo cắt nhau.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgPattern_0.png" width="512" height="256" alt="Warren" loading="lazy"><p><strong>Warren</strong></p><p>Thanh chéo đổi chiều liên tiếp (mặc định).</p></div>
+          <div class="feature"><img src="img/crane-surge/sgPattern_1.png" width="512" height="256" alt="Warren + verticals" loading="lazy"><p><strong>Warren + verticals</strong></p><p>Warren thêm thanh đứng tại mọi nút.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgPattern_2.png" width="512" height="256" alt="N (Pratt)" loading="lazy"><p><strong>N (Pratt)</strong></p><p>Mỗi khoang một thanh đứng, một thanh chéo.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgPattern_3.png" width="512" height="256" alt="X" loading="lazy"><p><strong>X</strong></p><p>Mỗi khoang hai thanh chéo cắt nhau.</p></div>
         </div>
         <p class="opt-head"><strong>Nối thanh bụng vào cánh (mặt cắt ngang dầm)</strong></p>
         <div class="feature-grid opt-grid">
-          <div class="feature"><img src="img/crane-surge/sgConn_0.png" width="256" height="128" alt="Welded gusset, bolted members" loading="lazy"><p><strong>Welded gusset, bolted members</strong></p><p>Bản mã hàn xưởng dưới cánh, thanh bắt bu-lông (mặc định).</p></div>
-          <div class="feature"><img src="img/crane-surge/sgConn_1.png" width="256" height="128" alt="Bolted gusset, bolted members" loading="lazy"><p><strong>Bolted gusset, bolted members</strong></p><p>Bản mã bắt bu-lông vào cánh, thanh bắt bu-lông.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgConn_2.png" width="256" height="128" alt="All welded" loading="lazy"><p><strong>All welded</strong></p><p>Bản mã và thanh đều hàn, không bu-lông.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgConn_3.png" width="256" height="128" alt="Members bolted directly under the flange" loading="lazy"><p><strong>Members bolted directly under the flange</strong></p><p>Thép góc bắt thẳng dưới cánh, không bản mã.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgConn_0.png" width="512" height="256" alt="Welded gusset, bolted members" loading="lazy"><p><strong>Welded gusset, bolted members</strong></p><p>Bản mã hàn xưởng dưới cánh, thanh bắt bu-lông (mặc định).</p></div>
+          <div class="feature"><img src="img/crane-surge/sgConn_1.png" width="512" height="256" alt="Bolted gusset, bolted members" loading="lazy"><p><strong>Bolted gusset, bolted members</strong></p><p>Bản mã bắt bu-lông vào cánh, thanh bắt bu-lông.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgConn_2.png" width="512" height="256" alt="All welded" loading="lazy"><p><strong>All welded</strong></p><p>Bản mã và thanh đều hàn, không bu-lông.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgConn_3.png" width="512" height="256" alt="Members bolted directly under the flange" loading="lazy"><p><strong>Members bolted directly under the flange</strong></p><p>Thép góc bắt thẳng dưới cánh, không bản mã.</p></div>
         </div>
 
         <h2 id="bai-toan">1. Bài toán</h2>
@@ -193,30 +193,30 @@
         </div>
         <p class="opt-head"><span class="dlg-num">5</span><strong>Pattern</strong> <code>sgPattern</code></p>
         <div class="feature-grid opt-grid">
-          <div class="feature"><img src="img/crane-surge/sgPattern_0.png" width="256" height="128" alt="Pattern: Warren" loading="lazy"><p><strong>Warren</strong></p><p>Thanh chéo đổi chiều liên tiếp, nút nằm xen kẽ trên hai cánh. Ít thanh nhất, là sơ đồ mặc định.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgPattern_1.png" width="256" height="128" alt="Pattern: Warren + verticals" loading="lazy"><p><strong>Warren + verticals</strong></p><p>Warren có thêm thanh đứng tại mọi nút. Khoang ngắn hơn, nút cứng hơn, nhiều thanh hơn.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgPattern_2.png" width="256" height="128" alt="Pattern: N (Pratt)" loading="lazy"><p><strong>N (Pratt)</strong></p><p>Mỗi khoang một thanh đứng và một thanh chéo. Chiều thanh chéo chỉnh ở ô N diagonals.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgPattern_3.png" width="256" height="128" alt="Pattern: X" loading="lazy"><p><strong>X</strong></p><p>Mỗi khoang hai thanh chéo cắt nhau, có thanh đứng ở hai đầu khoang.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgPattern_0.png" width="512" height="256" alt="Pattern: Warren" loading="lazy"><p><strong>Warren</strong></p><p>Thanh chéo đổi chiều liên tiếp, nút nằm xen kẽ trên hai cánh. Ít thanh nhất, là sơ đồ mặc định.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgPattern_1.png" width="512" height="256" alt="Pattern: Warren + verticals" loading="lazy"><p><strong>Warren + verticals</strong></p><p>Warren có thêm thanh đứng tại mọi nút. Khoang ngắn hơn, nút cứng hơn, nhiều thanh hơn.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgPattern_2.png" width="512" height="256" alt="Pattern: N (Pratt)" loading="lazy"><p><strong>N (Pratt)</strong></p><p>Mỗi khoang một thanh đứng và một thanh chéo. Chiều thanh chéo chỉnh ở ô N diagonals.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgPattern_3.png" width="512" height="256" alt="Pattern: X" loading="lazy"><p><strong>X</strong></p><p>Mỗi khoang hai thanh chéo cắt nhau, có thanh đứng ở hai đầu khoang.</p></div>
         </div>
         <p class="opt-head"><span class="dlg-num">6</span><strong>First node (Warren)</strong> <code>sgStart</code></p>
         <div class="feature-grid opt-grid">
-          <div class="feature"><img src="img/crane-surge/sgStart_0.png" width="256" height="128" alt="First node (Warren): On the crane girder" loading="lazy"><p><strong>On the crane girder</strong></p><p>Nút đầu tiên (chấm đen) nằm trên cánh dầm cầu trục; thanh chéo đầu tiên đi từ dầm ra cấu kiện ngoài.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgStart_1.png" width="256" height="128" alt="First node (Warren): On the outer member" loading="lazy"><p><strong>On the outer member</strong></p><p>Nút đầu tiên nằm trên cấu kiện ngoài; toàn bộ thanh chéo lật chiều so với lựa chọn trên.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgStart_0.png" width="512" height="256" alt="First node (Warren): On the crane girder" loading="lazy"><p><strong>On the crane girder</strong></p><p>Nút đầu tiên (chấm đen) nằm trên cánh dầm cầu trục; thanh chéo đầu tiên đi từ dầm ra cấu kiện ngoài.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgStart_1.png" width="512" height="256" alt="First node (Warren): On the outer member" loading="lazy"><p><strong>On the outer member</strong></p><p>Nút đầu tiên nằm trên cấu kiện ngoài; toàn bộ thanh chéo lật chiều so với lựa chọn trên.</p></div>
         </div>
         <p class="opt-head"><span class="dlg-num">7</span><strong>End verticals</strong> <code>sgEndVert</code></p>
         <div class="feature-grid opt-grid">
-          <div class="feature"><img src="img/crane-surge/sgEndVert_0.png" width="256" height="128" alt="End verticals: Yes" loading="lazy"><p><strong>Yes</strong></p><p>Có thanh đứng ở hai đầu dàn, khép kín khoang đầu và khoang cuối.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgEndVert_1.png" width="256" height="128" alt="End verticals: No" loading="lazy"><p><strong>No</strong></p><p>Không có thanh đứng hai đầu (nét đứt); dàn bắt đầu và kết thúc bằng thanh chéo.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgEndVert_0.png" width="512" height="256" alt="End verticals: Yes" loading="lazy"><p><strong>Yes</strong></p><p>Có thanh đứng ở hai đầu dàn, khép kín khoang đầu và khoang cuối.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgEndVert_1.png" width="512" height="256" alt="End verticals: No" loading="lazy"><p><strong>No</strong></p><p>Không có thanh đứng hai đầu (nét đứt); dàn bắt đầu và kết thúc bằng thanh chéo.</p></div>
         </div>
         <p class="opt-head"><span class="dlg-num">8</span><strong>N diagonals</strong> <code>sgSym</code></p>
         <div class="feature-grid opt-grid">
-          <div class="feature"><img src="img/crane-surge/sgSym_0.png" width="256" height="128" alt="N diagonals: Symmetric" loading="lazy"><p><strong>Symmetric</strong></p><p>Thanh chéo đối xứng qua giữa nhịp: hai nửa dàn chéo ngược chiều nhau.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgSym_1.png" width="256" height="128" alt="N diagonals: One direction" loading="lazy"><p><strong>One direction</strong></p><p>Mọi khoang chéo cùng một chiều suốt nhịp.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgSym_0.png" width="512" height="256" alt="N diagonals: Symmetric" loading="lazy"><p><strong>Symmetric</strong></p><p>Thanh chéo đối xứng qua giữa nhịp: hai nửa dàn chéo ngược chiều nhau.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgSym_1.png" width="512" height="256" alt="N diagonals: One direction" loading="lazy"><p><strong>One direction</strong></p><p>Mọi khoang chéo cùng một chiều suốt nhịp.</p></div>
         </div>
         <p class="opt-head"><span class="dlg-num">9</span><strong>Panel lengths</strong> <code>sgPanMode</code></p>
         <div class="feature-grid opt-grid">
-          <div class="feature"><img src="img/crane-surge/sgPanMode_0.png" width="256" height="128" alt="Panel lengths: All panels equal" loading="lazy"><p><strong>All panels equal</strong></p><p>Chiều dài dàn chia đều cho số khoang; mọi khoang dài bằng nhau.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgPanMode_1.png" width="256" height="128" alt="Panel lengths: Middle panels at the target length, end panels equal" loading="lazy"><p><strong>Middle panels at the target length, end panels equal</strong></p><p>Các khoang giữa dài đúng Target panel length; khoang đầu và khoang cuối bằng nhau, nhận phần còn lại (nét đứt).</p></div>
+          <div class="feature"><img src="img/crane-surge/sgPanMode_0.png" width="512" height="256" alt="Panel lengths: All panels equal" loading="lazy"><p><strong>All panels equal</strong></p><p>Chiều dài dàn chia đều cho số khoang; mọi khoang dài bằng nhau.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgPanMode_1.png" width="512" height="256" alt="Panel lengths: Middle panels at the target length, end panels equal" loading="lazy"><p><strong>Middle panels at the target length, end panels equal</strong></p><p>Các khoang giữa dài đúng Target panel length; khoang đầu và khoang cuối bằng nhau, nhận phần còn lại (nét đứt).</p></div>
         </div>
 
         <h3 id="tab-parts">4.2. Tab Parts: thanh bụng, bản mã, kiểu nối</h3>
@@ -287,33 +287,33 @@
         </div>
         <p class="opt-head"><span class="dlg-num">12</span><strong>Crane girder side</strong> <code>sgConn</code></p>
         <div class="feature-grid opt-grid">
-          <div class="feature"><img src="img/crane-surge/sgConn_0.png" width="256" height="128" alt="Crane girder side: Welded gusset, bolted members" loading="lazy"><p><strong>Welded gusset, bolted members</strong></p><p>Bản mã hàn xưởng vào mặt dưới cánh dầm; thanh góc bắt bu-lông vào bản mã ở công trường. Mặc định.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgConn_1.png" width="256" height="128" alt="Crane girder side: Bolted gusset, bolted members" loading="lazy"><p><strong>Bolted gusset, bolted members</strong></p><p>Bản mã bắt bu-lông vào cánh (ô Flange bolts, Flange bolt pitch); thanh bắt bu-lông vào bản mã. Không hàn lên dầm cầu trục.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgConn_2.png" width="256" height="128" alt="Crane girder side: All welded" loading="lazy"><p><strong>All welded</strong></p><p>Bản mã hàn vào cánh, thanh hàn vào bản mã; không có bu-lông.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgConn_3.png" width="256" height="128" alt="Crane girder side: Members bolted directly under the flange" loading="lazy"><p><strong>Members bolted directly under the flange</strong></p><p>Không có bản mã: thép góc áp thẳng mặt dưới cánh, bu-lông xuyên cánh. Đầu thanh dừng ở đường khe tới bụng.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgConn_0.png" width="512" height="256" alt="Crane girder side: Welded gusset, bolted members" loading="lazy"><p><strong>Welded gusset, bolted members</strong></p><p>Bản mã hàn xưởng vào mặt dưới cánh dầm; thanh góc bắt bu-lông vào bản mã ở công trường. Mặc định.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgConn_1.png" width="512" height="256" alt="Crane girder side: Bolted gusset, bolted members" loading="lazy"><p><strong>Bolted gusset, bolted members</strong></p><p>Bản mã bắt bu-lông vào cánh (ô Flange bolts, Flange bolt pitch); thanh bắt bu-lông vào bản mã. Không hàn lên dầm cầu trục.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgConn_2.png" width="512" height="256" alt="Crane girder side: All welded" loading="lazy"><p><strong>All welded</strong></p><p>Bản mã hàn vào cánh, thanh hàn vào bản mã; không có bu-lông.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgConn_3.png" width="512" height="256" alt="Crane girder side: Members bolted directly under the flange" loading="lazy"><p><strong>Members bolted directly under the flange</strong></p><p>Không có bản mã: thép góc áp thẳng mặt dưới cánh, bu-lông xuyên cánh. Đầu thanh dừng ở đường khe tới bụng.</p></div>
         </div>
         <p class="opt-head"><span class="dlg-num">13</span><strong>Outer member side</strong> <code>sgConnO</code></p>
         <div class="feature-grid opt-grid">
-          <div class="feature"><img src="img/crane-surge/sgConnO_0.png" width="256" height="128" alt="Outer member side: Same as the crane girder side" loading="lazy"><p><strong>Same as the crane girder side</strong></p><p>Phía cấu kiện ngoài dùng đúng kiểu nối đã chọn cho phía dầm cầu trục. Mặc định.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgConnO_1.png" width="256" height="128" alt="Outer member side: Welded gusset, bolted members" loading="lazy"><p><strong>Welded gusset, bolted members</strong></p><p>Bản mã hàn xưởng vào cánh cấu kiện ngoài, thanh bắt bu-lông vào bản mã.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgConnO_2.png" width="256" height="128" alt="Outer member side: Bolted gusset, bolted members" loading="lazy"><p><strong>Bolted gusset, bolted members</strong></p><p>Bản mã bắt bu-lông vào cánh cấu kiện ngoài, thanh bắt bu-lông vào bản mã.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgConnO_3.png" width="256" height="128" alt="Outer member side: All welded" loading="lazy"><p><strong>All welded</strong></p><p>Bản mã và thanh đều hàn ở phía cấu kiện ngoài.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgConnO_4.png" width="256" height="128" alt="Outer member side: Members bolted directly under the flange" loading="lazy"><p><strong>Members bolted directly under the flange</strong></p><p>Thép góc bắt bu-lông thẳng vào mặt dưới cánh cấu kiện ngoài (ví dụ cánh thép C), không bản mã.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgConnO_0.png" width="512" height="256" alt="Outer member side: Same as the crane girder side" loading="lazy"><p><strong>Same as the crane girder side</strong></p><p>Phía cấu kiện ngoài dùng đúng kiểu nối đã chọn cho phía dầm cầu trục. Mặc định.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgConnO_1.png" width="512" height="256" alt="Outer member side: Welded gusset, bolted members" loading="lazy"><p><strong>Welded gusset, bolted members</strong></p><p>Bản mã hàn xưởng vào cánh cấu kiện ngoài, thanh bắt bu-lông vào bản mã.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgConnO_2.png" width="512" height="256" alt="Outer member side: Bolted gusset, bolted members" loading="lazy"><p><strong>Bolted gusset, bolted members</strong></p><p>Bản mã bắt bu-lông vào cánh cấu kiện ngoài, thanh bắt bu-lông vào bản mã.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgConnO_3.png" width="512" height="256" alt="Outer member side: All welded" loading="lazy"><p><strong>All welded</strong></p><p>Bản mã và thanh đều hàn ở phía cấu kiện ngoài.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgConnO_4.png" width="512" height="256" alt="Outer member side: Members bolted directly under the flange" loading="lazy"><p><strong>Members bolted directly under the flange</strong></p><p>Thép góc bắt bu-lông thẳng vào mặt dưới cánh cấu kiện ngoài (ví dụ cánh thép C), không bản mã.</p></div>
         </div>
         <p class="opt-head"><span class="dlg-num">14</span><strong>Gusset position</strong> <code>sgGusPos</code></p>
         <div class="feature-grid opt-grid">
-          <div class="feature"><img src="img/crane-surge/sgGusPos_0.png" width="256" height="128" alt="Gusset position: Under the flange (lapped)" loading="lazy"><p><strong>Under the flange (lapped)</strong></p><p>Bản mã chồng dưới cánh một đoạn Lap under flange và hàn vào mặt dưới cánh. Mặc định.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgGusPos_1.png" width="256" height="128" alt="Gusset position: Butt to the flange edge" loading="lazy"><p><strong>Butt to the flange edge</strong></p><p>Bản mã nằm cạnh cánh, mặt dưới ngang mặt dưới cánh, hàn vào mép cánh. Chỉ áp cho bản mã hàn; bản mã bắt bu-lông luôn chồng dưới cánh.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgGusPos_0.png" width="512" height="256" alt="Gusset position: Under the flange (lapped)" loading="lazy"><p><strong>Under the flange (lapped)</strong></p><p>Bản mã chồng dưới cánh một đoạn Lap under flange và hàn vào mặt dưới cánh. Mặc định.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgGusPos_1.png" width="512" height="256" alt="Gusset position: Butt to the flange edge" loading="lazy"><p><strong>Butt to the flange edge</strong></p><p>Bản mã nằm cạnh cánh, mặt dưới ngang mặt dưới cánh, hàn vào mép cánh. Chỉ áp cho bản mã hàn; bản mã bắt bu-lông luôn chồng dưới cánh.</p></div>
         </div>
         <p class="opt-head"><span class="dlg-num">15</span><strong>Gusset shape</strong> <code>sgGusShape</code></p>
         <div class="feature-grid opt-grid">
-          <div class="feature"><img src="img/crane-surge/sgGusShape_0.png" width="256" height="128" alt="Gusset shape: Corners cut along the members" loading="lazy"><p><strong>Corners cut along the members</strong></p><p>Bản mã ôm theo các thanh (đường bao lồi quanh đầu thanh và bu-lông), gọn và nhẹ. Mặc định.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgGusShape_1.png" width="256" height="128" alt="Gusset shape: Rectangular" loading="lazy"><p><strong>Rectangular</strong></p><p>Bản mã chữ nhật bao ngoài hình trên, cạnh song song hoặc vuông góc với dầm; dễ cắt, phần chồng và bu-lông giữ nguyên.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgGusShape_0.png" width="512" height="256" alt="Gusset shape: Corners cut along the members" loading="lazy"><p><strong>Corners cut along the members</strong></p><p>Bản mã ôm theo các thanh (đường bao lồi quanh đầu thanh và bu-lông), gọn và nhẹ. Mặc định.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgGusShape_1.png" width="512" height="256" alt="Gusset shape: Rectangular" loading="lazy"><p><strong>Rectangular</strong></p><p>Bản mã chữ nhật bao ngoài hình trên, cạnh song song hoặc vuông góc với dầm; dễ cắt, phần chồng và bu-lông giữ nguyên.</p></div>
         </div>
         <p class="opt-head"><span class="dlg-num">16</span><strong>Hanging leg</strong> <code>sgLeg</code></p>
         <div class="feature-grid opt-grid">
-          <div class="feature"><img src="img/crane-surge/sgLeg_0.png" width="256" height="128" alt="Hanging leg: Left" loading="lazy"><p><strong>Left</strong></p><p>Cánh thõng xuống của thép góc nằm bên trái, nhìn từ dầm cầu trục sang cấu kiện ngoài. Mặc định.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgLeg_1.png" width="256" height="128" alt="Hanging leg: Right" loading="lazy"><p><strong>Right</strong></p><p>Cánh thõng xuống nằm bên phải; đường bu-lông giữ nguyên vị trí.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgLeg_0.png" width="512" height="256" alt="Hanging leg: Left" loading="lazy"><p><strong>Left</strong></p><p>Cánh thõng xuống của thép góc nằm bên trái, nhìn từ dầm cầu trục sang cấu kiện ngoài. Mặc định.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgLeg_1.png" width="512" height="256" alt="Hanging leg: Right" loading="lazy"><p><strong>Right</strong></p><p>Cánh thõng xuống nằm bên phải; đường bu-lông giữ nguyên vị trí.</p></div>
         </div>
 
         <h3 id="tab-bolts">4.3. Tab Bolts: bu-lông thanh bụng và vị trí đầu thanh</h3>
@@ -376,18 +376,18 @@
         </figure>
         <p class="opt-head"><span class="dlg-num">19</span><strong>Bolt position</strong> <code>sgBRef</code></p>
         <div class="feature-grid opt-grid">
-          <div class="feature"><img src="img/crane-surge/sgBRef_0.png" width="256" height="128" alt="Bolt position: From the flange edge (e)" loading="lazy"><p><strong>From the flange edge (e)</strong></p><p>Bu-lông đặt theo khoảng e1 / e2 tính từ mép cánh; đầu thanh cắt cách bu-lông đầu một khoảng a. Mặc định.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgBRef_1.png" width="256" height="128" alt="Bolt position: From the member end (a)" loading="lazy"><p><strong>From the member end (a)</strong></p><p>Đầu thanh đặt theo g1 / g2 (kiểu bản mã) hoặc theo đường khe tới bụng (kiểu bắt thẳng); bu-lông đặt cách đầu thanh một khoảng a.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgBRef_0.png" width="512" height="256" alt="Bolt position: From the flange edge (e)" loading="lazy"><p><strong>From the flange edge (e)</strong></p><p>Bu-lông đặt theo khoảng e1 / e2 tính từ mép cánh; đầu thanh cắt cách bu-lông đầu một khoảng a. Mặc định.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgBRef_1.png" width="512" height="256" alt="Bolt position: From the member end (a)" loading="lazy"><p><strong>From the member end (a)</strong></p><p>Đầu thanh đặt theo g1 / g2 (kiểu bản mã) hoặc theo đường khe tới bụng (kiểu bắt thẳng); bu-lông đặt cách đầu thanh một khoảng a.</p></div>
         </div>
         <p class="opt-head"><span class="dlg-num">20</span><strong>Member end cut</strong> <code>sgCut</code></p>
         <div class="feature-grid opt-grid">
-          <div class="feature"><img src="img/crane-surge/sgCut_0.png" width="256" height="128" alt="Member end cut: Square to the member" loading="lazy"><p><strong>Square to the member</strong></p><p>Đầu thanh cắt vuông góc với trục thanh. Mặc định.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgCut_1.png" width="256" height="128" alt="Member end cut: Parallel to the flange edge" loading="lazy"><p><strong>Parallel to the flange edge</strong></p><p>Đầu thanh cắt song song với mép cánh, giữ khe đều với mép cánh.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgCut_0.png" width="512" height="256" alt="Member end cut: Square to the member" loading="lazy"><p><strong>Square to the member</strong></p><p>Đầu thanh cắt vuông góc với trục thanh. Mặc định.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgCut_1.png" width="512" height="256" alt="Member end cut: Parallel to the flange edge" loading="lazy"><p><strong>Parallel to the flange edge</strong></p><p>Đầu thanh cắt song song với mép cánh, giữ khe đều với mép cánh.</p></div>
         </div>
         <p class="opt-head"><span class="dlg-num">21</span><strong>Bolt head</strong> <code>sgHead</code></p>
         <div class="feature-grid opt-grid">
-          <div class="feature"><img src="img/crane-surge/sgHead_0.png" width="256" height="128" alt="Bolt head: Top (gusset side)" loading="lazy"><p><strong>Top (gusset side)</strong></p><p>Đầu bu-lông ở phía trên (phía bản mã hoặc cánh), đai ốc ở dưới thanh. Mặc định.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgHead_1.png" width="256" height="128" alt="Bolt head: Bottom" loading="lazy"><p><strong>Bottom</strong></p><p>Đầu bu-lông ở phía dưới, đai ốc ở phía trên.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgHead_0.png" width="512" height="256" alt="Bolt head: Top (gusset side)" loading="lazy"><p><strong>Top (gusset side)</strong></p><p>Đầu bu-lông ở phía trên (phía bản mã hoặc cánh), đai ốc ở dưới thanh. Mặc định.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgHead_1.png" width="512" height="256" alt="Bolt head: Bottom" loading="lazy"><p><strong>Bottom</strong></p><p>Đầu bu-lông ở phía dưới, đai ốc ở phía trên.</p></div>
         </div>
 
         <h3 id="tab-general">4.4. Tab General, About, License</h3>
@@ -492,17 +492,17 @@
 
         <p class="opt-head"><strong>Truss layouts (plan view, crane girder flange at the bottom)</strong></p>
         <div class="feature-grid opt-grid">
-          <div class="feature"><img src="img/crane-surge/sgPattern_0.png" width="256" height="128" alt="Warren" loading="lazy"><p><strong>Warren</strong></p><p>Alternating diagonals (default).</p></div>
-          <div class="feature"><img src="img/crane-surge/sgPattern_1.png" width="256" height="128" alt="Warren + verticals" loading="lazy"><p><strong>Warren + verticals</strong></p><p>Warren plus a vertical at every node.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgPattern_2.png" width="256" height="128" alt="N (Pratt)" loading="lazy"><p><strong>N (Pratt)</strong></p><p>One vertical and one diagonal per panel.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgPattern_3.png" width="256" height="128" alt="X" loading="lazy"><p><strong>X</strong></p><p>Two crossing diagonals per panel.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgPattern_0.png" width="512" height="256" alt="Warren" loading="lazy"><p><strong>Warren</strong></p><p>Alternating diagonals (default).</p></div>
+          <div class="feature"><img src="img/crane-surge/sgPattern_1.png" width="512" height="256" alt="Warren + verticals" loading="lazy"><p><strong>Warren + verticals</strong></p><p>Warren plus a vertical at every node.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgPattern_2.png" width="512" height="256" alt="N (Pratt)" loading="lazy"><p><strong>N (Pratt)</strong></p><p>One vertical and one diagonal per panel.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgPattern_3.png" width="512" height="256" alt="X" loading="lazy"><p><strong>X</strong></p><p>Two crossing diagonals per panel.</p></div>
         </div>
         <p class="opt-head"><strong>Bar-to-flange connections (girder cross-section)</strong></p>
         <div class="feature-grid opt-grid">
-          <div class="feature"><img src="img/crane-surge/sgConn_0.png" width="256" height="128" alt="Welded gusset, bolted members" loading="lazy"><p><strong>Welded gusset, bolted members</strong></p><p>Gusset shop-welded under the flange, bar bolted (default).</p></div>
-          <div class="feature"><img src="img/crane-surge/sgConn_1.png" width="256" height="128" alt="Bolted gusset, bolted members" loading="lazy"><p><strong>Bolted gusset, bolted members</strong></p><p>Gusset bolted to the flange, bar bolted.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgConn_2.png" width="256" height="128" alt="All welded" loading="lazy"><p><strong>All welded</strong></p><p>Gusset and bar welded, no bolts.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgConn_3.png" width="256" height="128" alt="Members bolted directly under the flange" loading="lazy"><p><strong>Members bolted directly under the flange</strong></p><p>Angle bolted directly under the flange, no gusset.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgConn_0.png" width="512" height="256" alt="Welded gusset, bolted members" loading="lazy"><p><strong>Welded gusset, bolted members</strong></p><p>Gusset shop-welded under the flange, bar bolted (default).</p></div>
+          <div class="feature"><img src="img/crane-surge/sgConn_1.png" width="512" height="256" alt="Bolted gusset, bolted members" loading="lazy"><p><strong>Bolted gusset, bolted members</strong></p><p>Gusset bolted to the flange, bar bolted.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgConn_2.png" width="512" height="256" alt="All welded" loading="lazy"><p><strong>All welded</strong></p><p>Gusset and bar welded, no bolts.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgConn_3.png" width="512" height="256" alt="Members bolted directly under the flange" loading="lazy"><p><strong>Members bolted directly under the flange</strong></p><p>Angle bolted directly under the flange, no gusset.</p></div>
         </div>
 
         <h2 id="problem">1. The problem</h2>
@@ -581,30 +581,30 @@
         </div>
         <p class="opt-head"><span class="dlg-num">5</span><strong>Pattern</strong> <code>sgPattern</code></p>
         <div class="feature-grid opt-grid">
-          <div class="feature"><img src="img/crane-surge/sgPattern_0.png" width="256" height="128" alt="Pattern: Warren" loading="lazy"><p><strong>Warren</strong></p><p>Alternating diagonals with nodes alternating between the two chords. Fewest bars; the default.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgPattern_1.png" width="256" height="128" alt="Pattern: Warren + verticals" loading="lazy"><p><strong>Warren + verticals</strong></p><p>Warren with a vertical at every node. Shorter unbraced bars, more members.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgPattern_2.png" width="256" height="128" alt="Pattern: N (Pratt)" loading="lazy"><p><strong>N (Pratt)</strong></p><p>One vertical and one diagonal per panel. Diagonal direction is set by N diagonals.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgPattern_3.png" width="256" height="128" alt="Pattern: X" loading="lazy"><p><strong>X</strong></p><p>Two crossing diagonals per panel, with verticals between panels.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgPattern_0.png" width="512" height="256" alt="Pattern: Warren" loading="lazy"><p><strong>Warren</strong></p><p>Alternating diagonals with nodes alternating between the two chords. Fewest bars; the default.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgPattern_1.png" width="512" height="256" alt="Pattern: Warren + verticals" loading="lazy"><p><strong>Warren + verticals</strong></p><p>Warren with a vertical at every node. Shorter unbraced bars, more members.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgPattern_2.png" width="512" height="256" alt="Pattern: N (Pratt)" loading="lazy"><p><strong>N (Pratt)</strong></p><p>One vertical and one diagonal per panel. Diagonal direction is set by N diagonals.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgPattern_3.png" width="512" height="256" alt="Pattern: X" loading="lazy"><p><strong>X</strong></p><p>Two crossing diagonals per panel, with verticals between panels.</p></div>
         </div>
         <p class="opt-head"><span class="dlg-num">6</span><strong>First node (Warren)</strong> <code>sgStart</code></p>
         <div class="feature-grid opt-grid">
-          <div class="feature"><img src="img/crane-surge/sgStart_0.png" width="256" height="128" alt="First node (Warren): On the crane girder" loading="lazy"><p><strong>On the crane girder</strong></p><p>The first node (black dot) is on the crane girder; the first diagonal runs from the girder to the outer member.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgStart_1.png" width="256" height="128" alt="First node (Warren): On the outer member" loading="lazy"><p><strong>On the outer member</strong></p><p>The first node is on the outer member; every diagonal is flipped compared with the option above.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgStart_0.png" width="512" height="256" alt="First node (Warren): On the crane girder" loading="lazy"><p><strong>On the crane girder</strong></p><p>The first node (black dot) is on the crane girder; the first diagonal runs from the girder to the outer member.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgStart_1.png" width="512" height="256" alt="First node (Warren): On the outer member" loading="lazy"><p><strong>On the outer member</strong></p><p>The first node is on the outer member; every diagonal is flipped compared with the option above.</p></div>
         </div>
         <p class="opt-head"><span class="dlg-num">7</span><strong>End verticals</strong> <code>sgEndVert</code></p>
         <div class="feature-grid opt-grid">
-          <div class="feature"><img src="img/crane-surge/sgEndVert_0.png" width="256" height="128" alt="End verticals: Yes" loading="lazy"><p><strong>Yes</strong></p><p>A vertical at each end of the truss closes the first and last panels.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgEndVert_1.png" width="256" height="128" alt="End verticals: No" loading="lazy"><p><strong>No</strong></p><p>No end verticals (dashed); the truss starts and ends with a diagonal.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgEndVert_0.png" width="512" height="256" alt="End verticals: Yes" loading="lazy"><p><strong>Yes</strong></p><p>A vertical at each end of the truss closes the first and last panels.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgEndVert_1.png" width="512" height="256" alt="End verticals: No" loading="lazy"><p><strong>No</strong></p><p>No end verticals (dashed); the truss starts and ends with a diagonal.</p></div>
         </div>
         <p class="opt-head"><span class="dlg-num">8</span><strong>N diagonals</strong> <code>sgSym</code></p>
         <div class="feature-grid opt-grid">
-          <div class="feature"><img src="img/crane-surge/sgSym_0.png" width="256" height="128" alt="N diagonals: Symmetric" loading="lazy"><p><strong>Symmetric</strong></p><p>Diagonals symmetric about midspan: the two halves slope in opposite directions.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgSym_1.png" width="256" height="128" alt="N diagonals: One direction" loading="lazy"><p><strong>One direction</strong></p><p>Every panel slopes the same way along the whole span.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgSym_0.png" width="512" height="256" alt="N diagonals: Symmetric" loading="lazy"><p><strong>Symmetric</strong></p><p>Diagonals symmetric about midspan: the two halves slope in opposite directions.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgSym_1.png" width="512" height="256" alt="N diagonals: One direction" loading="lazy"><p><strong>One direction</strong></p><p>Every panel slopes the same way along the whole span.</p></div>
         </div>
         <p class="opt-head"><span class="dlg-num">9</span><strong>Panel lengths</strong> <code>sgPanMode</code></p>
         <div class="feature-grid opt-grid">
-          <div class="feature"><img src="img/crane-surge/sgPanMode_0.png" width="256" height="128" alt="Panel lengths: All panels equal" loading="lazy"><p><strong>All panels equal</strong></p><p>The truss length is divided equally; all panels are the same length.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgPanMode_1.png" width="256" height="128" alt="Panel lengths: Middle panels at the target length, end panels equal" loading="lazy"><p><strong>Middle panels at the target length, end panels equal</strong></p><p>Middle panels are exactly the Target panel length; the first and last panels are equal and take the rest (dashed).</p></div>
+          <div class="feature"><img src="img/crane-surge/sgPanMode_0.png" width="512" height="256" alt="Panel lengths: All panels equal" loading="lazy"><p><strong>All panels equal</strong></p><p>The truss length is divided equally; all panels are the same length.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgPanMode_1.png" width="512" height="256" alt="Panel lengths: Middle panels at the target length, end panels equal" loading="lazy"><p><strong>Middle panels at the target length, end panels equal</strong></p><p>Middle panels are exactly the Target panel length; the first and last panels are equal and take the rest (dashed).</p></div>
         </div>
 
         <h3 id="tab-parts-en">4.2. Parts tab: web members, gussets, connection type</h3>
@@ -675,33 +675,33 @@
         </div>
         <p class="opt-head"><span class="dlg-num">12</span><strong>Crane girder side</strong> <code>sgConn</code></p>
         <div class="feature-grid opt-grid">
-          <div class="feature"><img src="img/crane-surge/sgConn_0.png" width="256" height="128" alt="Crane girder side: Welded gusset, bolted members" loading="lazy"><p><strong>Welded gusset, bolted members</strong></p><p>Gusset shop-welded under the girder flange; the angle is bolted to the gusset on site. Default.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgConn_1.png" width="256" height="128" alt="Crane girder side: Bolted gusset, bolted members" loading="lazy"><p><strong>Bolted gusset, bolted members</strong></p><p>Gusset bolted to the flange (Flange bolts, Flange bolt pitch); the bar is bolted to the gusset. No welding on the crane girder.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgConn_2.png" width="256" height="128" alt="Crane girder side: All welded" loading="lazy"><p><strong>All welded</strong></p><p>Gusset welded to the flange and bar welded to the gusset; no bolts.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgConn_3.png" width="256" height="128" alt="Crane girder side: Members bolted directly under the flange" loading="lazy"><p><strong>Members bolted directly under the flange</strong></p><p>No gusset: the angle lies directly under the flange and bolts go through it. The bar end stops at the web clearance line.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgConn_0.png" width="512" height="256" alt="Crane girder side: Welded gusset, bolted members" loading="lazy"><p><strong>Welded gusset, bolted members</strong></p><p>Gusset shop-welded under the girder flange; the angle is bolted to the gusset on site. Default.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgConn_1.png" width="512" height="256" alt="Crane girder side: Bolted gusset, bolted members" loading="lazy"><p><strong>Bolted gusset, bolted members</strong></p><p>Gusset bolted to the flange (Flange bolts, Flange bolt pitch); the bar is bolted to the gusset. No welding on the crane girder.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgConn_2.png" width="512" height="256" alt="Crane girder side: All welded" loading="lazy"><p><strong>All welded</strong></p><p>Gusset welded to the flange and bar welded to the gusset; no bolts.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgConn_3.png" width="512" height="256" alt="Crane girder side: Members bolted directly under the flange" loading="lazy"><p><strong>Members bolted directly under the flange</strong></p><p>No gusset: the angle lies directly under the flange and bolts go through it. The bar end stops at the web clearance line.</p></div>
         </div>
         <p class="opt-head"><span class="dlg-num">13</span><strong>Outer member side</strong> <code>sgConnO</code></p>
         <div class="feature-grid opt-grid">
-          <div class="feature"><img src="img/crane-surge/sgConnO_0.png" width="256" height="128" alt="Outer member side: Same as the crane girder side" loading="lazy"><p><strong>Same as the crane girder side</strong></p><p>The outer side uses the same connection as the crane girder side. Default.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgConnO_1.png" width="256" height="128" alt="Outer member side: Welded gusset, bolted members" loading="lazy"><p><strong>Welded gusset, bolted members</strong></p><p>Gusset shop-welded to the outer member flange, bar bolted to the gusset.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgConnO_2.png" width="256" height="128" alt="Outer member side: Bolted gusset, bolted members" loading="lazy"><p><strong>Bolted gusset, bolted members</strong></p><p>Gusset bolted to the outer member flange, bar bolted to the gusset.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgConnO_3.png" width="256" height="128" alt="Outer member side: All welded" loading="lazy"><p><strong>All welded</strong></p><p>Gusset and bar both welded on the outer side.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgConnO_4.png" width="256" height="128" alt="Outer member side: Members bolted directly under the flange" loading="lazy"><p><strong>Members bolted directly under the flange</strong></p><p>The angle is bolted directly under the outer member flange (e.g. a channel flange), no gusset.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgConnO_0.png" width="512" height="256" alt="Outer member side: Same as the crane girder side" loading="lazy"><p><strong>Same as the crane girder side</strong></p><p>The outer side uses the same connection as the crane girder side. Default.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgConnO_1.png" width="512" height="256" alt="Outer member side: Welded gusset, bolted members" loading="lazy"><p><strong>Welded gusset, bolted members</strong></p><p>Gusset shop-welded to the outer member flange, bar bolted to the gusset.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgConnO_2.png" width="512" height="256" alt="Outer member side: Bolted gusset, bolted members" loading="lazy"><p><strong>Bolted gusset, bolted members</strong></p><p>Gusset bolted to the outer member flange, bar bolted to the gusset.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgConnO_3.png" width="512" height="256" alt="Outer member side: All welded" loading="lazy"><p><strong>All welded</strong></p><p>Gusset and bar both welded on the outer side.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgConnO_4.png" width="512" height="256" alt="Outer member side: Members bolted directly under the flange" loading="lazy"><p><strong>Members bolted directly under the flange</strong></p><p>The angle is bolted directly under the outer member flange (e.g. a channel flange), no gusset.</p></div>
         </div>
         <p class="opt-head"><span class="dlg-num">14</span><strong>Gusset position</strong> <code>sgGusPos</code></p>
         <div class="feature-grid opt-grid">
-          <div class="feature"><img src="img/crane-surge/sgGusPos_0.png" width="256" height="128" alt="Gusset position: Under the flange (lapped)" loading="lazy"><p><strong>Under the flange (lapped)</strong></p><p>The gusset laps under the flange by Lap under flange and is welded to its underside. Default.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgGusPos_1.png" width="256" height="128" alt="Gusset position: Butt to the flange edge" loading="lazy"><p><strong>Butt to the flange edge</strong></p><p>The gusset lies beside the flange, underside level with it, welded to the flange edge. Welded gussets only; bolted gussets are always lapped.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgGusPos_0.png" width="512" height="256" alt="Gusset position: Under the flange (lapped)" loading="lazy"><p><strong>Under the flange (lapped)</strong></p><p>The gusset laps under the flange by Lap under flange and is welded to its underside. Default.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgGusPos_1.png" width="512" height="256" alt="Gusset position: Butt to the flange edge" loading="lazy"><p><strong>Butt to the flange edge</strong></p><p>The gusset lies beside the flange, underside level with it, welded to the flange edge. Welded gussets only; bolted gussets are always lapped.</p></div>
         </div>
         <p class="opt-head"><span class="dlg-num">15</span><strong>Gusset shape</strong> <code>sgGusShape</code></p>
         <div class="feature-grid opt-grid">
-          <div class="feature"><img src="img/crane-surge/sgGusShape_0.png" width="256" height="128" alt="Gusset shape: Corners cut along the members" loading="lazy"><p><strong>Corners cut along the members</strong></p><p>The gusset follows the bars (convex outline around the bar ends and bolts): compact and light. Default.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgGusShape_1.png" width="256" height="128" alt="Gusset shape: Rectangular" loading="lazy"><p><strong>Rectangular</strong></p><p>The bounding rectangle of that outline, edges along or square to the girder: easier to cut; same lap and bolts.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgGusShape_0.png" width="512" height="256" alt="Gusset shape: Corners cut along the members" loading="lazy"><p><strong>Corners cut along the members</strong></p><p>The gusset follows the bars (convex outline around the bar ends and bolts): compact and light. Default.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgGusShape_1.png" width="512" height="256" alt="Gusset shape: Rectangular" loading="lazy"><p><strong>Rectangular</strong></p><p>The bounding rectangle of that outline, edges along or square to the girder: easier to cut; same lap and bolts.</p></div>
         </div>
         <p class="opt-head"><span class="dlg-num">16</span><strong>Hanging leg</strong> <code>sgLeg</code></p>
         <div class="feature-grid opt-grid">
-          <div class="feature"><img src="img/crane-surge/sgLeg_0.png" width="256" height="128" alt="Hanging leg: Left" loading="lazy"><p><strong>Left</strong></p><p>The hanging leg of the angle is on the left, looking from the crane girder to the outer member. Default.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgLeg_1.png" width="256" height="128" alt="Hanging leg: Right" loading="lazy"><p><strong>Right</strong></p><p>The hanging leg is on the right; the bolt line stays where it is.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgLeg_0.png" width="512" height="256" alt="Hanging leg: Left" loading="lazy"><p><strong>Left</strong></p><p>The hanging leg of the angle is on the left, looking from the crane girder to the outer member. Default.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgLeg_1.png" width="512" height="256" alt="Hanging leg: Right" loading="lazy"><p><strong>Right</strong></p><p>The hanging leg is on the right; the bolt line stays where it is.</p></div>
         </div>
 
         <h3 id="tab-bolts-en">4.3. Bolts tab: web member bolts and bar end position</h3>
@@ -764,18 +764,18 @@
         </figure>
         <p class="opt-head"><span class="dlg-num">19</span><strong>Bolt position</strong> <code>sgBRef</code></p>
         <div class="feature-grid opt-grid">
-          <div class="feature"><img src="img/crane-surge/sgBRef_0.png" width="256" height="128" alt="Bolt position: From the flange edge (e)" loading="lazy"><p><strong>From the flange edge (e)</strong></p><p>Bolts are set by e1 / e2 from the flange edge; the bar end is cut a from the first bolt. Default.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgBRef_1.png" width="256" height="128" alt="Bolt position: From the member end (a)" loading="lazy"><p><strong>From the member end (a)</strong></p><p>The bar end is set by g1 / g2 (gusset) or by the web clearance line (direct); bolts are set a from the bar end.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgBRef_0.png" width="512" height="256" alt="Bolt position: From the flange edge (e)" loading="lazy"><p><strong>From the flange edge (e)</strong></p><p>Bolts are set by e1 / e2 from the flange edge; the bar end is cut a from the first bolt. Default.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgBRef_1.png" width="512" height="256" alt="Bolt position: From the member end (a)" loading="lazy"><p><strong>From the member end (a)</strong></p><p>The bar end is set by g1 / g2 (gusset) or by the web clearance line (direct); bolts are set a from the bar end.</p></div>
         </div>
         <p class="opt-head"><span class="dlg-num">20</span><strong>Member end cut</strong> <code>sgCut</code></p>
         <div class="feature-grid opt-grid">
-          <div class="feature"><img src="img/crane-surge/sgCut_0.png" width="256" height="128" alt="Member end cut: Square to the member" loading="lazy"><p><strong>Square to the member</strong></p><p>The bar end is cut square to the bar axis. Default.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgCut_1.png" width="256" height="128" alt="Member end cut: Parallel to the flange edge" loading="lazy"><p><strong>Parallel to the flange edge</strong></p><p>The bar end is cut parallel to the flange edge, keeping an even gap to it.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgCut_0.png" width="512" height="256" alt="Member end cut: Square to the member" loading="lazy"><p><strong>Square to the member</strong></p><p>The bar end is cut square to the bar axis. Default.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgCut_1.png" width="512" height="256" alt="Member end cut: Parallel to the flange edge" loading="lazy"><p><strong>Parallel to the flange edge</strong></p><p>The bar end is cut parallel to the flange edge, keeping an even gap to it.</p></div>
         </div>
         <p class="opt-head"><span class="dlg-num">21</span><strong>Bolt head</strong> <code>sgHead</code></p>
         <div class="feature-grid opt-grid">
-          <div class="feature"><img src="img/crane-surge/sgHead_0.png" width="256" height="128" alt="Bolt head: Top (gusset side)" loading="lazy"><p><strong>Top (gusset side)</strong></p><p>Bolt head on top (gusset or flange side), nut under the bar. Default.</p></div>
-          <div class="feature"><img src="img/crane-surge/sgHead_1.png" width="256" height="128" alt="Bolt head: Bottom" loading="lazy"><p><strong>Bottom</strong></p><p>Bolt head underneath, nut on top.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgHead_0.png" width="512" height="256" alt="Bolt head: Top (gusset side)" loading="lazy"><p><strong>Top (gusset side)</strong></p><p>Bolt head on top (gusset or flange side), nut under the bar. Default.</p></div>
+          <div class="feature"><img src="img/crane-surge/sgHead_1.png" width="512" height="256" alt="Bolt head: Bottom" loading="lazy"><p><strong>Bottom</strong></p><p>Bolt head underneath, nut on top.</p></div>
         </div>
 
         <h3 id="tab-general-en">4.4. General, About and License tabs</h3>
