@@ -1,6 +1,6 @@
 {
-  "version": "2.6P",
-  "released": "2026-12-02",
+  "version": "2.7P",
+  "released": "2026-12-05",
   "guide": "/tekla/component/peb-rafter-base.html",
   "baseUrl": "/fordownload/tekla-component/",
   "title": {
@@ -9,9 +9,9 @@
   },
   "packages": {
     "rafterbase": {
-      "file": "iVidLab.PEBRafterBase_2.6P.tsep",
+      "file": "iVidLab.PEBRafterBase_2.7P.tsep",
       "size": "521 KB",
-      "bytes": 533245,
+      "bytes": 533257,
       "range": "2016 – 2026"
     }
   },
@@ -32,12 +32,14 @@
   "notes": {
     "vi": [
       "Gối kèo dốc lên đầu cột bê tông bằng bản mã nằm ngang: cắt đầu kèo, tấm phủ, gân, bu lông neo, bản đệm, cảnh báo bố trí.",
+      "2.7: nhóm iViDLab trong danh mục khớp các gói iViDLab khác (có Crane Surge (CC6)); đã cài 2.6 thì cài đè được, không cần gỡ.",
       "2.6: tên mới PEB Rafter Base (CC7) (tìm bằng 'cc7'), nhóm iViDLab; miễn phí 180 ngày qua email; liên kết tạo bằng tên cũ cần chèn lại.",
       "Đã cài bản trước (tên \"PEB Rafter Base\"): gỡ nó trong Tekla Extension Manager trước khi cài gói này.",
       "Một gói cho Tekla 2016 – 2026."
     ],
     "en": [
       "Seats a sloped rafter on a concrete column with a horizontal base plate: end cuts, cover plate, stiffeners, anchor bolts, washer plates, layout warnings.",
+      "2.7: the iViDLab catalogue group now matches the other iViDLab packages (includes Crane Surge (CC6)); installs over 2.6 without uninstalling.",
       "2.6: new name PEB Rafter Base (CC7) (search 'cc7'), iViDLab group; free 180-day activation by email; connections made with the old name must be inserted again.",
       "If an earlier build (named \"PEB Rafter Base\") is installed, uninstall it in Tekla Extension Manager before installing this package.",
       "One package for Tekla 2016 – 2026."
