@@ -51,6 +51,7 @@
     .opt-grid .feature { padding: 12px; }
     .opt-grid img { display: block; width: 100%; height: auto; image-rendering: pixelated; background: #fff; border: 1px solid var(--border-soft); border-radius: 6px; margin-bottom: 8px; }
     .opt-grid .feature p + p { margin-top: 4px; }
+    .dlg-num { display: inline-flex; align-items: center; justify-content: center; min-width: 22px; height: 22px; padding: 0 5px; margin-right: 6px; border-radius: 11px; background: #d62828; color: #fff; font-size: 0.8rem; font-weight: 700; line-height: 1; vertical-align: 1px; }
   </style>
 </head>
 <body>
@@ -156,29 +157,33 @@
         </ul>
 
         <h3 id="tab-picture">4.1. Tab Picture: sơ đồ dàn, khoang, khe hai đầu</h3>
+        <figure class="media">
+          <img src="img/crane-surge/dlg-picture.png" width="784" height="626" alt="Tab Picture: số đỏ ứng với số trong bảng bên dưới" loading="lazy">
+          <figcaption>Tab Picture: số đỏ ứng với số trong bảng bên dưới.</figcaption>
+        </figure>
         <div class="table-wrap">
           <table>
             <thead><tr><th>Ô trên hộp thoại</th><th>Mặc định</th><th>Ý nghĩa</th></tr></thead>
             <tbody>
-              <tr><td><strong>Panels (0 = auto)</strong><br><code>sgNPanel</code></td><td>0</td><td>Số khoang của dàn. Để 0 thì component tự tính số khoang theo ô <strong>Target panel length</strong>.</td></tr>
-              <tr><td><strong>Target panel length</strong><br><code>sgPanel</code></td><td>1500</td><td>Chiều dài khoang mong muốn. Khi Panels = 0, số khoang = chiều dài dàn chia cho giá trị này rồi làm tròn. Khi chọn <em>Middle panels at the target length</em>, mọi khoang giữa dài đúng giá trị này.</td></tr>
-              <tr><td><strong>Start setback</strong><br><code>sgSetS</code></td><td>100</td><td>Khe đầu nhịp: đo dọc dầm, từ đầu đoạn chung của hai cấu kiện tới nút đầu tiên. Dùng để tránh cột hoặc tie-back.</td></tr>
-              <tr><td><strong>End setback</strong><br><code>sgSetE</code></td><td>100</td><td>Khe cuối nhịp: từ nút cuối tới cuối đoạn chung của hai cấu kiện.</td></tr>
-              <tr><td><strong>Pattern</strong><br><code>sgPattern</code></td><td>Warren</td><td>Sơ đồ thanh bụng.
+              <tr><td><span class="dlg-num">1</span><strong>Panels (0 = auto)</strong><br><code>sgNPanel</code></td><td>0</td><td>Số khoang của dàn. Để 0 thì component tự tính số khoang theo ô <strong>Target panel length</strong>.</td></tr>
+              <tr><td><span class="dlg-num">2</span><strong>Target panel length</strong><br><code>sgPanel</code></td><td>1500</td><td>Chiều dài khoang mong muốn. Khi Panels = 0, số khoang = chiều dài dàn chia cho giá trị này rồi làm tròn. Khi chọn <em>Middle panels at the target length</em>, mọi khoang giữa dài đúng giá trị này.</td></tr>
+              <tr><td><span class="dlg-num">3</span><strong>Start setback</strong><br><code>sgSetS</code></td><td>100</td><td>Khe đầu nhịp: đo dọc dầm, từ đầu đoạn chung của hai cấu kiện tới nút đầu tiên. Dùng để tránh cột hoặc tie-back.</td></tr>
+              <tr><td><span class="dlg-num">4</span><strong>End setback</strong><br><code>sgSetE</code></td><td>100</td><td>Khe cuối nhịp: từ nút cuối tới cuối đoạn chung của hai cấu kiện.</td></tr>
+              <tr><td><span class="dlg-num">5</span><strong>Pattern</strong><br><code>sgPattern</code></td><td>Warren</td><td>Sơ đồ thanh bụng.
                 <ul>
                   <li><em>Warren</em>: thanh chéo đổi chiều liên tiếp, nút xen kẽ trên hai cánh.</li>
                   <li><em>Warren + verticals</em>: Warren có thêm thanh đứng tại mọi nút.</li>
                   <li><em>N (Pratt)</em>: mỗi khoang một thanh đứng và một thanh chéo.</li>
                   <li><em>X</em>: mỗi khoang hai thanh chéo cắt nhau.</li>
                 </ul></td></tr>
-              <tr><td><strong>First node (Warren)</strong><br><code>sgStart</code></td><td>On the crane girder</td><td>Chỉ dùng cho Warren: nút đầu tiên nằm trên cánh dầm cầu trục (<em>On the crane girder</em>) hay trên cấu kiện ngoài (<em>On the outer member</em>). Đổi ô này sẽ lật chiều toàn bộ thanh chéo.</td></tr>
-              <tr><td><strong>End verticals</strong><br><code>sgEndVert</code></td><td>Yes</td><td>Có (<em>Yes</em>) hay không (<em>No</em>) thanh đứng ở hai đầu dàn. Áp cho mọi sơ đồ.</td></tr>
-              <tr><td><strong>N diagonals</strong><br><code>sgSym</code></td><td>Symmetric</td><td>Chỉ dùng cho sơ đồ N.
+              <tr><td><span class="dlg-num">6</span><strong>First node (Warren)</strong><br><code>sgStart</code></td><td>On the crane girder</td><td>Chỉ dùng cho Warren: nút đầu tiên nằm trên cánh dầm cầu trục (<em>On the crane girder</em>) hay trên cấu kiện ngoài (<em>On the outer member</em>). Đổi ô này sẽ lật chiều toàn bộ thanh chéo.</td></tr>
+              <tr><td><span class="dlg-num">7</span><strong>End verticals</strong><br><code>sgEndVert</code></td><td>Yes</td><td>Có (<em>Yes</em>) hay không (<em>No</em>) thanh đứng ở hai đầu dàn. Áp cho mọi sơ đồ.</td></tr>
+              <tr><td><span class="dlg-num">8</span><strong>N diagonals</strong><br><code>sgSym</code></td><td>Symmetric</td><td>Chỉ dùng cho sơ đồ N.
                 <ul>
                   <li><em>Symmetric</em>: thanh chéo đối xứng qua giữa nhịp; nửa phải đối xứng với nửa trái.</li>
                   <li><em>One direction</em>: mọi khoang chéo cùng một chiều.</li>
                 </ul></td></tr>
-              <tr><td><strong>Panel lengths</strong><br><code>sgPanMode</code></td><td>All panels equal</td><td>Cách chia khoang.
+              <tr><td><span class="dlg-num">9</span><strong>Panel lengths</strong><br><code>sgPanMode</code></td><td>All panels equal</td><td>Cách chia khoang.
                 <ul>
                   <li><em>All panels equal</em>: chiều dài dàn chia đều cho số khoang.</li>
                   <li><em>Middle panels at the target length, end panels equal</em>: mọi khoang giữa dài đúng <strong>Target panel length</strong>; khoang đầu và khoang cuối bằng nhau, chia phần còn lại. Khi Panels = 0, hai khoang đầu được giữ trong khoảng 0,75–1,25 lần chiều dài mong muốn.</li>
@@ -186,43 +191,47 @@
             </tbody>
           </table>
         </div>
-        <p class="opt-head"><strong>Pattern</strong> <code>sgPattern</code></p>
+        <p class="opt-head"><span class="dlg-num">5</span><strong>Pattern</strong> <code>sgPattern</code></p>
         <div class="feature-grid opt-grid">
           <div class="feature"><img src="img/crane-surge/sgPattern_0.png" width="256" height="128" alt="Pattern: Warren" loading="lazy"><p><strong>Warren</strong></p><p>Thanh chéo đổi chiều liên tiếp, nút nằm xen kẽ trên hai cánh. Ít thanh nhất, là sơ đồ mặc định.</p></div>
           <div class="feature"><img src="img/crane-surge/sgPattern_1.png" width="256" height="128" alt="Pattern: Warren + verticals" loading="lazy"><p><strong>Warren + verticals</strong></p><p>Warren có thêm thanh đứng tại mọi nút. Khoang ngắn hơn, nút cứng hơn, nhiều thanh hơn.</p></div>
           <div class="feature"><img src="img/crane-surge/sgPattern_2.png" width="256" height="128" alt="Pattern: N (Pratt)" loading="lazy"><p><strong>N (Pratt)</strong></p><p>Mỗi khoang một thanh đứng và một thanh chéo. Chiều thanh chéo chỉnh ở ô N diagonals.</p></div>
           <div class="feature"><img src="img/crane-surge/sgPattern_3.png" width="256" height="128" alt="Pattern: X" loading="lazy"><p><strong>X</strong></p><p>Mỗi khoang hai thanh chéo cắt nhau, có thanh đứng ở hai đầu khoang.</p></div>
         </div>
-        <p class="opt-head"><strong>First node (Warren)</strong> <code>sgStart</code></p>
+        <p class="opt-head"><span class="dlg-num">6</span><strong>First node (Warren)</strong> <code>sgStart</code></p>
         <div class="feature-grid opt-grid">
           <div class="feature"><img src="img/crane-surge/sgStart_0.png" width="256" height="128" alt="First node (Warren): On the crane girder" loading="lazy"><p><strong>On the crane girder</strong></p><p>Nút đầu tiên (chấm đen) nằm trên cánh dầm cầu trục; thanh chéo đầu tiên đi từ dầm ra cấu kiện ngoài.</p></div>
           <div class="feature"><img src="img/crane-surge/sgStart_1.png" width="256" height="128" alt="First node (Warren): On the outer member" loading="lazy"><p><strong>On the outer member</strong></p><p>Nút đầu tiên nằm trên cấu kiện ngoài; toàn bộ thanh chéo lật chiều so với lựa chọn trên.</p></div>
         </div>
-        <p class="opt-head"><strong>End verticals</strong> <code>sgEndVert</code></p>
+        <p class="opt-head"><span class="dlg-num">7</span><strong>End verticals</strong> <code>sgEndVert</code></p>
         <div class="feature-grid opt-grid">
           <div class="feature"><img src="img/crane-surge/sgEndVert_0.png" width="256" height="128" alt="End verticals: Yes" loading="lazy"><p><strong>Yes</strong></p><p>Có thanh đứng ở hai đầu dàn, khép kín khoang đầu và khoang cuối.</p></div>
           <div class="feature"><img src="img/crane-surge/sgEndVert_1.png" width="256" height="128" alt="End verticals: No" loading="lazy"><p><strong>No</strong></p><p>Không có thanh đứng hai đầu (nét đứt); dàn bắt đầu và kết thúc bằng thanh chéo.</p></div>
         </div>
-        <p class="opt-head"><strong>N diagonals</strong> <code>sgSym</code></p>
+        <p class="opt-head"><span class="dlg-num">8</span><strong>N diagonals</strong> <code>sgSym</code></p>
         <div class="feature-grid opt-grid">
           <div class="feature"><img src="img/crane-surge/sgSym_0.png" width="256" height="128" alt="N diagonals: Symmetric" loading="lazy"><p><strong>Symmetric</strong></p><p>Thanh chéo đối xứng qua giữa nhịp: hai nửa dàn chéo ngược chiều nhau.</p></div>
           <div class="feature"><img src="img/crane-surge/sgSym_1.png" width="256" height="128" alt="N diagonals: One direction" loading="lazy"><p><strong>One direction</strong></p><p>Mọi khoang chéo cùng một chiều suốt nhịp.</p></div>
         </div>
-        <p class="opt-head"><strong>Panel lengths</strong> <code>sgPanMode</code></p>
+        <p class="opt-head"><span class="dlg-num">9</span><strong>Panel lengths</strong> <code>sgPanMode</code></p>
         <div class="feature-grid opt-grid">
           <div class="feature"><img src="img/crane-surge/sgPanMode_0.png" width="256" height="128" alt="Panel lengths: All panels equal" loading="lazy"><p><strong>All panels equal</strong></p><p>Chiều dài dàn chia đều cho số khoang; mọi khoang dài bằng nhau.</p></div>
           <div class="feature"><img src="img/crane-surge/sgPanMode_1.png" width="256" height="128" alt="Panel lengths: Middle panels at the target length, end panels equal" loading="lazy"><p><strong>Middle panels at the target length, end panels equal</strong></p><p>Các khoang giữa dài đúng Target panel length; khoang đầu và khoang cuối bằng nhau, nhận phần còn lại (nét đứt).</p></div>
         </div>
 
         <h3 id="tab-parts">4.2. Tab Parts: thanh bụng, bản mã, kiểu nối</h3>
+        <figure class="media">
+          <img src="img/crane-surge/dlg-parts.png" width="784" height="626" alt="Tab Parts: số đỏ ứng với số trong các bảng bên dưới" loading="lazy">
+          <figcaption>Tab Parts: số đỏ ứng với số trong các bảng bên dưới.</figcaption>
+        </figure>
         <p><strong>Bảng chi tiết (phần trên của tab).</strong> Mỗi dòng có các cột <strong>Profile / thickness</strong>, <strong>Pos_No</strong> (tiền tố + số bắt đầu), <strong>Material</strong>, <strong>Name</strong>, <strong>Finish</strong>.</p>
         <div class="table-wrap">
           <table>
             <thead><tr><th>Dòng</th><th>Mặc định</th><th>Ý nghĩa</th></tr></thead>
             <tbody>
-              <tr><td><strong>Web member</strong><br><code>sgBarProf</code><br><code>sgBarPfx</code><br><code>sgBarNo</code><br><code>sgBarMat</code><br><code>sgBarName</code><br><code>sgBarFin</code></td><td>L75*75*6 · sb / 1 · SS400 · SURGE BRACE · (trống)</td><td>Thanh bụng là thép góc: cánh dài áp mặt dưới bản mã, cánh kia thõng xuống. Mọi thanh của dàn (chéo và đứng) dùng chung profile này.</td></tr>
-              <tr><td><strong>Member assembly</strong><br><code>sgBarAPfx</code><br><code>sgBarANo</code></td><td>SB / 1</td><td>Tiền tố và số bắt đầu của assembly thanh bụng. Thanh bụng là assembly rời, bắt bu-lông ở công trường.</td></tr>
-              <tr><td><strong>Gusset</strong><br><code>sgGusT</code><br><code>sgGusPfx</code><br><code>sgGusNo</code><br><code>sgGusMat</code><br><code>sgGusName</code><br><code>sgGusFin</code></td><td>10 · gp / 1 · SS400 · GUSSET · (trống)</td><td>Chiều dày và thông tin chi tiết của bản mã nút. Bản mã hàn xưởng vào cánh thuộc assembly của cấu kiện mà nó hàn vào: dầm cầu trục hoặc cấu kiện ngoài.</td></tr>
+              <tr><td><span class="dlg-num">1</span><strong>Web member</strong><br><code>sgBarProf</code><br><code>sgBarPfx</code><br><code>sgBarNo</code><br><code>sgBarMat</code><br><code>sgBarName</code><br><code>sgBarFin</code></td><td>L75*75*6 · sb / 1 · SS400 · SURGE BRACE · (trống)</td><td>Thanh bụng là thép góc: cánh dài áp mặt dưới bản mã, cánh kia thõng xuống. Mọi thanh của dàn (chéo và đứng) dùng chung profile này.</td></tr>
+              <tr><td><span class="dlg-num">2</span><strong>Member assembly</strong><br><code>sgBarAPfx</code><br><code>sgBarANo</code></td><td>SB / 1</td><td>Tiền tố và số bắt đầu của assembly thanh bụng. Thanh bụng là assembly rời, bắt bu-lông ở công trường.</td></tr>
+              <tr><td><span class="dlg-num">3</span><strong>Gusset</strong><br><code>sgGusT</code><br><code>sgGusPfx</code><br><code>sgGusNo</code><br><code>sgGusMat</code><br><code>sgGusName</code><br><code>sgGusFin</code></td><td>10 · gp / 1 · SS400 · GUSSET · (trống)</td><td>Chiều dày và thông tin chi tiết của bản mã nút. Bản mã hàn xưởng vào cánh thuộc assembly của cấu kiện mà nó hàn vào: dầm cầu trục hoặc cấu kiện ngoài.</td></tr>
             </tbody>
           </table>
         </div>
@@ -231,14 +240,14 @@
           <table>
             <thead><tr><th>Ô trên hộp thoại</th><th>Mặc định</th><th>Ý nghĩa</th></tr></thead>
             <tbody>
-              <tr><td><strong>Lap under flange</strong><br><code>sgGusLap</code></td><td>60</td><td>Phần bản mã chồng dưới cánh, đo từ mép cánh vào trong. Nếu chạm bụng và góc lượn của cấu kiện thì tự rút ngắn, kèm cảnh báo.</td></tr>
-              <tr><td><strong>Edge margin</strong><br><code>sgGusMrg</code></td><td>30</td><td>Lề từ mép bản mã tới tâm bu-lông.</td></tr>
-              <tr><td><strong>Clearance to web</strong><br><code>sgWebClr</code></td><td>10</td><td>Khe từ mép bản mã tới bụng cộng góc lượn của cấu kiện cánh. Đây là giới hạn trong cùng của bản mã dưới cánh. Với kiểu bắt thẳng dưới cánh, đầu thanh cũng dừng ở đường này.</td></tr>
-              <tr><td><strong>Weld size</strong><br><code>sgGusWeld</code></td><td>6</td><td>Cạnh mối hàn góc giữa bản mã và cánh. Ở kiểu <em>All welded</em>, đây cũng là mối hàn giữa thanh và bản mã.</td></tr>
-              <tr><td><strong>Flange bolts (bolted)</strong><br><code>sgFlBolts</code></td><td>2</td><td>Chỉ dùng cho kiểu <em>Bolted gusset</em>: số bu-lông nối bản mã vào cánh, xếp một hàng dọc dầm.</td></tr>
-              <tr><td><strong>Flange bolt pitch</strong><br><code>sgFlPitch</code></td><td>80</td><td>Chỉ dùng cho kiểu <em>Bolted gusset</em>: bước của hàng bu-lông bản mã – cánh.</td></tr>
-              <tr><td><strong>Gauge (0 = auto)</strong><br><code>sgGauge</code></td><td>0</td><td>Khoảng từ gót thép góc tới đường bu-lông. Để 0 thì lấy theo bề rộng cánh: L75 là 40, L90 là 50, …</td></tr>
-              <tr><td><strong>Opposite holes</strong><br><code>sgOppHole</code></td><td>No</td><td>Khoan lỗ (không đặt bu-lông) ở cánh của cấu kiện bên kia, đối diện mỗi bu-lông xuyên cánh. Lỗ cùng vị trí dọc dầm, cùng khoảng cách tới mép cánh, cùng cỡ lỗ và lỗ ô-van, để hai cấu kiện có cùng sơ đồ lỗ.
+              <tr><td><span class="dlg-num">4</span><strong>Lap under flange</strong><br><code>sgGusLap</code></td><td>60</td><td>Phần bản mã chồng dưới cánh, đo từ mép cánh vào trong. Nếu chạm bụng và góc lượn của cấu kiện thì tự rút ngắn, kèm cảnh báo.</td></tr>
+              <tr><td><span class="dlg-num">5</span><strong>Edge margin</strong><br><code>sgGusMrg</code></td><td>30</td><td>Lề từ mép bản mã tới tâm bu-lông.</td></tr>
+              <tr><td><span class="dlg-num">6</span><strong>Clearance to web</strong><br><code>sgWebClr</code></td><td>10</td><td>Khe từ mép bản mã tới bụng cộng góc lượn của cấu kiện cánh. Đây là giới hạn trong cùng của bản mã dưới cánh. Với kiểu bắt thẳng dưới cánh, đầu thanh cũng dừng ở đường này.</td></tr>
+              <tr><td><span class="dlg-num">7</span><strong>Weld size</strong><br><code>sgGusWeld</code></td><td>6</td><td>Cạnh mối hàn góc giữa bản mã và cánh. Ở kiểu <em>All welded</em>, đây cũng là mối hàn giữa thanh và bản mã.</td></tr>
+              <tr><td><span class="dlg-num">8</span><strong>Flange bolts (bolted)</strong><br><code>sgFlBolts</code></td><td>2</td><td>Chỉ dùng cho kiểu <em>Bolted gusset</em>: số bu-lông nối bản mã vào cánh, xếp một hàng dọc dầm.</td></tr>
+              <tr><td><span class="dlg-num">9</span><strong>Flange bolt pitch</strong><br><code>sgFlPitch</code></td><td>80</td><td>Chỉ dùng cho kiểu <em>Bolted gusset</em>: bước của hàng bu-lông bản mã – cánh.</td></tr>
+              <tr><td><span class="dlg-num">10</span><strong>Gauge (0 = auto)</strong><br><code>sgGauge</code></td><td>0</td><td>Khoảng từ gót thép góc tới đường bu-lông. Để 0 thì lấy theo bề rộng cánh: L75 là 40, L90 là 50, …</td></tr>
+              <tr><td><span class="dlg-num">11</span><strong>Opposite holes</strong><br><code>sgOppHole</code></td><td>No</td><td>Khoan lỗ (không đặt bu-lông) ở cánh của cấu kiện bên kia, đối diện mỗi bu-lông xuyên cánh. Lỗ cùng vị trí dọc dầm, cùng khoảng cách tới mép cánh, cùng cỡ lỗ và lỗ ô-van, để hai cấu kiện có cùng sơ đồ lỗ.
                 <ul>
                   <li><em>No</em>: không khoan.</li>
                   <li><em>Crane girder</em>: lỗ ở dầm cầu trục, đối diện các bu-lông bên cấu kiện ngoài.</li>
@@ -253,37 +262,37 @@
           <table>
             <thead><tr><th>Ô trên hộp thoại</th><th>Mặc định</th><th>Ý nghĩa</th></tr></thead>
             <tbody>
-              <tr><td><strong>Crane girder side</strong><br><code>sgConn</code></td><td>Welded gusset, bolted members</td><td>Cách nối thanh bụng vào cánh dầm cầu trục.
+              <tr><td><span class="dlg-num">12</span><strong>Crane girder side</strong><br><code>sgConn</code></td><td>Welded gusset, bolted members</td><td>Cách nối thanh bụng vào cánh dầm cầu trục.
                 <ul>
                   <li><em>Welded gusset, bolted members</em>: bản mã hàn xưởng vào cánh, thanh bắt bu-lông vào bản mã ở công trường.</li>
                   <li><em>Bolted gusset, bolted members</em>: bản mã bắt bu-lông vào cánh, dùng các ô Flange bolts và Flange bolt pitch.</li>
                   <li><em>All welded</em>: bản mã hàn vào cánh và thanh hàn vào bản mã, không bu-lông.</li>
                   <li><em>Members bolted directly under the flange</em>: thép góc áp thẳng mặt dưới cánh, bu-lông xuyên cánh, không có bản mã.</li>
                 </ul></td></tr>
-              <tr><td><strong>Outer member side</strong><br><code>sgConnO</code></td><td>Same as the crane girder side</td><td>Cách nối ở phía cấu kiện ngoài: <em>Same as the crane girder side</em>, hoặc một trong bốn kiểu trên, chọn riêng. Ví dụ: phía dầm dùng bản mã hàn, phía ngoài bắt thẳng thanh vào cánh thép C.</td></tr>
-              <tr><td><strong>Gusset position</strong><br><code>sgGusPos</code></td><td>Under the flange (lapped)</td><td>Vị trí bản mã.
+              <tr><td><span class="dlg-num">13</span><strong>Outer member side</strong><br><code>sgConnO</code></td><td>Same as the crane girder side</td><td>Cách nối ở phía cấu kiện ngoài: <em>Same as the crane girder side</em>, hoặc một trong bốn kiểu trên, chọn riêng. Ví dụ: phía dầm dùng bản mã hàn, phía ngoài bắt thẳng thanh vào cánh thép C.</td></tr>
+              <tr><td><span class="dlg-num">14</span><strong>Gusset position</strong><br><code>sgGusPos</code></td><td>Under the flange (lapped)</td><td>Vị trí bản mã.
                 <ul>
                   <li><em>Under the flange (lapped)</em>: bản mã chồng dưới cánh và hàn vào cánh.</li>
                   <li><em>Butt to the flange edge</em>: bản mã nằm cạnh cánh, mặt dưới ngang mặt dưới cánh, hàn vào mép cánh.</li>
                 </ul>
                 Bản mã bắt bu-lông luôn nằm chồng dưới cánh.</td></tr>
-              <tr><td><strong>Gusset shape</strong><br><code>sgGusShape</code></td><td>Corners cut along the members</td><td>Hình bản mã.
+              <tr><td><span class="dlg-num">15</span><strong>Gusset shape</strong><br><code>sgGusShape</code></td><td>Corners cut along the members</td><td>Hình bản mã.
                 <ul>
                   <li><em>Corners cut along the members</em>: bản mã ôm theo các thanh, là đường bao lồi quanh đầu thanh.</li>
                   <li><em>Rectangular</em>: hình chữ nhật bao ngoài đường đó, cạnh song song hoặc vuông góc với dầm; phần chồng và bu-lông giữ nguyên.</li>
                 </ul></td></tr>
-              <tr><td><strong>Hanging leg</strong><br><code>sgLeg</code></td><td>Left</td><td>Cánh thõng xuống của thép góc nằm bên trái (<em>Left</em>) hay bên phải (<em>Right</em>), nhìn từ dầm cầu trục sang cấu kiện ngoài.</td></tr>
+              <tr><td><span class="dlg-num">16</span><strong>Hanging leg</strong><br><code>sgLeg</code></td><td>Left</td><td>Cánh thõng xuống của thép góc nằm bên trái (<em>Left</em>) hay bên phải (<em>Right</em>), nhìn từ dầm cầu trục sang cấu kiện ngoài.</td></tr>
             </tbody>
           </table>
         </div>
-        <p class="opt-head"><strong>Crane girder side</strong> <code>sgConn</code></p>
+        <p class="opt-head"><span class="dlg-num">12</span><strong>Crane girder side</strong> <code>sgConn</code></p>
         <div class="feature-grid opt-grid">
           <div class="feature"><img src="img/crane-surge/sgConn_0.png" width="256" height="128" alt="Crane girder side: Welded gusset, bolted members" loading="lazy"><p><strong>Welded gusset, bolted members</strong></p><p>Bản mã hàn xưởng vào mặt dưới cánh dầm; thanh góc bắt bu-lông vào bản mã ở công trường. Mặc định.</p></div>
           <div class="feature"><img src="img/crane-surge/sgConn_1.png" width="256" height="128" alt="Crane girder side: Bolted gusset, bolted members" loading="lazy"><p><strong>Bolted gusset, bolted members</strong></p><p>Bản mã bắt bu-lông vào cánh (ô Flange bolts, Flange bolt pitch); thanh bắt bu-lông vào bản mã. Không hàn lên dầm cầu trục.</p></div>
           <div class="feature"><img src="img/crane-surge/sgConn_2.png" width="256" height="128" alt="Crane girder side: All welded" loading="lazy"><p><strong>All welded</strong></p><p>Bản mã hàn vào cánh, thanh hàn vào bản mã; không có bu-lông.</p></div>
           <div class="feature"><img src="img/crane-surge/sgConn_3.png" width="256" height="128" alt="Crane girder side: Members bolted directly under the flange" loading="lazy"><p><strong>Members bolted directly under the flange</strong></p><p>Không có bản mã: thép góc áp thẳng mặt dưới cánh, bu-lông xuyên cánh. Đầu thanh dừng ở đường khe tới bụng.</p></div>
         </div>
-        <p class="opt-head"><strong>Outer member side</strong> <code>sgConnO</code></p>
+        <p class="opt-head"><span class="dlg-num">13</span><strong>Outer member side</strong> <code>sgConnO</code></p>
         <div class="feature-grid opt-grid">
           <div class="feature"><img src="img/crane-surge/sgConnO_0.png" width="256" height="128" alt="Outer member side: Same as the crane girder side" loading="lazy"><p><strong>Same as the crane girder side</strong></p><p>Phía cấu kiện ngoài dùng đúng kiểu nối đã chọn cho phía dầm cầu trục. Mặc định.</p></div>
           <div class="feature"><img src="img/crane-surge/sgConnO_1.png" width="256" height="128" alt="Outer member side: Welded gusset, bolted members" loading="lazy"><p><strong>Welded gusset, bolted members</strong></p><p>Bản mã hàn xưởng vào cánh cấu kiện ngoài, thanh bắt bu-lông vào bản mã.</p></div>
@@ -291,38 +300,42 @@
           <div class="feature"><img src="img/crane-surge/sgConnO_3.png" width="256" height="128" alt="Outer member side: All welded" loading="lazy"><p><strong>All welded</strong></p><p>Bản mã và thanh đều hàn ở phía cấu kiện ngoài.</p></div>
           <div class="feature"><img src="img/crane-surge/sgConnO_4.png" width="256" height="128" alt="Outer member side: Members bolted directly under the flange" loading="lazy"><p><strong>Members bolted directly under the flange</strong></p><p>Thép góc bắt bu-lông thẳng vào mặt dưới cánh cấu kiện ngoài (ví dụ cánh thép C), không bản mã.</p></div>
         </div>
-        <p class="opt-head"><strong>Gusset position</strong> <code>sgGusPos</code></p>
+        <p class="opt-head"><span class="dlg-num">14</span><strong>Gusset position</strong> <code>sgGusPos</code></p>
         <div class="feature-grid opt-grid">
           <div class="feature"><img src="img/crane-surge/sgGusPos_0.png" width="256" height="128" alt="Gusset position: Under the flange (lapped)" loading="lazy"><p><strong>Under the flange (lapped)</strong></p><p>Bản mã chồng dưới cánh một đoạn Lap under flange và hàn vào mặt dưới cánh. Mặc định.</p></div>
           <div class="feature"><img src="img/crane-surge/sgGusPos_1.png" width="256" height="128" alt="Gusset position: Butt to the flange edge" loading="lazy"><p><strong>Butt to the flange edge</strong></p><p>Bản mã nằm cạnh cánh, mặt dưới ngang mặt dưới cánh, hàn vào mép cánh. Chỉ áp cho bản mã hàn; bản mã bắt bu-lông luôn chồng dưới cánh.</p></div>
         </div>
-        <p class="opt-head"><strong>Gusset shape</strong> <code>sgGusShape</code></p>
+        <p class="opt-head"><span class="dlg-num">15</span><strong>Gusset shape</strong> <code>sgGusShape</code></p>
         <div class="feature-grid opt-grid">
           <div class="feature"><img src="img/crane-surge/sgGusShape_0.png" width="256" height="128" alt="Gusset shape: Corners cut along the members" loading="lazy"><p><strong>Corners cut along the members</strong></p><p>Bản mã ôm theo các thanh (đường bao lồi quanh đầu thanh và bu-lông), gọn và nhẹ. Mặc định.</p></div>
           <div class="feature"><img src="img/crane-surge/sgGusShape_1.png" width="256" height="128" alt="Gusset shape: Rectangular" loading="lazy"><p><strong>Rectangular</strong></p><p>Bản mã chữ nhật bao ngoài hình trên, cạnh song song hoặc vuông góc với dầm; dễ cắt, phần chồng và bu-lông giữ nguyên.</p></div>
         </div>
-        <p class="opt-head"><strong>Hanging leg</strong> <code>sgLeg</code></p>
+        <p class="opt-head"><span class="dlg-num">16</span><strong>Hanging leg</strong> <code>sgLeg</code></p>
         <div class="feature-grid opt-grid">
           <div class="feature"><img src="img/crane-surge/sgLeg_0.png" width="256" height="128" alt="Hanging leg: Left" loading="lazy"><p><strong>Left</strong></p><p>Cánh thõng xuống của thép góc nằm bên trái, nhìn từ dầm cầu trục sang cấu kiện ngoài. Mặc định.</p></div>
           <div class="feature"><img src="img/crane-surge/sgLeg_1.png" width="256" height="128" alt="Hanging leg: Right" loading="lazy"><p><strong>Right</strong></p><p>Cánh thõng xuống nằm bên phải; đường bu-lông giữ nguyên vị trí.</p></div>
         </div>
 
         <h3 id="tab-bolts">4.3. Tab Bolts: bu-lông thanh bụng và vị trí đầu thanh</h3>
+        <figure class="media">
+          <img src="img/crane-surge/dlg-bolts.png" width="784" height="626" alt="Tab Bolts: số đỏ ứng với số trong các bảng bên dưới" loading="lazy">
+          <figcaption>Tab Bolts: số đỏ ứng với số trong các bảng bên dưới.</figcaption>
+        </figure>
         <p><strong>Khung bu-lông kiểu Tekla (phần trên của tab).</strong> Dùng cho bu-lông nối thanh bụng với bản mã, hoặc thanh với cánh ở kiểu bắt thẳng. Các ô giống hộp thoại bu-lông của Tekla:</p>
         <div class="table-wrap">
           <table>
             <thead><tr><th>Ô trên hộp thoại</th><th>Mặc định</th><th>Ý nghĩa</th></tr></thead>
             <tbody>
-              <tr><td><strong>Bolt size</strong>, <strong>Bolt standard</strong><br><code>sgBoltSize</code><br><code>sgBoltStd</code></td><td>16 · 7990</td><td>Cỡ và tiêu chuẩn bu-lông, chọn trong danh mục bu-lông của Tekla. Đổi tiêu chuẩn thì danh sách cỡ cập nhật theo.</td></tr>
-              <tr><td><strong>Tolerance</strong><br><code>sgBoltTol</code></td><td>2</td><td>Dung sai lỗ: đường kính lỗ bằng cỡ bu-lông cộng giá trị này.</td></tr>
-              <tr><td><strong>Thread in mat</strong><br><code>sgThread</code></td><td>Default</td><td>Ren nằm trong vật liệu: <em>Default</em>, <em>No</em>, <em>Yes</em>.</td></tr>
-              <tr><td><strong>Site / Workshop</strong><br><code>sgSite</code></td><td>Site</td><td>Bu-lông công trường hay bu-lông xưởng.</td></tr>
-              <tr><td><strong>Slot X</strong>, <strong>Slot Y</strong><br><code>sgSlot</code><br><code>sgSlotY</code></td><td>20 · 0</td><td>Lỗ ô-van. Slot X là phần dài thêm dọc hàng bu-lông, tức dọc thanh; Slot Y là phần dài thêm theo chiều ngang. Với lỗ rộng (<em>Oversized</em>), Slot X là phần nới đường kính.</td></tr>
-              <tr><td><strong>Hole type</strong><br><code>sgHole</code></td><td>Default</td><td>Kiểu lỗ: <em>Default</em> (lỗ tròn), <em>Slotted</em> (ô-van), <em>Oversized</em> (lỗ rộng).</td></tr>
-              <tr><td><strong>Rotate slots</strong><br><code>sgSlotRot</code></td><td>Default</td><td>Xoay lỗ ô-van: <em>Default</em>, <em>Odd</em>, <em>Even</em>, <em>Parallel</em>, như trong Tekla.</td></tr>
-              <tr><td><strong>Slots in</strong><br><code>sgSlotIn</code></td><td>Member</td><td>Chi tiết nào có lỗ ô-van: <em>Member</em> (thanh bụng), <em>Gusset</em> (bản mã), <em>Both</em> (cả hai).</td></tr>
-              <tr><td><strong>Bolt / Washer 1–3 / Nut 1–2</strong><br><code>sgBolt</code><br><code>sgWasher1</code>…<code>sgNut2</code></td><td>Bolt, Washer 3, Nut 1 bật</td><td>Bật hoặc tắt thân bu-lông, từng long đen, từng đai ốc. Ô tick <strong>Effect in modify</strong> bật hoặc tắt cùng lúc cả nhóm này khi Modify.</td></tr>
-              <tr><td><strong>Extra length</strong><br><code>sgExtraLen</code></td><td>0</td><td>Chiều dài cộng thêm của bu-lông.</td></tr>
+              <tr><td><span class="dlg-num">1</span><strong>Bolt size</strong>, <strong>Bolt standard</strong><br><code>sgBoltSize</code><br><code>sgBoltStd</code></td><td>16 · 7990</td><td>Cỡ và tiêu chuẩn bu-lông, chọn trong danh mục bu-lông của Tekla. Đổi tiêu chuẩn thì danh sách cỡ cập nhật theo.</td></tr>
+              <tr><td><span class="dlg-num">2</span><strong>Tolerance</strong><br><code>sgBoltTol</code></td><td>2</td><td>Dung sai lỗ: đường kính lỗ bằng cỡ bu-lông cộng giá trị này.</td></tr>
+              <tr><td><span class="dlg-num">3</span><strong>Thread in mat</strong><br><code>sgThread</code></td><td>Default</td><td>Ren nằm trong vật liệu: <em>Default</em>, <em>No</em>, <em>Yes</em>.</td></tr>
+              <tr><td><span class="dlg-num">4</span><strong>Site / Workshop</strong><br><code>sgSite</code></td><td>Site</td><td>Bu-lông công trường hay bu-lông xưởng.</td></tr>
+              <tr><td><span class="dlg-num">5</span><strong>Slot X</strong>, <strong>Slot Y</strong><br><code>sgSlot</code><br><code>sgSlotY</code></td><td>20 · 0</td><td>Lỗ ô-van. Slot X là phần dài thêm dọc hàng bu-lông, tức dọc thanh; Slot Y là phần dài thêm theo chiều ngang. Với lỗ rộng (<em>Oversized</em>), Slot X là phần nới đường kính.</td></tr>
+              <tr><td><span class="dlg-num">6</span><strong>Hole type</strong><br><code>sgHole</code></td><td>Default</td><td>Kiểu lỗ: <em>Default</em> (lỗ tròn), <em>Slotted</em> (ô-van), <em>Oversized</em> (lỗ rộng).</td></tr>
+              <tr><td><span class="dlg-num">7</span><strong>Rotate slots</strong><br><code>sgSlotRot</code></td><td>Default</td><td>Xoay lỗ ô-van: <em>Default</em>, <em>Odd</em>, <em>Even</em>, <em>Parallel</em>, như trong Tekla.</td></tr>
+              <tr><td><span class="dlg-num">8</span><strong>Slots in</strong><br><code>sgSlotIn</code></td><td>Member</td><td>Chi tiết nào có lỗ ô-van: <em>Member</em> (thanh bụng), <em>Gusset</em> (bản mã), <em>Both</em> (cả hai).</td></tr>
+              <tr><td><span class="dlg-num">9</span><strong>Bolt / Washer 1–3 / Nut 1–2</strong><br><code>sgBolt</code><br><code>sgWasher1</code>…<code>sgNut2</code></td><td>Bolt, Washer 3, Nut 1 bật</td><td>Bật hoặc tắt thân bu-lông, từng long đen, từng đai ốc. Ô tick <strong>Effect in modify</strong> bật hoặc tắt cùng lúc cả nhóm này khi Modify.</td></tr>
+              <tr><td><span class="dlg-num">10</span><strong>Extra length</strong><br><code>sgExtraLen</code></td><td>0</td><td>Chiều dài cộng thêm của bu-lông.</td></tr>
             </tbody>
           </table>
         </div>
@@ -331,21 +344,21 @@
           <table>
             <thead><tr><th>Ô trên hộp thoại</th><th>Mặc định</th><th>Ý nghĩa</th></tr></thead>
             <tbody>
-              <tr><td><strong>Bolts per end (n)</strong><br><code>sgNBolt</code></td><td>2</td><td>Số bu-lông ở mỗi đầu thanh bụng, xếp dọc thanh.</td></tr>
-              <tr><td><strong>Bolt pitch (p)</strong><br><code>sgPitch</code></td><td>70</td><td>Bước bu-lông dọc thanh.</td></tr>
-              <tr><td><strong>End to first bolt (a)</strong><br><code>sgBEnd</code></td><td>35</td><td>Từ đầu thanh tới bu-lông đầu tiên, đo dọc thanh.</td></tr>
-              <tr><td><strong>Bolt spacing at node (c)</strong><br><code>sgNodeC</code></td><td>0</td><td>Đo dọc dầm, từ đường qua nút (bu-lông của thanh đứng) tới bu-lông gần mép cánh nhất của thanh chéo. Áp cho mọi phía có bu-lông thanh: bản mã hoặc bắt thẳng. Phía hàn hết không dùng ô này. Để 0 thì tự tính: kiểu bắt thẳng thì các thanh vừa không chạm nhau; kiểu bản mã thì các thanh chéo gặp nhau tại nút. Nhãn ô bị làm mờ khi cả hai phía đều hàn hết.</td></tr>
-              <tr><td><strong>Girder: bolt to edge (e1)</strong><br><code>sgFlEdge</code></td><td>40</td><td>Phía dầm cầu trục, khi mốc bu-lông là <em>From the flange edge</em>: khoảng từ mép cánh dầm tới tâm bu-lông gần mép nhất, đo vuông góc với mép. Kiểu bản mã: bu-lông nằm ngoài cánh. Kiểu bắt thẳng: bu-lông nằm trong cánh.</td></tr>
-              <tr><td><strong>Girder: member end gap (g1)</strong><br><code>sgBarGap</code></td><td>15</td><td>Phía dầm cầu trục, kiểu bản mã, khi mốc bu-lông là <em>From the member end</em>: khoảng từ mép cánh dầm tới đầu thanh, đo vuông góc với mép.</td></tr>
-              <tr><td><strong>Outer: bolt to edge (e2)</strong><br><code>sgFlEdgeO</code></td><td>40</td><td>Như e1, cho cụm bu-lông phía cấu kiện ngoài.</td></tr>
-              <tr><td><strong>Outer: member end gap (g2)</strong><br><code>sgBarGapO</code></td><td>15</td><td>Như g1, cho đầu thanh phía cấu kiện ngoài.</td></tr>
-              <tr><td><strong>Bolt position</strong><br><code>sgBRef</code></td><td>From the flange edge (e)</td><td>Mốc đặt bu-lông.
+              <tr><td><span class="dlg-num">11</span><strong>Bolts per end (n)</strong><br><code>sgNBolt</code></td><td>2</td><td>Số bu-lông ở mỗi đầu thanh bụng, xếp dọc thanh.</td></tr>
+              <tr><td><span class="dlg-num">12</span><strong>Bolt pitch (p)</strong><br><code>sgPitch</code></td><td>70</td><td>Bước bu-lông dọc thanh.</td></tr>
+              <tr><td><span class="dlg-num">13</span><strong>End to first bolt (a)</strong><br><code>sgBEnd</code></td><td>35</td><td>Từ đầu thanh tới bu-lông đầu tiên, đo dọc thanh.</td></tr>
+              <tr><td><span class="dlg-num">14</span><strong>Bolt spacing at node (c)</strong><br><code>sgNodeC</code></td><td>0</td><td>Đo dọc dầm, từ đường qua nút (bu-lông của thanh đứng) tới bu-lông gần mép cánh nhất của thanh chéo. Áp cho mọi phía có bu-lông thanh: bản mã hoặc bắt thẳng. Phía hàn hết không dùng ô này. Để 0 thì tự tính: kiểu bắt thẳng thì các thanh vừa không chạm nhau; kiểu bản mã thì các thanh chéo gặp nhau tại nút. Nhãn ô bị làm mờ khi cả hai phía đều hàn hết.</td></tr>
+              <tr><td><span class="dlg-num">15</span><strong>Girder: bolt to edge (e1)</strong><br><code>sgFlEdge</code></td><td>40</td><td>Phía dầm cầu trục, khi mốc bu-lông là <em>From the flange edge</em>: khoảng từ mép cánh dầm tới tâm bu-lông gần mép nhất, đo vuông góc với mép. Kiểu bản mã: bu-lông nằm ngoài cánh. Kiểu bắt thẳng: bu-lông nằm trong cánh.</td></tr>
+              <tr><td><span class="dlg-num">16</span><strong>Girder: member end gap (g1)</strong><br><code>sgBarGap</code></td><td>15</td><td>Phía dầm cầu trục, kiểu bản mã, khi mốc bu-lông là <em>From the member end</em>: khoảng từ mép cánh dầm tới đầu thanh, đo vuông góc với mép.</td></tr>
+              <tr><td><span class="dlg-num">17</span><strong>Outer: bolt to edge (e2)</strong><br><code>sgFlEdgeO</code></td><td>40</td><td>Như e1, cho cụm bu-lông phía cấu kiện ngoài.</td></tr>
+              <tr><td><span class="dlg-num">18</span><strong>Outer: member end gap (g2)</strong><br><code>sgBarGapO</code></td><td>15</td><td>Như g1, cho đầu thanh phía cấu kiện ngoài.</td></tr>
+              <tr><td><span class="dlg-num">19</span><strong>Bolt position</strong><br><code>sgBRef</code></td><td>From the flange edge (e)</td><td>Mốc đặt bu-lông.
                 <ul>
                   <li><em>From the flange edge (e)</em>: bu-lông đặt theo e1 / e2; đầu thanh cắt cách bu-lông đầu một khoảng a.</li>
                   <li><em>From the member end (a)</em>: đầu thanh đặt theo g1 / g2 (kiểu bản mã) hoặc theo đường khe tới bụng (kiểu bắt thẳng); bu-lông đặt cách đầu thanh một khoảng a.</li>
                 </ul></td></tr>
-              <tr><td><strong>Member end cut</strong><br><code>sgCut</code></td><td>Square to the member</td><td>Kiểu cắt đầu thanh: vuông góc với trục thanh (<em>Square to the member</em>) hoặc song song với mép cánh (<em>Parallel to the flange edge</em>). Góc thanh nào lấn qua đường giới hạn bụng sẽ được cắt thêm song song mép cánh.</td></tr>
-              <tr><td><strong>Bolt head</strong><br><code>sgHead</code></td><td>Top (gusset side)</td><td>Đầu bu-lông ở phía trên, tức phía bản mã (<em>Top</em>), hay phía dưới (<em>Bottom</em>).</td></tr>
+              <tr><td><span class="dlg-num">20</span><strong>Member end cut</strong><br><code>sgCut</code></td><td>Square to the member</td><td>Kiểu cắt đầu thanh: vuông góc với trục thanh (<em>Square to the member</em>) hoặc song song với mép cánh (<em>Parallel to the flange edge</em>). Góc thanh nào lấn qua đường giới hạn bụng sẽ được cắt thêm song song mép cánh.</td></tr>
+              <tr><td><span class="dlg-num">21</span><strong>Bolt head</strong><br><code>sgHead</code></td><td>Top (gusset side)</td><td>Đầu bu-lông ở phía trên, tức phía bản mã (<em>Top</em>), hay phía dưới (<em>Bottom</em>).</td></tr>
             </tbody>
           </table>
         </div>
@@ -361,30 +374,44 @@
           <img src="img/crane-surge-sides.png" width="880" height="196" alt="Dải ảnh hai phía của tab Bolts: e1 / g1 phía dầm cầu trục, e2 / g2 phía cấu kiện ngoài" loading="lazy">
           <figcaption>Hai cụm bu-lông chỉnh riêng: e1 / g1 phía dầm cầu trục, e2 / g2 phía cấu kiện ngoài.</figcaption>
         </figure>
-        <p class="opt-head"><strong>Bolt position</strong> <code>sgBRef</code></p>
+        <p class="opt-head"><span class="dlg-num">19</span><strong>Bolt position</strong> <code>sgBRef</code></p>
         <div class="feature-grid opt-grid">
           <div class="feature"><img src="img/crane-surge/sgBRef_0.png" width="256" height="128" alt="Bolt position: From the flange edge (e)" loading="lazy"><p><strong>From the flange edge (e)</strong></p><p>Bu-lông đặt theo khoảng e1 / e2 tính từ mép cánh; đầu thanh cắt cách bu-lông đầu một khoảng a. Mặc định.</p></div>
           <div class="feature"><img src="img/crane-surge/sgBRef_1.png" width="256" height="128" alt="Bolt position: From the member end (a)" loading="lazy"><p><strong>From the member end (a)</strong></p><p>Đầu thanh đặt theo g1 / g2 (kiểu bản mã) hoặc theo đường khe tới bụng (kiểu bắt thẳng); bu-lông đặt cách đầu thanh một khoảng a.</p></div>
         </div>
-        <p class="opt-head"><strong>Member end cut</strong> <code>sgCut</code></p>
+        <p class="opt-head"><span class="dlg-num">20</span><strong>Member end cut</strong> <code>sgCut</code></p>
         <div class="feature-grid opt-grid">
           <div class="feature"><img src="img/crane-surge/sgCut_0.png" width="256" height="128" alt="Member end cut: Square to the member" loading="lazy"><p><strong>Square to the member</strong></p><p>Đầu thanh cắt vuông góc với trục thanh. Mặc định.</p></div>
           <div class="feature"><img src="img/crane-surge/sgCut_1.png" width="256" height="128" alt="Member end cut: Parallel to the flange edge" loading="lazy"><p><strong>Parallel to the flange edge</strong></p><p>Đầu thanh cắt song song với mép cánh, giữ khe đều với mép cánh.</p></div>
         </div>
-        <p class="opt-head"><strong>Bolt head</strong> <code>sgHead</code></p>
+        <p class="opt-head"><span class="dlg-num">21</span><strong>Bolt head</strong> <code>sgHead</code></p>
         <div class="feature-grid opt-grid">
           <div class="feature"><img src="img/crane-surge/sgHead_0.png" width="256" height="128" alt="Bolt head: Top (gusset side)" loading="lazy"><p><strong>Top (gusset side)</strong></p><p>Đầu bu-lông ở phía trên (phía bản mã hoặc cánh), đai ốc ở dưới thanh. Mặc định.</p></div>
           <div class="feature"><img src="img/crane-surge/sgHead_1.png" width="256" height="128" alt="Bolt head: Bottom" loading="lazy"><p><strong>Bottom</strong></p><p>Đầu bu-lông ở phía dưới, đai ốc ở phía trên.</p></div>
         </div>
 
         <h3 id="tab-general">4.4. Tab General, About, License</h3>
+        <figure class="media">
+          <img src="img/crane-surge/dlg-general.png" width="784" height="110" alt="Tab General" loading="lazy">
+          <figcaption>Tab General.</figcaption>
+        </figure>
+        <figure class="media">
+          <img src="img/crane-surge/dlg-about.png" width="784" height="300" alt="Tab About" loading="lazy">
+          <figcaption>Tab About.</figcaption>
+        </figure>
+        <figure class="media">
+          <img src="img/crane-surge/dlg-license.png" width="784" height="360" alt="Tab License (Product Key đã che)" loading="lazy">
+          <figcaption>Tab License (Product Key đã che).</figcaption>
+        </figure>
         <div class="table-wrap">
           <table>
             <thead><tr><th>Tab / ô</th><th>Mặc định</th><th>Ý nghĩa</th></tr></thead>
             <tbody>
-              <tr><td><strong>General › Class</strong><br><code>group_no</code></td><td>99</td><td>Class của mọi chi tiết do component tạo: thanh bụng và bản mã. Giống ô Class của các liên kết Tekla.</td></tr>
-              <tr><td><strong>About</strong></td><td>—</td><td>Tên và phiên bản đang cài, website, email liên hệ, đường dẫn tệp nhật ký (<code>%TEMP%\iVidLabCraneSurge.log</code>) và nút <strong>Open</strong> để mở tệp. Khi báo lỗi, gửi kèm tệp này.</td></tr>
-              <tr><td><strong>License</strong></td><td>—</td><td>Trạng thái license của máy; Product Key (<code>CC6-…</code>) với nút <strong>Copy</strong>; ô dán Active Key và nút <strong>Activate</strong>. Xem mục <a href="#kich-hoat">Kích hoạt</a>.</td></tr>
+              <tr><td><span class="dlg-num">1</span><strong>General › Class</strong><br><code>group_no</code></td><td>99</td><td>Class của mọi chi tiết do component tạo: thanh bụng và bản mã. Giống ô Class của các liên kết Tekla.</td></tr>
+              <tr><td><span class="dlg-num">2</span><strong>About › Log file, Open</strong></td><td>—</td><td>Tab About ghi tên, phiên bản đang cài, website, email liên hệ. Ô <strong>Log file</strong> là đường dẫn tệp nhật ký (<code>%TEMP%\iVidLabCraneSurge.log</code>); nút <strong>Open</strong> mở tệp đó. Khi báo lỗi, gửi kèm tệp này.</td></tr>
+              <tr><td><span class="dlg-num">3</span><strong>License › Product Key, Copy</strong></td><td>—</td><td>Product Key của máy (dạng <code>CC6-…</code>), riêng cho từng máy. Bấm <strong>Copy</strong> để chép rồi gửi email. Dòng phía trên ô cho biết trạng thái license của máy.</td></tr>
+              <tr><td><span class="dlg-num">4</span><strong>License › Active Key</strong></td><td>—</td><td>Dán nguyên văn Active Key nhận được qua email vào ô này.</td></tr>
+              <tr><td><span class="dlg-num">5</span><strong>License › Activate</strong></td><td>—</td><td>Kiểm Active Key rồi ghi license cho máy. Xem mục <a href="#kich-hoat">Kích hoạt</a>.</td></tr>
             </tbody>
           </table>
         </div>
@@ -518,29 +545,33 @@
         </ul>
 
         <h3 id="tab-picture-en">4.1. Picture tab: truss layout, panels, end setbacks</h3>
+        <figure class="media">
+          <img src="img/crane-surge/dlg-picture.png" width="784" height="626" alt="Picture tab: red numbers match the table below" loading="lazy">
+          <figcaption>Picture tab: red numbers match the table below.</figcaption>
+        </figure>
         <div class="table-wrap">
           <table>
             <thead><tr><th>Box</th><th>Default</th><th>Meaning</th></tr></thead>
             <tbody>
-              <tr><td><strong>Panels (0 = auto)</strong><br><code>sgNPanel</code></td><td>0</td><td>Number of panels. 0 = worked out from <strong>Target panel length</strong>.</td></tr>
-              <tr><td><strong>Target panel length</strong><br><code>sgPanel</code></td><td>1500</td><td>Wanted panel length. With Panels = 0, panels = truss length divided by this value, rounded. With <em>Middle panels at the target length</em>, every middle panel is exactly this long.</td></tr>
-              <tr><td><strong>Start setback</strong><br><code>sgSetS</code></td><td>100</td><td>Along the girder, from the start of the common length of the two members to the first node. Use it to clear a column or tie-back.</td></tr>
-              <tr><td><strong>End setback</strong><br><code>sgSetE</code></td><td>100</td><td>From the last node to the end of the common length of the two members.</td></tr>
-              <tr><td><strong>Pattern</strong><br><code>sgPattern</code></td><td>Warren</td><td>Web member layout.
+              <tr><td><span class="dlg-num">1</span><strong>Panels (0 = auto)</strong><br><code>sgNPanel</code></td><td>0</td><td>Number of panels. 0 = worked out from <strong>Target panel length</strong>.</td></tr>
+              <tr><td><span class="dlg-num">2</span><strong>Target panel length</strong><br><code>sgPanel</code></td><td>1500</td><td>Wanted panel length. With Panels = 0, panels = truss length divided by this value, rounded. With <em>Middle panels at the target length</em>, every middle panel is exactly this long.</td></tr>
+              <tr><td><span class="dlg-num">3</span><strong>Start setback</strong><br><code>sgSetS</code></td><td>100</td><td>Along the girder, from the start of the common length of the two members to the first node. Use it to clear a column or tie-back.</td></tr>
+              <tr><td><span class="dlg-num">4</span><strong>End setback</strong><br><code>sgSetE</code></td><td>100</td><td>From the last node to the end of the common length of the two members.</td></tr>
+              <tr><td><span class="dlg-num">5</span><strong>Pattern</strong><br><code>sgPattern</code></td><td>Warren</td><td>Web member layout.
                 <ul>
                   <li><em>Warren</em>: alternating diagonals, nodes alternating between the two chords.</li>
                   <li><em>Warren + verticals</em>: Warren with a vertical at every node.</li>
                   <li><em>N (Pratt)</em>: one vertical and one diagonal per panel.</li>
                   <li><em>X</em>: two crossing diagonals per panel.</li>
                 </ul></td></tr>
-              <tr><td><strong>First node (Warren)</strong><br><code>sgStart</code></td><td>On the crane girder</td><td>Warren only: the first node is on the crane girder flange (<em>On the crane girder</em>) or on the outer member (<em>On the outer member</em>). Changing it flips every diagonal.</td></tr>
-              <tr><td><strong>End verticals</strong><br><code>sgEndVert</code></td><td>Yes</td><td>Verticals at both ends of the truss (<em>Yes</em> / <em>No</em>). Applies to every layout.</td></tr>
-              <tr><td><strong>N diagonals</strong><br><code>sgSym</code></td><td>Symmetric</td><td>N layout only.
+              <tr><td><span class="dlg-num">6</span><strong>First node (Warren)</strong><br><code>sgStart</code></td><td>On the crane girder</td><td>Warren only: the first node is on the crane girder flange (<em>On the crane girder</em>) or on the outer member (<em>On the outer member</em>). Changing it flips every diagonal.</td></tr>
+              <tr><td><span class="dlg-num">7</span><strong>End verticals</strong><br><code>sgEndVert</code></td><td>Yes</td><td>Verticals at both ends of the truss (<em>Yes</em> / <em>No</em>). Applies to every layout.</td></tr>
+              <tr><td><span class="dlg-num">8</span><strong>N diagonals</strong><br><code>sgSym</code></td><td>Symmetric</td><td>N layout only.
                 <ul>
                   <li><em>Symmetric</em>: diagonals mirrored about midspan.</li>
                   <li><em>One direction</em>: every panel slopes the same way.</li>
                 </ul></td></tr>
-              <tr><td><strong>Panel lengths</strong><br><code>sgPanMode</code></td><td>All panels equal</td><td>How the truss length is divided.
+              <tr><td><span class="dlg-num">9</span><strong>Panel lengths</strong><br><code>sgPanMode</code></td><td>All panels equal</td><td>How the truss length is divided.
                 <ul>
                   <li><em>All panels equal</em>: the truss length is divided equally between the panels.</li>
                   <li><em>Middle panels at the target length, end panels equal</em>: every middle panel = <strong>Target panel length</strong>, and the first and last panels share the rest equally. With Panels = 0, the end panels stay within 0.75–1.25 × the target.</li>
@@ -548,43 +579,47 @@
             </tbody>
           </table>
         </div>
-        <p class="opt-head"><strong>Pattern</strong> <code>sgPattern</code></p>
+        <p class="opt-head"><span class="dlg-num">5</span><strong>Pattern</strong> <code>sgPattern</code></p>
         <div class="feature-grid opt-grid">
           <div class="feature"><img src="img/crane-surge/sgPattern_0.png" width="256" height="128" alt="Pattern: Warren" loading="lazy"><p><strong>Warren</strong></p><p>Alternating diagonals with nodes alternating between the two chords. Fewest bars; the default.</p></div>
           <div class="feature"><img src="img/crane-surge/sgPattern_1.png" width="256" height="128" alt="Pattern: Warren + verticals" loading="lazy"><p><strong>Warren + verticals</strong></p><p>Warren with a vertical at every node. Shorter unbraced bars, more members.</p></div>
           <div class="feature"><img src="img/crane-surge/sgPattern_2.png" width="256" height="128" alt="Pattern: N (Pratt)" loading="lazy"><p><strong>N (Pratt)</strong></p><p>One vertical and one diagonal per panel. Diagonal direction is set by N diagonals.</p></div>
           <div class="feature"><img src="img/crane-surge/sgPattern_3.png" width="256" height="128" alt="Pattern: X" loading="lazy"><p><strong>X</strong></p><p>Two crossing diagonals per panel, with verticals between panels.</p></div>
         </div>
-        <p class="opt-head"><strong>First node (Warren)</strong> <code>sgStart</code></p>
+        <p class="opt-head"><span class="dlg-num">6</span><strong>First node (Warren)</strong> <code>sgStart</code></p>
         <div class="feature-grid opt-grid">
           <div class="feature"><img src="img/crane-surge/sgStart_0.png" width="256" height="128" alt="First node (Warren): On the crane girder" loading="lazy"><p><strong>On the crane girder</strong></p><p>The first node (black dot) is on the crane girder; the first diagonal runs from the girder to the outer member.</p></div>
           <div class="feature"><img src="img/crane-surge/sgStart_1.png" width="256" height="128" alt="First node (Warren): On the outer member" loading="lazy"><p><strong>On the outer member</strong></p><p>The first node is on the outer member; every diagonal is flipped compared with the option above.</p></div>
         </div>
-        <p class="opt-head"><strong>End verticals</strong> <code>sgEndVert</code></p>
+        <p class="opt-head"><span class="dlg-num">7</span><strong>End verticals</strong> <code>sgEndVert</code></p>
         <div class="feature-grid opt-grid">
           <div class="feature"><img src="img/crane-surge/sgEndVert_0.png" width="256" height="128" alt="End verticals: Yes" loading="lazy"><p><strong>Yes</strong></p><p>A vertical at each end of the truss closes the first and last panels.</p></div>
           <div class="feature"><img src="img/crane-surge/sgEndVert_1.png" width="256" height="128" alt="End verticals: No" loading="lazy"><p><strong>No</strong></p><p>No end verticals (dashed); the truss starts and ends with a diagonal.</p></div>
         </div>
-        <p class="opt-head"><strong>N diagonals</strong> <code>sgSym</code></p>
+        <p class="opt-head"><span class="dlg-num">8</span><strong>N diagonals</strong> <code>sgSym</code></p>
         <div class="feature-grid opt-grid">
           <div class="feature"><img src="img/crane-surge/sgSym_0.png" width="256" height="128" alt="N diagonals: Symmetric" loading="lazy"><p><strong>Symmetric</strong></p><p>Diagonals symmetric about midspan: the two halves slope in opposite directions.</p></div>
           <div class="feature"><img src="img/crane-surge/sgSym_1.png" width="256" height="128" alt="N diagonals: One direction" loading="lazy"><p><strong>One direction</strong></p><p>Every panel slopes the same way along the whole span.</p></div>
         </div>
-        <p class="opt-head"><strong>Panel lengths</strong> <code>sgPanMode</code></p>
+        <p class="opt-head"><span class="dlg-num">9</span><strong>Panel lengths</strong> <code>sgPanMode</code></p>
         <div class="feature-grid opt-grid">
           <div class="feature"><img src="img/crane-surge/sgPanMode_0.png" width="256" height="128" alt="Panel lengths: All panels equal" loading="lazy"><p><strong>All panels equal</strong></p><p>The truss length is divided equally; all panels are the same length.</p></div>
           <div class="feature"><img src="img/crane-surge/sgPanMode_1.png" width="256" height="128" alt="Panel lengths: Middle panels at the target length, end panels equal" loading="lazy"><p><strong>Middle panels at the target length, end panels equal</strong></p><p>Middle panels are exactly the Target panel length; the first and last panels are equal and take the rest (dashed).</p></div>
         </div>
 
         <h3 id="tab-parts-en">4.2. Parts tab: web members, gussets, connection type</h3>
+        <figure class="media">
+          <img src="img/crane-surge/dlg-parts.png" width="784" height="626" alt="Parts tab: red numbers match the tables below" loading="lazy">
+          <figcaption>Parts tab: red numbers match the tables below.</figcaption>
+        </figure>
         <p><strong>Part table (top of the tab).</strong> Each row has <strong>Profile / thickness</strong>, <strong>Pos_No</strong> (prefix + start number), <strong>Material</strong>, <strong>Name</strong> and <strong>Finish</strong>.</p>
         <div class="table-wrap">
           <table>
             <thead><tr><th>Row</th><th>Default</th><th>Meaning</th></tr></thead>
             <tbody>
-              <tr><td><strong>Web member</strong><br><code>sgBarProf</code><br><code>sgBarPfx</code><br><code>sgBarNo</code><br><code>sgBarMat</code><br><code>sgBarName</code><br><code>sgBarFin</code></td><td>L75*75*6 · sb / 1 · SS400 · SURGE BRACE · (empty)</td><td>Web members are angles: the longer leg lies under the gusset, the other leg hangs down. All bars of the truss (diagonals and verticals) use this profile.</td></tr>
-              <tr><td><strong>Member assembly</strong><br><code>sgBarAPfx</code><br><code>sgBarANo</code></td><td>SB / 1</td><td>Assembly prefix and start number of the web members. They are separate assemblies, bolted on site.</td></tr>
-              <tr><td><strong>Gusset</strong><br><code>sgGusT</code><br><code>sgGusPfx</code><br><code>sgGusNo</code><br><code>sgGusMat</code><br><code>sgGusName</code><br><code>sgGusFin</code></td><td>10 · gp / 1 · SS400 · GUSSET · (empty)</td><td>Thickness and part data of the node gussets. A gusset shop-welded to a flange belongs to the assembly of that member: the crane girder or the outer member.</td></tr>
+              <tr><td><span class="dlg-num">1</span><strong>Web member</strong><br><code>sgBarProf</code><br><code>sgBarPfx</code><br><code>sgBarNo</code><br><code>sgBarMat</code><br><code>sgBarName</code><br><code>sgBarFin</code></td><td>L75*75*6 · sb / 1 · SS400 · SURGE BRACE · (empty)</td><td>Web members are angles: the longer leg lies under the gusset, the other leg hangs down. All bars of the truss (diagonals and verticals) use this profile.</td></tr>
+              <tr><td><span class="dlg-num">2</span><strong>Member assembly</strong><br><code>sgBarAPfx</code><br><code>sgBarANo</code></td><td>SB / 1</td><td>Assembly prefix and start number of the web members. They are separate assemblies, bolted on site.</td></tr>
+              <tr><td><span class="dlg-num">3</span><strong>Gusset</strong><br><code>sgGusT</code><br><code>sgGusPfx</code><br><code>sgGusNo</code><br><code>sgGusMat</code><br><code>sgGusName</code><br><code>sgGusFin</code></td><td>10 · gp / 1 · SS400 · GUSSET · (empty)</td><td>Thickness and part data of the node gussets. A gusset shop-welded to a flange belongs to the assembly of that member: the crane girder or the outer member.</td></tr>
             </tbody>
           </table>
         </div>
@@ -593,14 +628,14 @@
           <table>
             <thead><tr><th>Box</th><th>Default</th><th>Meaning</th></tr></thead>
             <tbody>
-              <tr><td><strong>Lap under flange</strong><br><code>sgGusLap</code></td><td>60</td><td>How far the gusset laps under the flange, from the flange edge inwards. If it would reach the web and root fillet, it is shortened automatically and a warning is given.</td></tr>
-              <tr><td><strong>Edge margin</strong><br><code>sgGusMrg</code></td><td>30</td><td>Gusset edge to the bolt centres.</td></tr>
-              <tr><td><strong>Clearance to web</strong><br><code>sgWebClr</code></td><td>10</td><td>Gusset edge to the web plus root fillet of the flange member. This is the innermost limit of a gusset under the flange. With direct bolting, the bar ends also stop at this line.</td></tr>
-              <tr><td><strong>Weld size</strong><br><code>sgGusWeld</code></td><td>6</td><td>Fillet weld between gusset and flange. With <em>All welded</em>, also the weld between bar and gusset.</td></tr>
-              <tr><td><strong>Flange bolts (bolted)</strong><br><code>sgFlBolts</code></td><td>2</td><td><em>Bolted gusset</em> only: number of gusset-to-flange bolts, in one row along the girder.</td></tr>
-              <tr><td><strong>Flange bolt pitch</strong><br><code>sgFlPitch</code></td><td>80</td><td><em>Bolted gusset</em> only: pitch of the gusset-to-flange bolt row.</td></tr>
-              <tr><td><strong>Gauge (0 = auto)</strong><br><code>sgGauge</code></td><td>0</td><td>Bolt line to the heel of the angle. 0 = from the leg width: 40 for L75, 50 for L90, …</td></tr>
-              <tr><td><strong>Opposite holes</strong><br><code>sgOppHole</code></td><td>No</td><td>Holes (no bolts) in the flange of the other member, facing each bolt that goes through a flange. Each hole has the same position along the girder, the same distance from the flange edge, and the same hole size and slots, so both members get the same hole pattern.
+              <tr><td><span class="dlg-num">4</span><strong>Lap under flange</strong><br><code>sgGusLap</code></td><td>60</td><td>How far the gusset laps under the flange, from the flange edge inwards. If it would reach the web and root fillet, it is shortened automatically and a warning is given.</td></tr>
+              <tr><td><span class="dlg-num">5</span><strong>Edge margin</strong><br><code>sgGusMrg</code></td><td>30</td><td>Gusset edge to the bolt centres.</td></tr>
+              <tr><td><span class="dlg-num">6</span><strong>Clearance to web</strong><br><code>sgWebClr</code></td><td>10</td><td>Gusset edge to the web plus root fillet of the flange member. This is the innermost limit of a gusset under the flange. With direct bolting, the bar ends also stop at this line.</td></tr>
+              <tr><td><span class="dlg-num">7</span><strong>Weld size</strong><br><code>sgGusWeld</code></td><td>6</td><td>Fillet weld between gusset and flange. With <em>All welded</em>, also the weld between bar and gusset.</td></tr>
+              <tr><td><span class="dlg-num">8</span><strong>Flange bolts (bolted)</strong><br><code>sgFlBolts</code></td><td>2</td><td><em>Bolted gusset</em> only: number of gusset-to-flange bolts, in one row along the girder.</td></tr>
+              <tr><td><span class="dlg-num">9</span><strong>Flange bolt pitch</strong><br><code>sgFlPitch</code></td><td>80</td><td><em>Bolted gusset</em> only: pitch of the gusset-to-flange bolt row.</td></tr>
+              <tr><td><span class="dlg-num">10</span><strong>Gauge (0 = auto)</strong><br><code>sgGauge</code></td><td>0</td><td>Bolt line to the heel of the angle. 0 = from the leg width: 40 for L75, 50 for L90, …</td></tr>
+              <tr><td><span class="dlg-num">11</span><strong>Opposite holes</strong><br><code>sgOppHole</code></td><td>No</td><td>Holes (no bolts) in the flange of the other member, facing each bolt that goes through a flange. Each hole has the same position along the girder, the same distance from the flange edge, and the same hole size and slots, so both members get the same hole pattern.
                 <ul>
                   <li><em>No</em>: no holes.</li>
                   <li><em>Crane girder</em>: holes in the crane girder, facing the outer member's bolts.</li>
@@ -615,37 +650,37 @@
           <table>
             <thead><tr><th>Box</th><th>Default</th><th>Meaning</th></tr></thead>
             <tbody>
-              <tr><td><strong>Crane girder side</strong><br><code>sgConn</code></td><td>Welded gusset, bolted members</td><td>How the web members connect to the crane girder flange.
+              <tr><td><span class="dlg-num">12</span><strong>Crane girder side</strong><br><code>sgConn</code></td><td>Welded gusset, bolted members</td><td>How the web members connect to the crane girder flange.
                 <ul>
                   <li><em>Welded gusset, bolted members</em>: gusset shop-welded to the flange, bars bolted to the gusset on site.</li>
                   <li><em>Bolted gusset, bolted members</em>: gusset bolted to the flange, using Flange bolts and Flange bolt pitch.</li>
                   <li><em>All welded</em>: gusset welded to the flange and bars welded to the gusset, no bolts.</li>
                   <li><em>Members bolted directly under the flange</em>: the angle lies directly under the flange, bolts go through the flange, no gusset.</li>
                 </ul></td></tr>
-              <tr><td><strong>Outer member side</strong><br><code>sgConnO</code></td><td>Same as the crane girder side</td><td>Connection at the outer member: <em>Same as the crane girder side</em>, or any of the four types above, chosen separately. For example, welded gussets at the girder and bars bolted directly to the channel flange on the outside.</td></tr>
-              <tr><td><strong>Gusset position</strong><br><code>sgGusPos</code></td><td>Under the flange (lapped)</td><td>Where the gusset sits.
+              <tr><td><span class="dlg-num">13</span><strong>Outer member side</strong><br><code>sgConnO</code></td><td>Same as the crane girder side</td><td>Connection at the outer member: <em>Same as the crane girder side</em>, or any of the four types above, chosen separately. For example, welded gussets at the girder and bars bolted directly to the channel flange on the outside.</td></tr>
+              <tr><td><span class="dlg-num">14</span><strong>Gusset position</strong><br><code>sgGusPos</code></td><td>Under the flange (lapped)</td><td>Where the gusset sits.
                 <ul>
                   <li><em>Under the flange (lapped)</em>: the gusset laps under the flange and is welded to it.</li>
                   <li><em>Butt to the flange edge</em>: the gusset lies beside the flange, with its underside level with the flange underside, and is welded to the flange edge.</li>
                 </ul>
                 Bolted gussets are always lapped.</td></tr>
-              <tr><td><strong>Gusset shape</strong><br><code>sgGusShape</code></td><td>Corners cut along the members</td><td>Gusset outline.
+              <tr><td><span class="dlg-num">15</span><strong>Gusset shape</strong><br><code>sgGusShape</code></td><td>Corners cut along the members</td><td>Gusset outline.
                 <ul>
                   <li><em>Corners cut along the members</em>: the gusset follows the bars (convex outline around the bar ends).</li>
                   <li><em>Rectangular</em>: the bounding rectangle of that outline, with edges along or square to the girder; same lap and bolts.</li>
                 </ul></td></tr>
-              <tr><td><strong>Hanging leg</strong><br><code>sgLeg</code></td><td>Left</td><td>The hanging leg of the angle is on the left (<em>Left</em>) or right (<em>Right</em>), looking from the crane girder towards the outer member.</td></tr>
+              <tr><td><span class="dlg-num">16</span><strong>Hanging leg</strong><br><code>sgLeg</code></td><td>Left</td><td>The hanging leg of the angle is on the left (<em>Left</em>) or right (<em>Right</em>), looking from the crane girder towards the outer member.</td></tr>
             </tbody>
           </table>
         </div>
-        <p class="opt-head"><strong>Crane girder side</strong> <code>sgConn</code></p>
+        <p class="opt-head"><span class="dlg-num">12</span><strong>Crane girder side</strong> <code>sgConn</code></p>
         <div class="feature-grid opt-grid">
           <div class="feature"><img src="img/crane-surge/sgConn_0.png" width="256" height="128" alt="Crane girder side: Welded gusset, bolted members" loading="lazy"><p><strong>Welded gusset, bolted members</strong></p><p>Gusset shop-welded under the girder flange; the angle is bolted to the gusset on site. Default.</p></div>
           <div class="feature"><img src="img/crane-surge/sgConn_1.png" width="256" height="128" alt="Crane girder side: Bolted gusset, bolted members" loading="lazy"><p><strong>Bolted gusset, bolted members</strong></p><p>Gusset bolted to the flange (Flange bolts, Flange bolt pitch); the bar is bolted to the gusset. No welding on the crane girder.</p></div>
           <div class="feature"><img src="img/crane-surge/sgConn_2.png" width="256" height="128" alt="Crane girder side: All welded" loading="lazy"><p><strong>All welded</strong></p><p>Gusset welded to the flange and bar welded to the gusset; no bolts.</p></div>
           <div class="feature"><img src="img/crane-surge/sgConn_3.png" width="256" height="128" alt="Crane girder side: Members bolted directly under the flange" loading="lazy"><p><strong>Members bolted directly under the flange</strong></p><p>No gusset: the angle lies directly under the flange and bolts go through it. The bar end stops at the web clearance line.</p></div>
         </div>
-        <p class="opt-head"><strong>Outer member side</strong> <code>sgConnO</code></p>
+        <p class="opt-head"><span class="dlg-num">13</span><strong>Outer member side</strong> <code>sgConnO</code></p>
         <div class="feature-grid opt-grid">
           <div class="feature"><img src="img/crane-surge/sgConnO_0.png" width="256" height="128" alt="Outer member side: Same as the crane girder side" loading="lazy"><p><strong>Same as the crane girder side</strong></p><p>The outer side uses the same connection as the crane girder side. Default.</p></div>
           <div class="feature"><img src="img/crane-surge/sgConnO_1.png" width="256" height="128" alt="Outer member side: Welded gusset, bolted members" loading="lazy"><p><strong>Welded gusset, bolted members</strong></p><p>Gusset shop-welded to the outer member flange, bar bolted to the gusset.</p></div>
@@ -653,38 +688,42 @@
           <div class="feature"><img src="img/crane-surge/sgConnO_3.png" width="256" height="128" alt="Outer member side: All welded" loading="lazy"><p><strong>All welded</strong></p><p>Gusset and bar both welded on the outer side.</p></div>
           <div class="feature"><img src="img/crane-surge/sgConnO_4.png" width="256" height="128" alt="Outer member side: Members bolted directly under the flange" loading="lazy"><p><strong>Members bolted directly under the flange</strong></p><p>The angle is bolted directly under the outer member flange (e.g. a channel flange), no gusset.</p></div>
         </div>
-        <p class="opt-head"><strong>Gusset position</strong> <code>sgGusPos</code></p>
+        <p class="opt-head"><span class="dlg-num">14</span><strong>Gusset position</strong> <code>sgGusPos</code></p>
         <div class="feature-grid opt-grid">
           <div class="feature"><img src="img/crane-surge/sgGusPos_0.png" width="256" height="128" alt="Gusset position: Under the flange (lapped)" loading="lazy"><p><strong>Under the flange (lapped)</strong></p><p>The gusset laps under the flange by Lap under flange and is welded to its underside. Default.</p></div>
           <div class="feature"><img src="img/crane-surge/sgGusPos_1.png" width="256" height="128" alt="Gusset position: Butt to the flange edge" loading="lazy"><p><strong>Butt to the flange edge</strong></p><p>The gusset lies beside the flange, underside level with it, welded to the flange edge. Welded gussets only; bolted gussets are always lapped.</p></div>
         </div>
-        <p class="opt-head"><strong>Gusset shape</strong> <code>sgGusShape</code></p>
+        <p class="opt-head"><span class="dlg-num">15</span><strong>Gusset shape</strong> <code>sgGusShape</code></p>
         <div class="feature-grid opt-grid">
           <div class="feature"><img src="img/crane-surge/sgGusShape_0.png" width="256" height="128" alt="Gusset shape: Corners cut along the members" loading="lazy"><p><strong>Corners cut along the members</strong></p><p>The gusset follows the bars (convex outline around the bar ends and bolts): compact and light. Default.</p></div>
           <div class="feature"><img src="img/crane-surge/sgGusShape_1.png" width="256" height="128" alt="Gusset shape: Rectangular" loading="lazy"><p><strong>Rectangular</strong></p><p>The bounding rectangle of that outline, edges along or square to the girder: easier to cut; same lap and bolts.</p></div>
         </div>
-        <p class="opt-head"><strong>Hanging leg</strong> <code>sgLeg</code></p>
+        <p class="opt-head"><span class="dlg-num">16</span><strong>Hanging leg</strong> <code>sgLeg</code></p>
         <div class="feature-grid opt-grid">
           <div class="feature"><img src="img/crane-surge/sgLeg_0.png" width="256" height="128" alt="Hanging leg: Left" loading="lazy"><p><strong>Left</strong></p><p>The hanging leg of the angle is on the left, looking from the crane girder to the outer member. Default.</p></div>
           <div class="feature"><img src="img/crane-surge/sgLeg_1.png" width="256" height="128" alt="Hanging leg: Right" loading="lazy"><p><strong>Right</strong></p><p>The hanging leg is on the right; the bolt line stays where it is.</p></div>
         </div>
 
         <h3 id="tab-bolts-en">4.3. Bolts tab: web member bolts and bar end position</h3>
+        <figure class="media">
+          <img src="img/crane-surge/dlg-bolts.png" width="784" height="626" alt="Bolts tab: red numbers match the tables below" loading="lazy">
+          <figcaption>Bolts tab: red numbers match the tables below.</figcaption>
+        </figure>
         <p><strong>Tekla-style bolt block (top of the tab).</strong> For the bolts between web members and gussets, or bars and flange with direct bolting. The boxes work as in the Tekla bolt dialog:</p>
         <div class="table-wrap">
           <table>
             <thead><tr><th>Box</th><th>Default</th><th>Meaning</th></tr></thead>
             <tbody>
-              <tr><td><strong>Bolt size</strong>, <strong>Bolt standard</strong><br><code>sgBoltSize</code><br><code>sgBoltStd</code></td><td>16 · 7990</td><td>Bolt size and standard from the Tekla bolt catalog. Changing the standard updates the size list.</td></tr>
-              <tr><td><strong>Tolerance</strong><br><code>sgBoltTol</code></td><td>2</td><td>Hole tolerance: hole diameter = bolt size + this value.</td></tr>
-              <tr><td><strong>Thread in mat</strong><br><code>sgThread</code></td><td>Default</td><td>Thread in material: <em>Default</em>, <em>No</em>, <em>Yes</em>.</td></tr>
-              <tr><td><strong>Site / Workshop</strong><br><code>sgSite</code></td><td>Site</td><td>Site bolts or workshop bolts.</td></tr>
-              <tr><td><strong>Slot X</strong>, <strong>Slot Y</strong><br><code>sgSlot</code><br><code>sgSlotY</code></td><td>20 · 0</td><td>Slotted holes. Slot X is the extra length along the bolt row, i.e. along the bar; Slot Y is the extra length across it. For oversized holes, Slot X is the extra diameter.</td></tr>
-              <tr><td><strong>Hole type</strong><br><code>sgHole</code></td><td>Default</td><td><em>Default</em> (round), <em>Slotted</em>, <em>Oversized</em>.</td></tr>
-              <tr><td><strong>Rotate slots</strong><br><code>sgSlotRot</code></td><td>Default</td><td><em>Default</em>, <em>Odd</em>, <em>Even</em>, <em>Parallel</em>, as in Tekla.</td></tr>
-              <tr><td><strong>Slots in</strong><br><code>sgSlotIn</code></td><td>Member</td><td>Which part gets the slotted holes: <em>Member</em> (web member), <em>Gusset</em>, <em>Both</em>.</td></tr>
-              <tr><td><strong>Bolt / Washer 1–3 / Nut 1–2</strong><br><code>sgBolt</code><br><code>sgWasher1</code>…<code>sgNut2</code></td><td>Bolt, Washer 3, Nut 1 on</td><td>Bolt shank, each washer and each nut on or off. The <strong>Effect in modify</strong> check box switches the whole group at once when you Modify.</td></tr>
-              <tr><td><strong>Extra length</strong><br><code>sgExtraLen</code></td><td>0</td><td>Extra bolt length.</td></tr>
+              <tr><td><span class="dlg-num">1</span><strong>Bolt size</strong>, <strong>Bolt standard</strong><br><code>sgBoltSize</code><br><code>sgBoltStd</code></td><td>16 · 7990</td><td>Bolt size and standard from the Tekla bolt catalog. Changing the standard updates the size list.</td></tr>
+              <tr><td><span class="dlg-num">2</span><strong>Tolerance</strong><br><code>sgBoltTol</code></td><td>2</td><td>Hole tolerance: hole diameter = bolt size + this value.</td></tr>
+              <tr><td><span class="dlg-num">3</span><strong>Thread in mat</strong><br><code>sgThread</code></td><td>Default</td><td>Thread in material: <em>Default</em>, <em>No</em>, <em>Yes</em>.</td></tr>
+              <tr><td><span class="dlg-num">4</span><strong>Site / Workshop</strong><br><code>sgSite</code></td><td>Site</td><td>Site bolts or workshop bolts.</td></tr>
+              <tr><td><span class="dlg-num">5</span><strong>Slot X</strong>, <strong>Slot Y</strong><br><code>sgSlot</code><br><code>sgSlotY</code></td><td>20 · 0</td><td>Slotted holes. Slot X is the extra length along the bolt row, i.e. along the bar; Slot Y is the extra length across it. For oversized holes, Slot X is the extra diameter.</td></tr>
+              <tr><td><span class="dlg-num">6</span><strong>Hole type</strong><br><code>sgHole</code></td><td>Default</td><td><em>Default</em> (round), <em>Slotted</em>, <em>Oversized</em>.</td></tr>
+              <tr><td><span class="dlg-num">7</span><strong>Rotate slots</strong><br><code>sgSlotRot</code></td><td>Default</td><td><em>Default</em>, <em>Odd</em>, <em>Even</em>, <em>Parallel</em>, as in Tekla.</td></tr>
+              <tr><td><span class="dlg-num">8</span><strong>Slots in</strong><br><code>sgSlotIn</code></td><td>Member</td><td>Which part gets the slotted holes: <em>Member</em> (web member), <em>Gusset</em>, <em>Both</em>.</td></tr>
+              <tr><td><span class="dlg-num">9</span><strong>Bolt / Washer 1–3 / Nut 1–2</strong><br><code>sgBolt</code><br><code>sgWasher1</code>…<code>sgNut2</code></td><td>Bolt, Washer 3, Nut 1 on</td><td>Bolt shank, each washer and each nut on or off. The <strong>Effect in modify</strong> check box switches the whole group at once when you Modify.</td></tr>
+              <tr><td><span class="dlg-num">10</span><strong>Extra length</strong><br><code>sgExtraLen</code></td><td>0</td><td>Extra bolt length.</td></tr>
             </tbody>
           </table>
         </div>
@@ -693,21 +732,21 @@
           <table>
             <thead><tr><th>Box</th><th>Default</th><th>Meaning</th></tr></thead>
             <tbody>
-              <tr><td><strong>Bolts per end (n)</strong><br><code>sgNBolt</code></td><td>2</td><td>Bolts at each end of a web member, in a row along the bar.</td></tr>
-              <tr><td><strong>Bolt pitch (p)</strong><br><code>sgPitch</code></td><td>70</td><td>Bolt pitch along the bar.</td></tr>
-              <tr><td><strong>End to first bolt (a)</strong><br><code>sgBEnd</code></td><td>35</td><td>Bar end to the first bolt, along the bar.</td></tr>
-              <tr><td><strong>Bolt spacing at node (c)</strong><br><code>sgNodeC</code></td><td>0</td><td>Along the girder, from the node line (bolt of the vertical) to the diagonal's bolt nearest the flange edge. Used on every side with bolted bars, gusset or direct; not used on an all-welded side. 0 = automatic: with direct bolting the bars just clear each other, with gussets the diagonals meet at the node. The label is greyed out when both sides are all welded.</td></tr>
-              <tr><td><strong>Girder: bolt to edge (e1)</strong><br><code>sgFlEdge</code></td><td>40</td><td>Crane girder side, bolt position <em>From the flange edge</em>: girder flange edge to the nearest bolt centre, square to the edge. With gussets the bolts are outside the flange; with direct bolting they are inside it.</td></tr>
-              <tr><td><strong>Girder: member end gap (g1)</strong><br><code>sgBarGap</code></td><td>15</td><td>Crane girder side, gusset type, bolt position <em>From the member end</em>: girder flange edge to the bar end, square to the edge.</td></tr>
-              <tr><td><strong>Outer: bolt to edge (e2)</strong><br><code>sgFlEdgeO</code></td><td>40</td><td>As e1, for the bolts at the outer member.</td></tr>
-              <tr><td><strong>Outer: member end gap (g2)</strong><br><code>sgBarGapO</code></td><td>15</td><td>As g1, for the bar ends at the outer member.</td></tr>
-              <tr><td><strong>Bolt position</strong><br><code>sgBRef</code></td><td>From the flange edge (e)</td><td>What the bolts are set from.
+              <tr><td><span class="dlg-num">11</span><strong>Bolts per end (n)</strong><br><code>sgNBolt</code></td><td>2</td><td>Bolts at each end of a web member, in a row along the bar.</td></tr>
+              <tr><td><span class="dlg-num">12</span><strong>Bolt pitch (p)</strong><br><code>sgPitch</code></td><td>70</td><td>Bolt pitch along the bar.</td></tr>
+              <tr><td><span class="dlg-num">13</span><strong>End to first bolt (a)</strong><br><code>sgBEnd</code></td><td>35</td><td>Bar end to the first bolt, along the bar.</td></tr>
+              <tr><td><span class="dlg-num">14</span><strong>Bolt spacing at node (c)</strong><br><code>sgNodeC</code></td><td>0</td><td>Along the girder, from the node line (bolt of the vertical) to the diagonal's bolt nearest the flange edge. Used on every side with bolted bars, gusset or direct; not used on an all-welded side. 0 = automatic: with direct bolting the bars just clear each other, with gussets the diagonals meet at the node. The label is greyed out when both sides are all welded.</td></tr>
+              <tr><td><span class="dlg-num">15</span><strong>Girder: bolt to edge (e1)</strong><br><code>sgFlEdge</code></td><td>40</td><td>Crane girder side, bolt position <em>From the flange edge</em>: girder flange edge to the nearest bolt centre, square to the edge. With gussets the bolts are outside the flange; with direct bolting they are inside it.</td></tr>
+              <tr><td><span class="dlg-num">16</span><strong>Girder: member end gap (g1)</strong><br><code>sgBarGap</code></td><td>15</td><td>Crane girder side, gusset type, bolt position <em>From the member end</em>: girder flange edge to the bar end, square to the edge.</td></tr>
+              <tr><td><span class="dlg-num">17</span><strong>Outer: bolt to edge (e2)</strong><br><code>sgFlEdgeO</code></td><td>40</td><td>As e1, for the bolts at the outer member.</td></tr>
+              <tr><td><span class="dlg-num">18</span><strong>Outer: member end gap (g2)</strong><br><code>sgBarGapO</code></td><td>15</td><td>As g1, for the bar ends at the outer member.</td></tr>
+              <tr><td><span class="dlg-num">19</span><strong>Bolt position</strong><br><code>sgBRef</code></td><td>From the flange edge (e)</td><td>What the bolts are set from.
                 <ul>
                   <li><em>From the flange edge (e)</em>: the bolts are set by e1 / e2, and the bar end is cut a from the first bolt.</li>
                   <li><em>From the member end (a)</em>: the bar end is set by g1 / g2 (gusset) or by the web clearance line (direct), and the bolts are set a from the bar end.</li>
                 </ul></td></tr>
-              <tr><td><strong>Member end cut</strong><br><code>sgCut</code></td><td>Square to the member</td><td>Bar end cut: <em>Square to the member</em> or <em>Parallel to the flange edge</em>. A corner that would cross the web clearance line is also cut parallel to the flange edge.</td></tr>
-              <tr><td><strong>Bolt head</strong><br><code>sgHead</code></td><td>Top (gusset side)</td><td>Bolt head on top, on the gusset side (<em>Top</em>), or underneath (<em>Bottom</em>).</td></tr>
+              <tr><td><span class="dlg-num">20</span><strong>Member end cut</strong><br><code>sgCut</code></td><td>Square to the member</td><td>Bar end cut: <em>Square to the member</em> or <em>Parallel to the flange edge</em>. A corner that would cross the web clearance line is also cut parallel to the flange edge.</td></tr>
+              <tr><td><span class="dlg-num">21</span><strong>Bolt head</strong><br><code>sgHead</code></td><td>Top (gusset side)</td><td>Bolt head on top, on the gusset side (<em>Top</em>), or underneath (<em>Bottom</em>).</td></tr>
             </tbody>
           </table>
         </div>
@@ -723,30 +762,44 @@
           <img src="img/crane-surge-sides.png" width="880" height="196" alt="Bolts tab side strip: e1 / g1 on the crane girder side, e2 / g2 on the outer member side" loading="lazy">
           <figcaption>Two bolt groups set separately: e1 / g1 on the girder side, e2 / g2 on the outer side.</figcaption>
         </figure>
-        <p class="opt-head"><strong>Bolt position</strong> <code>sgBRef</code></p>
+        <p class="opt-head"><span class="dlg-num">19</span><strong>Bolt position</strong> <code>sgBRef</code></p>
         <div class="feature-grid opt-grid">
           <div class="feature"><img src="img/crane-surge/sgBRef_0.png" width="256" height="128" alt="Bolt position: From the flange edge (e)" loading="lazy"><p><strong>From the flange edge (e)</strong></p><p>Bolts are set by e1 / e2 from the flange edge; the bar end is cut a from the first bolt. Default.</p></div>
           <div class="feature"><img src="img/crane-surge/sgBRef_1.png" width="256" height="128" alt="Bolt position: From the member end (a)" loading="lazy"><p><strong>From the member end (a)</strong></p><p>The bar end is set by g1 / g2 (gusset) or by the web clearance line (direct); bolts are set a from the bar end.</p></div>
         </div>
-        <p class="opt-head"><strong>Member end cut</strong> <code>sgCut</code></p>
+        <p class="opt-head"><span class="dlg-num">20</span><strong>Member end cut</strong> <code>sgCut</code></p>
         <div class="feature-grid opt-grid">
           <div class="feature"><img src="img/crane-surge/sgCut_0.png" width="256" height="128" alt="Member end cut: Square to the member" loading="lazy"><p><strong>Square to the member</strong></p><p>The bar end is cut square to the bar axis. Default.</p></div>
           <div class="feature"><img src="img/crane-surge/sgCut_1.png" width="256" height="128" alt="Member end cut: Parallel to the flange edge" loading="lazy"><p><strong>Parallel to the flange edge</strong></p><p>The bar end is cut parallel to the flange edge, keeping an even gap to it.</p></div>
         </div>
-        <p class="opt-head"><strong>Bolt head</strong> <code>sgHead</code></p>
+        <p class="opt-head"><span class="dlg-num">21</span><strong>Bolt head</strong> <code>sgHead</code></p>
         <div class="feature-grid opt-grid">
           <div class="feature"><img src="img/crane-surge/sgHead_0.png" width="256" height="128" alt="Bolt head: Top (gusset side)" loading="lazy"><p><strong>Top (gusset side)</strong></p><p>Bolt head on top (gusset or flange side), nut under the bar. Default.</p></div>
           <div class="feature"><img src="img/crane-surge/sgHead_1.png" width="256" height="128" alt="Bolt head: Bottom" loading="lazy"><p><strong>Bottom</strong></p><p>Bolt head underneath, nut on top.</p></div>
         </div>
 
         <h3 id="tab-general-en">4.4. General, About and License tabs</h3>
+        <figure class="media">
+          <img src="img/crane-surge/dlg-general.png" width="784" height="110" alt="General tab" loading="lazy">
+          <figcaption>General tab.</figcaption>
+        </figure>
+        <figure class="media">
+          <img src="img/crane-surge/dlg-about.png" width="784" height="300" alt="About tab" loading="lazy">
+          <figcaption>About tab.</figcaption>
+        </figure>
+        <figure class="media">
+          <img src="img/crane-surge/dlg-license.png" width="784" height="360" alt="License tab (Product Key masked)" loading="lazy">
+          <figcaption>License tab (Product Key masked).</figcaption>
+        </figure>
         <div class="table-wrap">
           <table>
             <thead><tr><th>Tab / box</th><th>Default</th><th>Meaning</th></tr></thead>
             <tbody>
-              <tr><td><strong>General › Class</strong><br><code>group_no</code></td><td>99</td><td>Class of every part the component creates (web members and gussets), as in Tekla connections.</td></tr>
-              <tr><td><strong>About</strong></td><td>—</td><td>Installed name and version, website, contact email, log file path (<code>%TEMP%\iVidLabCraneSurge.log</code>) and an <strong>Open</strong> button. Attach this file when reporting a problem.</td></tr>
-              <tr><td><strong>License</strong></td><td>—</td><td>License status of this machine; the Product Key (<code>CC6-…</code>) with a <strong>Copy</strong> button; a box for the Active Key and an <strong>Activate</strong> button. See <a href="#activate-en">Activation</a>.</td></tr>
+              <tr><td><span class="dlg-num">1</span><strong>General › Class</strong><br><code>group_no</code></td><td>99</td><td>Class of every part the component creates (web members and gussets), as in Tekla connections.</td></tr>
+              <tr><td><span class="dlg-num">2</span><strong>About › Log file, Open</strong></td><td>—</td><td>The About tab shows the installed name and version, website and contact email. <strong>Log file</strong> is the log path (<code>%TEMP%\iVidLabCraneSurge.log</code>); <strong>Open</strong> opens it. Attach this file when reporting a problem.</td></tr>
+              <tr><td><span class="dlg-num">3</span><strong>License › Product Key, Copy</strong></td><td>—</td><td>This machine's Product Key (<code>CC6-…</code>), unique per machine. Click <strong>Copy</strong> and email it. The line above shows the license status of the machine.</td></tr>
+              <tr><td><span class="dlg-num">4</span><strong>License › Active Key</strong></td><td>—</td><td>Paste the Active Key from the email here, unchanged.</td></tr>
+              <tr><td><span class="dlg-num">5</span><strong>License › Activate</strong></td><td>—</td><td>Checks the Active Key and stores the license for this machine. See <a href="#activate-en">Activation</a>.</td></tr>
             </tbody>
           </table>
         </div>
