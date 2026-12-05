@@ -1,5 +1,24 @@
 [
   {
+    "id": "cap-nhat-shear-cc1-2-19",
+    "link": "/tekla/component/cap-nhat-shear-cc1-2-19.html",
+    "product": "Shear (CC1)",
+    "title": {
+      "vi": "Shear (CC1) 2.19P — Liên kết đúng khi PEB EndPlate Flange Connection thay cánh bằng bản chèn",
+      "en": "Shear (CC1) 2.19P — Correct connections where PEB EndPlate Flange Connection replaces the flange with an insert plate"
+    },
+    "description": {
+      "vi": "Đo đúng tiết diện cấu kiện chính khi cánh bị cắt; cắt cả hai cánh thì mép bản mã theo bản chèn; bản mã và gân không còn ăn vào cánh dày hơn.",
+      "en": "Correct main member section when a flange is cut; with both flanges cut the gusset edge follows the insert plate; the gusset and stiffeners no longer run into the thicker flange."
+    },
+    "tag": {
+      "vi": "Cập nhật",
+      "en": "Release"
+    },
+    "date": "2026-12-05",
+    "cover": "/tekla/component/img/shear-cc1-2-19-efp.png"
+  },
+  {
     "id": "peb-rafter-base",
     "link": "/tekla/component/peb-rafter-base.html",
     "product": "PEB Rafter Base (CC7)",
