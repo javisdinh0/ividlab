@@ -162,6 +162,7 @@ const DOWNLOAD_MANIFESTS = [
   { url: '/tekla/component/downloads-peb-bracket.json', product: 'PEB Bracket' },
   { url: '/tekla/component/downloads-x-brace-stiff.json', product: 'X Brace Stiff to Stiff' },
   { url: '/tekla/component/downloads-peb-rafter-base.json', product: 'PEB Rafter Base' },
+  { url: '/tekla/component/downloads-crane-surge.json', product: 'Crane Surge' },
   { url: '/autocad/downloads-xbc.json', product: 'XBC Explode Clipped Block' }
 ];
 

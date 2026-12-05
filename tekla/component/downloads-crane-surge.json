@@ -1,0 +1,44 @@
+{
+  "version": "1.9P",
+  "released": "2026-12-05",
+  "guide": "/tekla/component/crane-surge.html",
+  "baseUrl": "/fordownload/tekla-component/",
+  "title": {
+    "vi": "Tải Crane Surge (CC6)",
+    "en": "Download Crane Surge (CC6)"
+  },
+  "packages": {
+    "cranesurge": {
+      "file": "iVidLab.CraneSurge_1.9P.tsep",
+      "size": "220 KB",
+      "bytes": 225228,
+      "range": "2016 – 2026"
+    }
+  },
+  "trialMail": { "to": "ividlab.com@gmail.com", "tag": "CC6", "days": 180, "product": "Crane Surge (CC6)", "free": true },
+  "tekla": [
+    { "value": "2026", "label": "Tekla Structures 2026", "package": "cranesurge" },
+    { "value": "2025", "label": "Tekla Structures 2025", "package": "cranesurge" },
+    { "value": "2024", "label": "Tekla Structures 2024", "package": "cranesurge" },
+    { "value": "2023", "label": "Tekla Structures 2023", "package": "cranesurge" },
+    { "value": "2022", "label": "Tekla Structures 2022", "package": "cranesurge" },
+    { "value": "2021", "label": "Tekla Structures 2021", "package": "cranesurge" },
+    { "value": "2020", "label": "Tekla Structures 2020", "package": "cranesurge" },
+    { "value": "2019", "label": "Tekla Structures 2019 / 2019i", "package": "cranesurge" },
+    { "value": "2018", "label": "Tekla Structures 2018 / 2018i", "package": "cranesurge" },
+    { "value": "2017", "label": "Tekla Structures 2017 / 2017i", "package": "cranesurge" },
+    { "value": "2016", "label": "Tekla Structures 2016 / 2016i", "package": "cranesurge" }
+  ],
+  "notes": {
+    "vi": [
+      "Dàn hãm dầm cầu trục: chọn dầm cầu trục và cấu kiện mép ngoài là có thanh bụng thép góc, bản mã, bu-lông và hàn theo sơ đồ Warren, Warren có thanh đứng, N hoặc X.",
+      "1.9: bản đầu tiên trên ividlab.com; miễn phí 180 ngày qua email (tìm bằng 'cc6', nhóm iViDLab).",
+      "Một gói cho Tekla 2016 – 2026."
+    ],
+    "en": [
+      "Crane runway surge truss: select the crane girder and the outer member to get angle web bars, gusset plates, bolts and welds in a Warren, Warren with verticals, N or X layout.",
+      "1.9: first release on ividlab.com; free 180-day activation by email (search 'cc6', iViDLab group).",
+      "One package for Tekla 2016 – 2026."
+    ]
+  }
+}
