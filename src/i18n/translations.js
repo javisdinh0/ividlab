@@ -83,7 +83,7 @@ export const translations = {
       product_rafterbase_name: 'PEB Rafter Base (CC7)',
       product_rafterbase_desc: 'Gối kèo PEB dốc lên đầu cột bê tông bằng bản mã nằm ngang: chọn kèo, pick một điểm là có cắt đầu kèo, tấm phủ, gân, bu lông neo và bản đệm.',
       product_cranesurge_name: 'Crane Surge (CC6)',
-      product_cranesurge_desc: 'Dàn hãm dầm cầu trục: chọn dầm cầu trục và cấu kiện mép ngoài là có thanh bụng thép góc, bản mã, bu-lông và hàn theo sơ đồ Warren, N hoặc X.',
+      product_cranesurge_desc: 'Dàn hãm dầm cầu trục: chọn dầm cầu trục và cấu kiện mép ngoài là có thanh giàn hãm thép góc, bản mã, bu-lông và hàn theo sơ đồ Warren, N hoặc X.',
       product_show: 'Xem bài viết',
       product_hide: 'Đang xem',
       articles_of: 'Bài viết về',
