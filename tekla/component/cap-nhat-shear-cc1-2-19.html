@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1234924381658348" crossorigin="anonymous"></script>
+  <script src="/ads-inarticle.js" defer></script>
+  <!-- Ghi lượt xem cho dashboard /admin — giữ dòng này ở mọi trang công khai -->
+  <script type="module" src="/traffic-track.js?v=0f69739aed"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-en="Shear (CC1) 2.19P – correct connections where PEB EndPlate Flange Connection replaces the flange with an insert plate - iViDLab">Shear (CC1) 2.19P — Liên kết đúng khi PEB EndPlate Flange Connection thay cánh bằng bản chèn - iViDLab</title>
+  <meta name="description" content="Shear (CC1) 2.19P (gộp 2.18): đo đúng dầm chính / cột khi PEB EndPlate Flange Connection cắt đoạn cánh và thay bằng bản chèn; cắt cả hai cánh thì mép bản mã theo bản chèn; bản mã và gân không còn ăn vào cánh dày hơn. Tekla 2016 trở lên." />
+  <link rel="canonical" href="https://ividlab.com/tekla/component/cap-nhat-shear-cc1-2-19.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="iViDLab" />
+  <meta property="og:title" content="Shear (CC1) 2.19P — Liên kết đúng khi PEB EndPlate Flange Connection thay cánh bằng bản chèn" />
+  <meta property="og:description" content="Đo đúng tiết diện cấu kiện chính khi cánh bị cắt; mép bản mã theo bản chèn khi cắt cả hai cánh; hai cánh khác bề dày. Tekla 2016 trở lên." />
+  <meta property="og:image" content="https://ividlab.com/tekla/component/img/shear-cc1-model.jpg" />
+  <meta property="og:url" content="https://ividlab.com/tekla/component/cap-nhat-shear-cc1-2-19.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      try {
+        root.setAttribute('data-theme', localStorage.getItem('ividlab-theme') || 'light');
+        // ?lang=en|vi (link trong thư MailBot): ghi nhớ như nút chuyển ngôn ngữ rồi bỏ khỏi URL.
+        var q = /[?&]lang=(en|vi)(?:&|$)/.exec(location.search);
+        if (q) {
+          if (q[1] === 'en') root.classList.add('lang-en');
+          var u = new URL(location.href); u.searchParams.delete('lang');
+          history.replaceState(history.state, '', u.pathname + u.search + u.hash);
+          localStorage.setItem('ividlab-lang', q[1]);
+        } else if (localStorage.getItem('ividlab-lang') === 'en') root.classList.add('lang-en');
+      } catch (e) {
+        root.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="/tekla/peb-member/assets/article.css?v=bc538d2e94" />
+  <script src="/tekla/peb-member/assets/article.js?v=fc8b36f4d7" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Shear (CC1) 2.19P — Liên kết đúng khi PEB EndPlate Flange Connection thay cánh bằng bản chèn","url":"https://ividlab.com/tekla/component/cap-nhat-shear-cc1-2-19.html","description":"Shear (CC1) 2.19P (gộp 2.18): đo đúng dầm chính / cột khi PEB EndPlate Flange Connection cắt đoạn cánh và thay bằng bản chèn; cắt cả hai cánh thì mép bản mã theo bản chèn; bản mã và gân không còn ăn vào cánh dày hơn. Tekla 2016 trở lên.","image":"https://ividlab.com/tekla/component/img/shear-cc1-model.jpg","inLanguage":"vi","datePublished":"2026-12-05","dateModified":"2026-12-05","author":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com"},"publisher":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com","logo":{"@type":"ImageObject","url":"https://ividlab.com/logo.svg"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"iViDLab","item":"https://ividlab.com/"},{"@type":"ListItem","position":2,"name":"Tekla App & Component","item":"https://ividlab.com/tekla-component/"},{"@type":"ListItem","position":3,"name":"Shear (CC1) 2.19P — có gì mới","item":"https://ividlab.com/tekla/component/cap-nhat-shear-cc1-2-19.html"}]}</script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="/">iViD<span>Lab</span></a>
+      <nav class="site-nav" aria-label="Menu">
+        <a href="/"><span lang="vi" data-lang="vi">// TRANG CHỦ</span><span lang="en" data-lang="en">// HOME</span></a>
+        <a href="/tools/"><span lang="vi" data-lang="vi">// CÔNG CỤ</span><span lang="en" data-lang="en">// TOOLS</span></a>
+        <a href="/guides/"><span lang="vi" data-lang="vi">// HƯỚNG DẪN &amp; CHIA SẺ</span><span lang="en" data-lang="en">// GUIDES &amp; TIPS</span></a>
+        <a href="/tekla-component/" aria-current="true">// TEKLA APP &amp; COMPONENT</a>
+        <a href="/about/"><span lang="vi" data-lang="vi">// GIỚI THIỆU</span><span lang="en" data-lang="en">// ABOUT</span></a>
+      </nav>
+      <div class="header-tools">
+        <button id="theme-toggle" type="button" class="theme-switch" role="switch" aria-checked="false" aria-label="Chuyển giao diện Sáng / Tối" title="Chuyển giao diện Sáng / Tối">
+          <span class="theme-switch-thumb">☀️</span>
+        </button>
+        <button id="lang-toggle" type="button" class="toggle-btn" title="Chuyển ngôn ngữ / Switch language">🌐 VI</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">iViDLab</a><span aria-hidden="true">›</span><a href="/tekla-component/">Tekla App &amp; Component</a><span aria-hidden="true">›</span><span lang="vi" data-lang="vi">Bản cập nhật Shear (CC1) 2.19P</span><span lang="en" data-lang="en">Shear (CC1) release 2.19P</span>
+    </nav>
+
+    <article class="article">
+      <div data-lang="vi">
+        <header class="article-hero">
+          <div class="eyebrow">Bản cập nhật // v2.19P</div>
+          <h1>Shear (CC1) 2.19P — Liên kết đúng khi PEB EndPlate Flange Connection thay cánh bằng bản chèn</h1>
+          <p class="lead">Bản 2.19P gộp cả 2.18 (không phát hành riêng). Bản này sửa cách CC1 đo dầm chính / cột ở chỗ <strong>PEB EndPlate Flange Connection</strong> kiểu bản chèn đã cắt đoạn cánh và thay bằng bản <strong>INSERT PLATE</strong> rộng hơn. Bản này cũng sửa lỗi bản mã và gân ăn vào cánh dày hơn khi cấu kiện chính có <strong>hai cánh khác bề dày</strong>. Hộp thoại và thuộc tính giữ nguyên như 2.17P.</p>
+          <ul class="meta-row"><li>Phiên bản 2.19P</li><li>Phát hành 05/12/2026</li><li>Tekla 2016 trở lên</li></ul>
+          <div class="cta-row">
+            <a class="btn btn--primary" href="#tai-ve">⬇ Tải bản 2.19P</a>
+            <a class="btn btn--ghost" href="/tekla/component/shear-cc1.html">Xem bài hướng dẫn Shear (CC1)</a>
+          </div>
+        </header>
+
+        <div class="callout">
+          <p><strong>Tóm tắt nhanh</strong></p>
+          <ul>
+            <li><strong>Cánh bị cắt ở chỗ nối:</strong> CC1 lấy kích thước cánh ở đoạn bên cạnh. Bản mã, vát, khoét, gân và bu-lông được tính như cánh chưa bị cắt.</li>
+            <li><strong>Dầm sàn chạm bản chèn:</strong> khe hở đầu dầm sàn tính theo mép bản chèn.</li>
+            <li><strong>Cắt cả hai cánh:</strong> mép đứng bản mã và gân lùi theo mép bản chèn, không còn khe rộng ở hai đầu bản mã. Cắt một cánh thì giữ như cũ.</li>
+            <li><strong>Hai cánh khác bề dày:</strong> bản mã và gân dừng đúng mặt trong của từng cánh.</li>
+          </ul>
+        </div>
+
+        <h2 id="loi-cu">1. Lỗi ở 2.17P trở về trước</h2>
+        <p>PEB EndPlate Flange Connection kiểu bản chèn cắt một đoạn cánh của dầm chính hoặc cột ở chỗ nối, rồi thay bằng bản INSERT PLATE rộng hơn. Đến 2.17P, CC1 đo tiết diện cấu kiện chính ngay tại chỗ đó, nên đọc bản chèn như một cánh hoặc bỏ qua cánh. Kết quả là kích thước bị sai:</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Trường hợp</th><th>2.17P</th><th>2.19P</th></tr></thead>
+            <tbody>
+              <tr><td>Cắt cánh trên, bản chèn ngắn</td><td>Đầu dầm sàn cắt sát bụng, bu-lông lệch, bản mã xuyên bụng</td><td>Đầu dầm, bu-lông và bản mã như cánh chưa cắt</td></tr>
+              <tr><td>Cắt cánh dưới</td><td>Bản mã ăn vào bản chèn hoặc hụt vài mm</td><td>Như cánh chưa cắt</td></tr>
+              <tr><td>Cắt cả hai cánh</td><td>Đầu dầm sàn cắt sát bụng, bản mã xuyên bụng</td><td>Đầu dầm lùi theo bản chèn, mép bản mã và gân theo mép bản chèn</td></tr>
+              <tr><td>Dầm vào bụng cột, bản chèn ngắn</td><td>Đầu dầm sai, mất gân</td><td>Như cánh chưa cắt</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="canh-bi-cat">2. Đo đúng tiết diện khi cánh bị cắt (từ 2.18)</h2>
+        <ul>
+          <li>Nếu cánh của chính cấu kiện bị mất ở chỗ nối nhưng vẫn còn ở đoạn bên cạnh, CC1 lấy bề dày và bề rộng cánh ở đoạn bên cạnh, mặt trong cánh tính theo mép bụng tại chỗ nối. Bản mã, vát, khoét, gân và bu-lông được tính như cánh chưa bị cắt.</li>
+          <li>Khe hở đầu dầm sàn chỉ tính theo mép bản chèn khi dầm sàn chạm tới cao độ bản chèn. Dầm sàn thấp hơn vẫn tính theo cánh như cũ.</li>
+          <li>Dầm nối vào mặt cánh cột đã bị cắt: mặt nối là mặt ngoài bản chèn.</li>
+          <li>Áp dụng cho cả nối dầm vào dầm và dầm vào cột.</li>
+          <li>"Chính cấu kiện" là dầm hoặc cột thép hình, hay dầm tổ hợp dựng bằng PEB Member (các tấm bụng, cánh của cùng một cấu kiện).</li>
+        </ul>
+
+        <h2 id="cat-hai-canh">3. Cắt cả hai cánh: mép bản mã theo bản chèn (2.19)</h2>
+        <p>Ở 2.18, khi cả cánh trên và cánh dưới đều bị thay bằng bản chèn, đầu dầm sàn đã lùi theo bản chèn nhưng mép đứng bản mã vẫn theo cánh cũ, nên hai đầu bản mã còn khe rộng. Từ 2.19, khi cả hai cánh bị cắt và dầm sàn chạm bản chèn, mép đứng phần cao của bản mã và mép gân lùi theo mép bản chèn (lấy bản hẹp hơn trong hai phía). Khoảng lùi đặt trong hộp thoại giữ nguyên như cũ.</p>
+        <figure class="media">
+          <img src="img/shear-cc1-2-19-efp.png" width="429" height="472" alt="Mô hình Tekla: dầm sàn bên trái nối bằng bản mã Shear (CC1) có 8 bu-lông vào cấu kiện chính có cánh trên và cánh dưới đã được PEB EndPlate Flange Connection thay bằng bản chèn" loading="lazy">
+          <figcaption>Cả cánh trên và cánh dưới của cấu kiện chính đã được PEB EndPlate Flange Connection thay bằng bản chèn: mép đứng bản mã CC1 (8 bu-lông) thẳng theo mép bản chèn.</figcaption>
+        </figure>
+        <p>Chỉ cắt một cánh, hoặc dầm sàn không chạm bản chèn: bản mã và gân giữ như cũ.</p>
+
+        <h2 id="hai-canh-khac-day">4. Hai cánh khác bề dày (2.19)</h2>
+        <p>Trước đây CC1 lấy bề dày của một cánh dùng chung cho cả cánh kia. Khi cấu kiện chính có hai cánh khác bề dày (ví dụ cánh trên 8, cánh dưới 12), bản mã và gân ăn vào cánh dày hơn khoảng 4 mm (hoặc ăn vào bản chèn). Lỗi này có từ trước, không riêng chỗ nối có bản chèn. Từ 2.19, CC1 đo riêng từng cánh, nên bản mã và gân dừng đúng mặt trong của mỗi cánh, ở cả nối dầm vào dầm và dầm vào cột.</p>
+
+        <h2 id="pham-vi">5. Phạm vi kiểm tra và giới hạn</h2>
+        <ul>
+          <li>Đã kiểm trên Tekla Structures 2017 SP4, với dầm chính và cột PEB, có cánh trên, cánh dưới hoặc cả hai bị cắt, và dầm chính, cột vát. Các liên kết không có bản chèn cho kết quả không đổi so với 2.17P. Chưa thử trên các bản Tekla khác và trên model thực tế.</li>
+          <li>Dầm tổ hợp ghép tay từ các tấm rời (không dựng bằng PEB Member, không cùng một component) thì CC1 không nhận ra cánh bị cắt, vẫn đo như cũ.</li>
+          <li>Với thép hình, mới thử bằng cách cắt cánh tay.</li>
+          <li>Dầm sàn có hai cánh khác bề dày: chưa xét.</li>
+        </ul>
+        <p>Nếu gặp trường hợp chưa đúng, vui lòng gửi ảnh và file log <code>%TEMP%\iVidLabFloorBeamGusset.log</code> vào nhóm Zalo người dùng hoặc email để chúng tôi xử lý.</p>
+
+        <h2 id="nang-cap">6. Cách nâng cấp</h2>
+        <ol class="steps">
+          <li>Ở mục <a href="#tai-ve">Tải về</a> bên dưới, tải gói <code>iVidLab.FloorBeamGusset_2.19P.tsep</code>.</li>
+          <li>Đóng Tekla, rồi cài đè gói <code>.tsep</code> mới: nhấp đúp file, tick phiên bản Tekla và bấm <strong>Import</strong>.</li>
+          <li>Với các liên kết đã đặt ở chỗ nối PEB EndPlate Flange Connection, mở liên kết, bấm <strong>Modify</strong>, rồi kiểm lại bản mã, gân và đầu dầm sàn.</li>
+        </ol>
+      </div>
+
+      <div data-lang="en">
+        <header class="article-hero">
+          <div class="eyebrow">Release // v2.19P</div>
+          <h1>Shear (CC1) 2.19P — Correct connections where PEB EndPlate Flange Connection replaces the flange with an insert plate</h1>
+          <p class="lead">Version 2.19P includes 2.18, which was not released separately. It fixes how CC1 measures the main beam or column where the insert-plate type of <strong>PEB EndPlate Flange Connection</strong> has cut out a length of flange and replaced it with a wider <strong>INSERT PLATE</strong>. It also fixes the gusset and stiffeners running into the thicker flange when the main member has <strong>flanges of different thickness</strong>. The dialog and attributes are the same as in 2.17P.</p>
+          <ul class="meta-row"><li>Version 2.19P</li><li>Released Dec 5, 2026</li><li>Tekla 2016 or newer</li></ul>
+          <div class="cta-row">
+            <a class="btn btn--primary" href="#tai-ve">⬇ Download 2.19P</a>
+            <a class="btn btn--ghost" href="/tekla/component/shear-cc1.html">Read the Shear (CC1) guide</a>
+          </div>
+        </header>
+
+        <div class="callout">
+          <p><strong>At a glance</strong></p>
+          <ul>
+            <li><strong>Flange cut at the joint:</strong> CC1 takes the flange dimensions from the adjacent length. The gusset, chamfers, copes, stiffeners and bolts are worked out as if the flange were not cut.</li>
+            <li><strong>Floor beam reaching the insert plate:</strong> the floor beam end clearance is measured from the edge of the insert plate.</li>
+            <li><strong>Both flanges cut:</strong> the vertical edges of the gusset and stiffeners follow the edge of the insert plate, so there is no wide gap at the ends of the gusset. With only one flange cut, nothing changes.</li>
+            <li><strong>Flanges of different thickness:</strong> the gusset and stiffeners stop at the inner face of each flange.</li>
+          </ul>
+        </div>
+
+        <h2 id="old-issue-en">1. The problem in 2.17P and earlier</h2>
+        <p>The insert-plate type of PEB EndPlate Flange Connection cuts out a length of flange of the main beam or column at the joint and replaces it with a wider INSERT PLATE. Up to 2.17P, CC1 measured the main member's section right there, so it read the insert plate as a flange or missed the flange. The result was wrong dimensions:</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Case</th><th>2.17P</th><th>2.19P</th></tr></thead>
+            <tbody>
+              <tr><td>Top flange cut, short insert plate</td><td>Floor beam end cut close to the web, bolts shifted, gusset through the web</td><td>Beam end, bolts and gusset as with an uncut flange</td></tr>
+              <tr><td>Bottom flange cut</td><td>Gusset runs into the insert plate or falls a few mm short</td><td>As with an uncut flange</td></tr>
+              <tr><td>Both flanges cut</td><td>Floor beam end cut close to the web, gusset through the web</td><td>Beam end set back from the insert plate; gusset and stiffener edges follow the insert plate</td></tr>
+              <tr><td>Beam to column web, short insert plate</td><td>Wrong beam end, missing stiffeners</td><td>As with an uncut flange</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="flange-cut-en">2. Correct section when a flange is cut (since 2.18)</h2>
+        <ul>
+          <li>When the member's own flange is missing at the joint but still present along the adjacent length, CC1 takes the flange thickness and width from the adjacent length, with the inner flange face at the web edge at the joint. The gusset, chamfers, copes, stiffeners and bolts are worked out as if the flange were not cut.</li>
+          <li>The floor beam end clearance is measured from the edge of the insert plate only when the floor beam reaches the level of the insert plate. A lower floor beam still uses the flange as before.</li>
+          <li>Beam to a column flange that has been cut: the connecting face is the outer face of the insert plate.</li>
+          <li>Applies to both beam-to-beam and beam-to-column connections.</li>
+          <li>"The member's own" parts are a rolled beam or column, or a built-up beam made with PEB Member (the web and flange plates of the same member).</li>
+        </ul>
+
+        <h2 id="both-flanges-en">3. Both flanges cut: gusset edge follows the insert plate (2.19)</h2>
+        <p>In 2.18, when both the top and bottom flanges were replaced by insert plates, the floor beam end was already set back from the insert plate but the vertical edge of the gusset still followed the old flange, leaving wide gaps at both ends of the gusset. From 2.19, when both flanges are cut and the floor beam reaches the insert plate, the vertical edge of the tall part of the gusset and the stiffener edges are set back from the edge of the insert plate (the narrower of the two sides). The setback set in the dialog is unchanged.</p>
+        <figure class="media">
+          <img src="img/shear-cc1-2-19-efp.png" width="429" height="472" alt="Tekla model: the floor beam on the left connected by a Shear (CC1) gusset with 8 bolts to a main member whose top and bottom flanges have been replaced by insert plates by PEB EndPlate Flange Connection" loading="lazy">
+          <figcaption>Both flanges of the main member replaced by insert plates by PEB EndPlate Flange Connection: the vertical edge of the CC1 gusset (8 bolts) lines up with the edge of the insert plates.</figcaption>
+        </figure>
+        <p>With only one flange cut, or a floor beam that does not reach the insert plate, the gusset and stiffeners stay as before.</p>
+
+        <h2 id="flange-thickness-en">4. Flanges of different thickness (2.19)</h2>
+        <p>Previously CC1 used the thickness of one flange for both. When the main member has flanges of different thickness (e.g. 8 top, 12 bottom), the gusset and stiffeners ran about 4 mm into the thicker flange (or into the insert plate). This was an older issue, not limited to joints with an insert plate. From 2.19, CC1 measures each flange separately, so the gusset and stiffeners stop at the inner face of each flange, in both beam-to-beam and beam-to-column connections.</p>
+
+        <h2 id="scope-en">5. Scope of testing and limitations</h2>
+        <ul>
+          <li>Tested on Tekla Structures 2017 SP4 with PEB main beams and columns, with the top, bottom or both flanges cut, and with tapered main beams and columns. Connections without an insert plate give the same results as 2.17P. Not yet tested on other Tekla versions or on a production model.</li>
+          <li>Built-up beams assembled by hand from loose plates (not made with PEB Member, not part of the same component): CC1 does not recognise the cut flange and measures as before.</li>
+          <li>Rolled sections were only tested with a flange cut by hand.</li>
+          <li>Floor beams with flanges of different thickness: not yet handled.</li>
+        </ul>
+        <p>If a case still comes out wrong, please send a picture and the log file <code>%TEMP%\iVidLabFloorBeamGusset.log</code> to the Zalo user group or by email so we can fix it.</p>
+
+        <h2 id="upgrade-en">6. How to upgrade</h2>
+        <ol class="steps">
+          <li>In the <a href="#tai-ve">Download</a> section below, get <code>iVidLab.FloorBeamGusset_2.19P.tsep</code>.</li>
+          <li>Close Tekla, then install the new <code>.tsep</code> over the old one: double-click it, tick your Tekla version and click <strong>Import</strong>.</li>
+          <li>For connections already placed at a PEB EndPlate Flange Connection joint, open the connection, click <strong>Modify</strong>, then check the gusset, stiffeners and floor beam end.</li>
+        </ol>
+      </div>
+
+      <section aria-labelledby="tai-ve">
+        <h2 id="tai-ve"><span lang="vi" data-lang="vi">Tải về</span><span lang="en" data-lang="en">Download</span></h2>
+        <div data-peb-download="/tekla/component/downloads-shear-cc1.json"></div>
+
+        <div class="key-card">
+          <img class="key-card__qr" src="/tekla/peb-member/img/zalo-group-qr.png" width="516" height="516" alt="Mã QR nhóm Zalo người dùng iViDLab" loading="lazy">
+          <div class="key-card__body">
+            <p class="key-card__title"><span lang="vi" data-lang="vi">Nhóm Zalo người dùng iViDLab</span><span lang="en" data-lang="en">iViDLab user group on Zalo</span></p>
+            <p lang="vi" data-lang="vi">Quét mã QR hoặc bấm nút bên cạnh để vào nhóm: hỏi đáp khi sử dụng, báo lỗi và nhận thông báo bản cập nhật mới.</p>
+            <p lang="en" data-lang="en">Scan the QR code or use the button to join the group: usage questions, bug reports and new release announcements.</p>
+          </div>
+          <div class="key-card__actions">
+            <a class="btn btn--zalo" href="https://zalo.me/g/jqsxa7ptubdcqxf5inwz" target="_blank" rel="noopener"><span lang="vi" data-lang="vi">Vào nhóm Zalo</span><span lang="en" data-lang="en">Join the Zalo group</span></a>
+            <button type="button" class="btn btn--ghost" data-copy="https://zalo.me/g/jqsxa7ptubdcqxf5inwz"><span lang="vi" data-lang="vi">Chép link nhóm</span><span lang="en" data-lang="en">Copy group link</span></button>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-card__body">
+            <p class="key-card__title"><span lang="vi" data-lang="vi">Liên hệ iViDLab</span><span lang="en" data-lang="en">Contact iViDLab</span></p>
+            <p lang="vi" data-lang="vi">Theo dõi fanpage Facebook hoặc gửi email để được hỗ trợ và góp ý.</p>
+            <p lang="en" data-lang="en">Follow the Facebook page or send an email for support and feedback.</p>
+          </div>
+          <div class="key-card__actions">
+            <a class="btn btn--facebook" href="https://www.facebook.com/people/IVidLab/61594900149481/" target="_blank" rel="noopener"><span lang="vi" data-lang="vi">Fanpage Facebook</span><span lang="en" data-lang="en">Facebook page</span></a>
+            <a class="btn btn--ghost" href="mailto:ividlab.com@gmail.com">ividlab.com@gmail.com</a>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <section class="related" hidden>
+      <div class="related__head">
+        <h2><span lang="vi" data-lang="vi">Bài viết khác trong chuyên mục</span><span lang="en" data-lang="en">More in this category</span></h2>
+        <a class="related__all" href="/tekla-component/"><span lang="vi" data-lang="vi">Xem tất cả →</span><span lang="en" data-lang="en">View all →</span></a>
+      </div>
+      <div class="related-grid" data-peb-posts="/tekla/component/posts.json"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="/">iViD<span>Lab</span></a>
+    <p>© 2026 iViDLab. All rights reserved.</p>
+    <p><a href="/privacy/"><span lang="vi" data-lang="vi">Chính sách bảo mật</span><span lang="en" data-lang="en">Privacy policy</span></a></p>
+  </footer>
+
+</body>
+</html>
