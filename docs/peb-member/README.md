@@ -89,6 +89,7 @@ trong manifest bằng trường `"guide"` (đường dẫn bắt đầu bằng `
 | CC3 | `/tekla/component/peb-bracket.html` | `downloads-peb-bracket.json` |
 | CC4 | `/tekla/component/anti-sag-2v-cross.html` | `downloads-2v-cross.json` |
 | CC5 | `/tekla/component/x-brace-stiff-to-stiff.html` | `downloads-x-brace-stiff.json` |
+| CC6 | `/tekla/component/crane-surge.html` | `downloads-crane-surge.json` |
 | CC7 | `/tekla/component/peb-rafter-base.html` | `downloads-peb-rafter-base.json` |
 | PT1 | `/tekla/peb-member/gioi-thieu-peb-member.html` | `/tekla/peb-member/downloads.json` |
 
