@@ -52,6 +52,15 @@
     .opt-grid .feature p + p { margin-top: 4px; }
     .dlg-num { display: inline-flex; align-items: center; justify-content: center; min-width: 22px; height: 22px; padding: 0 5px; margin-right: 6px; border-radius: 11px; background: #d62828; color: #fff; font-size: 0.8rem; font-weight: 700; line-height: 1; vertical-align: 1px; }
     .opt-grid-native img { width: auto; max-width: 100%; margin-inline: auto; }
+    @media (max-width: 600px) {
+      .table-wrap table:has(.dlg-num), .table-wrap table:has(.dlg-num) :is(tbody, tr, td) { display: block; width: auto; min-width: 0; }
+      .table-wrap table:has(.dlg-num) thead { display: none; }
+      .table-wrap table:has(.dlg-num) td { border: 0; padding: 4px 14px; }
+      .table-wrap table:has(.dlg-num) tr { padding: 8px 0; border-top: 1px solid var(--border-soft); }
+      .table-wrap table:has(.dlg-num) tr:first-child { border-top: 0; }
+      .table-wrap table:has(.dlg-num) td:nth-child(2)::before { content: "Mặc định: "; font-weight: 600; }
+      [data-lang="en"] .table-wrap table:has(.dlg-num) td:nth-child(2)::before { content: "Default: "; }
+    }
   </style>
 </head>
 <body>
@@ -163,7 +172,6 @@
         </figure>
 
         <h2 id="hop-thoai">5. Hộp thoại: từng tab, từng thông số</h2>
-        <!-- Sinh boi docs/cc1-bai-viet/dung_bai.py - dung sua tay. img/shear-cc1/ = thu muc anh tren web -->
         <p>Số đỏ trên ảnh khớp với số trong bảng. <strong>BB</strong> = nối dầm vào dầm, <strong>BC</strong> = nối dầm vào cột; ô không ghi gì áp cho cả hai.</p>
         <h3 id="tab-picture">Tab Picture</h3>
         <figure class="media"><img src="img/shear-cc1/dlg-picture.png" alt="Tab Picture" loading="lazy"><figcaption>Tab Picture — Shear (CC1) 2.19P</figcaption></figure>
@@ -173,33 +181,32 @@
         <tr><td><span class="dlg-num">2</span> <strong>Cope length</strong><br><code>adist5</code></td><td>10</td><td>BB: khối khoét cánh dưới đầu dầm phụ vượt quá mép xa bản mã bao nhiêu.</td></tr>
         <tr><td><span class="dlg-num">3</span> <strong>Cope height</strong><br><code>cdist4</code></td><td>tự tính</td><td>BB: chiều cao khoét cánh tính từ mặt ngoài cánh dầm phụ (áp cho cả khoét cánh trên). Trống: bề dày cánh cộng bán kính lượn.</td></tr>
         <tr><td><span class="dlg-num">4</span> <strong>Cope block height</strong><br><code>cdist3</code></td><td>tự tính</td><td>BB: tổng chiều cao khối khoét cánh dưới; khối luôn xuống thấp hơn đáy dầm ít nhất 10.</td></tr>
-        <tr><td><span class="dlg-num">5</span> <strong>Ba ô còn lại</strong><br><code>cdist2</code>, <code>bdist1</code>, <code>bdist2</code></td><td>—</td><td>Chưa có tác dụng trong CC1: giá trị chỉ được lưu, để hộp thoại giống liên kết gốc.</td></tr>
         </tbody></table></div>
-        <p class="opt-head"><span class="dlg-num">6</span> <strong>Gusset shape</strong> <code>typ_idx</code><br>Hình dạng bản mã. Đây cũng là ô quyết định có dùng tab Lacing hay không.</p>
+        <p class="opt-head"><span class="dlg-num">5</span> <strong>Gusset shape</strong> <code>typ_idx</code><br>Hình dạng bản mã. Đây cũng là ô quyết định có dùng tab Lacing hay không.</p>
         <div class="feature-grid opt-grid opt-grid-native">
-        <div class="feature"><img src="img/shear-cc1/opt_11914_1.png" width="86" height="63" alt="Vát xiên (mặc định)" loading="lazy"><p><strong>Vát xiên (mặc định)</strong></p><p>Phần cao hàn vào bụng, phần tai bắt bu-lông, cạnh dưới vát xiên.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_11914_2.png" width="86" height="63" alt="Bậc vuông" loading="lazy"><p><strong>Bậc vuông</strong></p><p>Phần cao kết thúc ngang mép dưới tai, không vát xiên.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_11914_3.png" width="86" height="63" alt="Chỉ có tai" loading="lazy"><p><strong>Chỉ có tai</strong></p><p>BB: bản mã chữ nhật từ bụng dầm chính tới mép xa, không có phần cao; thường chỉ hàn vào bụng.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_11914_4.png" width="86" height="63" alt="Có tay giằng chéo" loading="lazy"><p><strong>Có tay giằng chéo</strong></p><p>Bản mã có tay, thêm bản phụ dưới dầm phụ, thanh thép góc L70*70*6 và bu-lông. Chỉnh ở tab Lacing.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_11914_5.png" width="86" height="63" alt="Chữ nhật gọn" loading="lazy"><p><strong>Chữ nhật gọn</strong></p><p>Mục thêm của CC1: tai không nhô qua cánh dầm phụ nên không phải khoét cánh. BC: chỉ còn phần hẹp bắt bu-lông.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11914_1.png" width="172" height="126" style="width:172px" alt="Vát xiên (mặc định)" loading="lazy"><p><strong>Vát xiên (mặc định)</strong></p><p>Phần cao hàn vào bụng, phần tai bắt bu-lông, cạnh dưới vát xiên.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11914_2.png" width="172" height="126" style="width:172px" alt="Bậc vuông" loading="lazy"><p><strong>Bậc vuông</strong></p><p>Phần cao kết thúc ngang mép dưới tai, không vát xiên.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11914_3.png" width="172" height="126" style="width:172px" alt="Chỉ có tai" loading="lazy"><p><strong>Chỉ có tai</strong></p><p>BB: bản mã chữ nhật từ bụng dầm chính tới mép xa, không có phần cao; thường chỉ hàn vào bụng.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11914_4.png" width="172" height="126" style="width:172px" alt="Có tay giằng chéo" loading="lazy"><p><strong>Có tay giằng chéo</strong></p><p>Bản mã có tay, thêm bản phụ dưới dầm phụ, thanh thép góc L70*70*6 và bu-lông. Chỉnh ở tab Lacing.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11914_5.png" width="172" height="126" style="width:172px" alt="Chữ nhật gọn" loading="lazy"><p><strong>Chữ nhật gọn</strong></p><p>Mục thêm của CC1: tai không nhô qua cánh dầm phụ nên không phải khoét cánh. BC: chỉ còn phần hẹp bắt bu-lông.</p></div>
         </div>
-        <p class="opt-head"><span class="dlg-num">7</span> <strong>Bottom flange cope</strong> <code>atab1_idx</code><br>BB: cách khoét cánh dưới ở đầu dầm phụ.</p>
+        <p class="opt-head"><span class="dlg-num">6</span> <strong>Bottom flange cope</strong> <code>atab1_idx</code><br>BB: cách khoét cánh dưới ở đầu dầm phụ.</p>
         <div class="feature-grid opt-grid opt-grid-native">
-        <div class="feature"><img src="img/shear-cc1/opt_11907_1.png" width="137" height="52" alt="Khoét hai bên (mặc định)" loading="lazy"><p><strong>Khoét hai bên (mặc định)</strong></p><p>Khoét hết bề rộng cánh dưới.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_11907_2.png" width="137" height="52" alt="Khoét một bên" loading="lazy"><p><strong>Khoét một bên</strong></p><p>Chỉ khoét nửa cánh phía bản mã; mép dưới tai hạ ngang đáy dầm phụ.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_11907_3.png" width="137" height="52" alt="Không khoét" loading="lazy"><p><strong>Không khoét</strong></p><p>Giữ nguyên cánh dưới.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_11907_4.png" width="137" height="52" alt="Tự động" loading="lazy"><p><strong>Tự động</strong></p><p>Hiện cho kết quả như mặc định.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11907_1.png" width="274" height="104" style="width:274px" alt="Khoét hai bên (mặc định)" loading="lazy"><p><strong>Khoét hai bên (mặc định)</strong></p><p>Khoét hết bề rộng cánh dưới.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11907_2.png" width="274" height="104" style="width:274px" alt="Khoét một bên" loading="lazy"><p><strong>Khoét một bên</strong></p><p>Chỉ khoét nửa cánh phía bản mã; mép dưới tai hạ ngang đáy dầm phụ.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11907_3.png" width="274" height="104" style="width:274px" alt="Không khoét" loading="lazy"><p><strong>Không khoét</strong></p><p>Giữ nguyên cánh dưới.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11907_4.png" width="274" height="104" style="width:274px" alt="Tự động" loading="lazy"><p><strong>Tự động</strong></p><p>Hiện cho kết quả như mặc định.</p></div>
         </div>
-        <p class="opt-head"><span class="dlg-num">8</span> <strong>End cut direction</strong> <code>atab2_idx</code><br>Chỉ khác nhau khi dầm phụ dốc.</p>
+        <p class="opt-head"><span class="dlg-num">7</span> <strong>End cut direction</strong> <code>atab2_idx</code><br>Chỉ khác nhau khi dầm phụ dốc.</p>
         <div class="feature-grid opt-grid opt-grid-native">
-        <div class="feature"><img src="img/shear-cc1/opt_11929_1.png" width="120" height="53" alt="Cắt đứng (mặc định)" loading="lazy"><p><strong>Cắt đứng (mặc định)</strong></p><p>Mặt cắt đầu dầm thẳng đứng.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_11929_2.png" width="120" height="53" alt="Cắt vuông góc trục dầm" loading="lazy"><p><strong>Cắt vuông góc trục dầm</strong></p><p>Mặt cắt, tai bản mã và cụm bu-lông bám theo trục thật của dầm phụ.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11929_1.png" width="240" height="106" style="width:240px" alt="Cắt đứng (mặc định)" loading="lazy"><p><strong>Cắt đứng (mặc định)</strong></p><p>Mặt cắt đầu dầm thẳng đứng.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11929_2.png" width="240" height="106" style="width:240px" alt="Cắt vuông góc trục dầm" loading="lazy"><p><strong>Cắt vuông góc trục dầm</strong></p><p>Mặt cắt, tai bản mã và cụm bu-lông bám theo trục thật của dầm phụ.</p></div>
         </div>
-        <p class="opt-head"><span class="dlg-num">9</span> <strong>Clearance measuring point</strong> <code>atab3_idx</code><br>BB: khe hở đầu dầm đo tới điểm nào khi dầm phụ đi xiên (nhìn mặt bằng).</p>
+        <p class="opt-head"><span class="dlg-num">8</span> <strong>Clearance measuring point</strong> <code>atab3_idx</code><br>BB: khe hở đầu dầm đo tới điểm nào khi dầm phụ đi xiên (nhìn mặt bằng).</p>
         <div class="feature-grid opt-grid opt-grid-native">
-        <div class="feature"><img src="img/shear-cc1/opt_11923_1.png" width="120" height="53" alt="Mặc định" loading="lazy"><p><strong>Mặc định</strong></p><p>Theo cách đo của liên kết gốc.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_11923_2.png" width="120" height="53" alt="Góc ngoài cánh" loading="lazy"><p><strong>Góc ngoài cánh</strong></p><p>Khe hở tính tới góc ngoài cánh dầm phụ.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_11923_3.png" width="120" height="53" alt="Mép bụng + bán kính lượn" loading="lazy"><p><strong>Mép bụng + bán kính lượn</strong></p><p>Khe hở tính tới chỗ hết bán kính lượn của bụng.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11923_1.png" width="240" height="106" style="width:240px" alt="Mặc định" loading="lazy"><p><strong>Mặc định</strong></p><p>Theo cách đo của liên kết gốc.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11923_2.png" width="240" height="106" style="width:240px" alt="Góc ngoài cánh" loading="lazy"><p><strong>Góc ngoài cánh</strong></p><p>Khe hở tính tới góc ngoài cánh dầm phụ.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11923_3.png" width="240" height="106" style="width:240px" alt="Mép bụng + bán kính lượn" loading="lazy"><p><strong>Mép bụng + bán kính lượn</strong></p><p>Khe hở tính tới chỗ hết bán kính lượn của bụng.</p></div>
         </div>
         <figure class="media"><img src="img/shear-cc1/tekla-dam-mac-dinh.png" width="1020" height="740" alt="Vát xiên (mặc định)" loading="lazy"><figcaption>Trong mô hình Tekla: Vát xiên (mặc định) — Tekla Structures 2022</figcaption></figure>
         <figure class="media"><img src="img/shear-cc1/tekla-dam-bac-vuong.png" width="1020" height="740" alt="Bậc vuông" loading="lazy"><figcaption>Trong mô hình Tekla: Bậc vuông — Tekla Structures 2022</figcaption></figure>
@@ -221,37 +228,34 @@
         <tr><td><span class="dlg-num">11</span> <strong>Stiffener · profile prefix</strong><br><code>ProfPrefix2_idx</code></td><td>PL</td><td>Tiền tố profile sườn.</td></tr>
         <tr><td><span class="dlg-num">12</span> <strong>Near: Yes / No</strong><br><code>StiffNear_idx</code></td><td>Yes</td><td>BC: có tạo sườn trong cột ở phía gần dầm phụ hay không.</td></tr>
         <tr><td><span class="dlg-num">13</span> <strong>Far: Yes / No</strong><br><code>StiffFar_idx</code></td><td>Yes</td><td>BC: sườn ở phía xa dầm phụ.</td></tr>
-        <tr><td><span class="dlg-num">14</span> <strong>Size up for market plate thickness</strong><br><code>cut</code></td><td>—</td><td>Chưa có tác dụng trong CC1: giá trị chỉ được lưu, để hộp thoại giống liên kết gốc.</td></tr>
-        <tr><td><span class="dlg-num">15</span> <strong>Gusset gap to top / bottom flange</strong><br><code>ddist1</code>, <code>ddist2</code></td><td>0</td><td>Khe hở giữa mép trên / dưới phần cao bản mã và cánh trong của cấu kiện chính (BB) hoặc theo sườn (BC). Cho phép số âm.</td></tr>
-        <tr><td><span class="dlg-num">16</span> <strong>Stiffener gap to flange</strong><br><code>edist1</code>, <code>edist2</code></td><td>0</td><td>Sườn tụt vào (số dương) hoặc lấn ra (số âm) so với mặt trong hai cánh.</td></tr>
-        <tr><td><span class="dlg-num">17</span> <strong>Gusset setback from flange edge</strong><br><code>ddist3</code></td><td>BB 10 · BC 0</td><td>Phần cao bản mã kết thúc cách mép cánh cấu kiện chính bao nhiêu.</td></tr>
-        <tr><td><span class="dlg-num">18</span> <strong>Stiffener setback from flange edge</strong><br><code>edist3</code></td><td>BB 10 · BC 0</td><td>Sườn kết thúc cách mép cánh bao nhiêu.</td></tr>
-        <tr><td><span class="dlg-num">19</span> <strong>Gusset gap to web</strong><br><code>ddist4</code></td><td>0</td><td>Khe hở giữa bản mã và bụng cấu kiện chính.</td></tr>
-        <tr><td><span class="dlg-num">20</span> <strong>Stiffener gap to web</strong><br><code>edist4</code></td><td>0</td><td>Khe hở giữa sườn và bụng.</td></tr>
-        <tr><td><span class="dlg-num">21</span> <strong>Corner chamfer</strong><br><code>edist5</code></td><td>BB: theo bán kính lượn dầm chính · BC: 7</td><td>Cạnh vát hai góc sát bụng và cánh của bản mã và sườn. Nhập 0: BB vẫn tự tính, BC không vát. Muốn bỏ vát bản mã thì chọn <em>No Side</em>.</td></tr>
-        <tr><td><span class="dlg-num">22</span> <strong>Line (cạnh ô vát)</strong><br><code>btab2_idx</code></td><td>—</td><td>Chưa có tác dụng trong CC1: giá trị chỉ được lưu, để hộp thoại giống liên kết gốc.</td></tr>
-        <tr><td><span class="dlg-num">23</span> <strong>Default / Only Top / Only Below / No Side</strong><br><code>ChamferSide_idx</code></td><td>Default</td><td>Góc vát của <strong>bản mã</strong> áp cho cả hai cánh, chỉ cánh trên, chỉ cánh dưới, hoặc không góc nào. Sườn luôn vát cả hai góc.</td></tr>
-        <tr><td><span class="dlg-num">24</span> <strong>Top step radius + type</strong><br><code>ddist5</code>, <code>btab1_idx</code></td><td>20</td><td>Góc chuyển từ phần cao sang tai (phía trên): kích thước và kiểu Default / No / Line / Cope / Arc.</td></tr>
-        <tr><td><span class="dlg-num">25</span> <strong>Bottom step radius + type</strong><br><code>cdist5</code>, <code>btab5_idx</code></td><td>như góc trên</td><td>Góc chuyển phía dưới: kích thước và kiểu.</td></tr>
-        <tr><td><span class="dlg-num">26</span> <strong>Taper start</strong><br><code>adist4</code></td><td>20</td><td>BB: chân cạnh vát xiên cách cánh dưới bao nhiêu.</td></tr>
-        <tr><td><span class="dlg-num">27</span> <strong>Các ô còn lại của hình bên phải</strong><br><code>adist2</code>, <code>adist3</code>, <code>bdist3</code>, <code>cdist1</code>, <code>btab3_idx</code>, <code>ctab2_idx</code></td><td>—</td><td>Chưa có tác dụng trong CC1: giá trị chỉ được lưu, để hộp thoại giống liên kết gốc.</td></tr>
+        <tr><td><span class="dlg-num">14</span> <strong>Gusset gap to top / bottom flange</strong><br><code>ddist1</code>, <code>ddist2</code></td><td>0</td><td>Khe hở giữa mép trên / dưới phần cao bản mã và cánh trong của cấu kiện chính (BB) hoặc theo sườn (BC). Cho phép số âm.</td></tr>
+        <tr><td><span class="dlg-num">15</span> <strong>Stiffener gap to flange</strong><br><code>edist1</code>, <code>edist2</code></td><td>0</td><td>Sườn tụt vào (số dương) hoặc lấn ra (số âm) so với mặt trong hai cánh.</td></tr>
+        <tr><td><span class="dlg-num">16</span> <strong>Gusset setback from flange edge</strong><br><code>ddist3</code></td><td>BB 10 · BC 0</td><td>Phần cao bản mã kết thúc cách mép cánh cấu kiện chính bao nhiêu.</td></tr>
+        <tr><td><span class="dlg-num">17</span> <strong>Stiffener setback from flange edge</strong><br><code>edist3</code></td><td>BB 10 · BC 0</td><td>Sườn kết thúc cách mép cánh bao nhiêu.</td></tr>
+        <tr><td><span class="dlg-num">18</span> <strong>Gusset gap to web</strong><br><code>ddist4</code></td><td>0</td><td>Khe hở giữa bản mã và bụng cấu kiện chính.</td></tr>
+        <tr><td><span class="dlg-num">19</span> <strong>Stiffener gap to web</strong><br><code>edist4</code></td><td>0</td><td>Khe hở giữa sườn và bụng.</td></tr>
+        <tr><td><span class="dlg-num">20</span> <strong>Corner chamfer</strong><br><code>edist5</code></td><td>BB: theo bán kính lượn dầm chính · BC: 7</td><td>Cạnh vát hai góc sát bụng và cánh của bản mã và sườn. Nhập 0: BB vẫn tự tính, BC không vát. Muốn bỏ vát bản mã thì chọn <em>No Side</em>.</td></tr>
+        <tr><td><span class="dlg-num">21</span> <strong>Default / Only Top / Only Below / No Side</strong><br><code>ChamferSide_idx</code></td><td>Default</td><td>Góc vát của <strong>bản mã</strong> áp cho cả hai cánh, chỉ cánh trên, chỉ cánh dưới, hoặc không góc nào. Sườn luôn vát cả hai góc.</td></tr>
+        <tr><td><span class="dlg-num">22</span> <strong>Top step radius + type</strong><br><code>ddist5</code>, <code>btab1_idx</code></td><td>20</td><td>Góc chuyển từ phần cao sang tai (phía trên): kích thước và kiểu Default / No / Line / Cope / Arc.</td></tr>
+        <tr><td><span class="dlg-num">23</span> <strong>Bottom step radius + type</strong><br><code>cdist5</code>, <code>btab5_idx</code></td><td>như góc trên</td><td>Góc chuyển phía dưới: kích thước và kiểu.</td></tr>
+        <tr><td><span class="dlg-num">24</span> <strong>Taper start</strong><br><code>adist4</code></td><td>20</td><td>BB: chân cạnh vát xiên cách cánh dưới bao nhiêu.</td></tr>
         </tbody></table></div>
-        <p class="opt-head"><span class="dlg-num">28</span> <strong>Gusset Position</strong> <code>atab5_idx</code><br>Bản mã nằm phía nào của bụng dầm phụ.</p>
+        <p class="opt-head"><span class="dlg-num">25</span> <strong>Gusset Position</strong> <code>atab5_idx</code><br>Bản mã nằm phía nào của bụng dầm phụ.</p>
         <div class="feature-grid opt-grid opt-grid-native">
-        <div class="feature"><img src="img/shear-cc1/opt_11973_1.png" width="105" height="40" alt="Mặc định" loading="lazy"><p><strong>Mặc định</strong></p><p>Như liên kết gốc: phía góc nhọn khi dầm phụ đi xiên.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_11973_2.png" width="105" height="40" alt="Phía đối diện" loading="lazy"><p><strong>Phía đối diện</strong></p><p>Chuyển bản mã sang phía kia của bụng.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_11973_3.png" width="105" height="40" alt="Tự động" loading="lazy"><p><strong>Tự động</strong></p><p>Hiện cho kết quả như mặc định.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11973_1.png" width="210" height="80" style="width:210px" alt="Mặc định" loading="lazy"><p><strong>Mặc định</strong></p><p>Như liên kết gốc: phía góc nhọn khi dầm phụ đi xiên.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11973_2.png" width="210" height="80" style="width:210px" alt="Phía đối diện" loading="lazy"><p><strong>Phía đối diện</strong></p><p>Chuyển bản mã sang phía kia của bụng.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11973_3.png" width="210" height="80" style="width:210px" alt="Tự động" loading="lazy"><p><strong>Tự động</strong></p><p>Hiện cho kết quả như mặc định.</p></div>
         </div>
-        <p class="opt-head"><span class="dlg-num">29</span> <strong>Stiffener creation control</strong> <code>atab4_idx</code><br>BB: có tạo sườn hay không. BC: sườn luôn theo hai ô Near / Far; ô này chỉ đổi hướng cạnh.</p>
+        <p class="opt-head"><span class="dlg-num">26</span> <strong>Stiffener creation control</strong> <code>atab4_idx</code><br>BB: có tạo sườn hay không. BC: sườn luôn theo hai ô Near / Far; ô này chỉ đổi hướng cạnh.</p>
         <div class="feature-grid opt-grid opt-grid-native">
-        <div class="feature"><img src="img/shear-cc1/opt_11966_1.png" width="120" height="53" alt="Sườn phía đối diện suốt chiều cao" loading="lazy"><p><strong>Sườn phía đối diện suốt chiều cao</strong></p><p>BB: một sườn suốt khe giữa hai cánh ở phía bụng bên kia, vuông góc trục dầm chính.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_11966_2.png" width="120" height="53" alt="Sườn đối xứng với bản mã" loading="lazy"><p><strong>Sườn đối xứng với bản mã</strong></p><p>BB: sườn thẳng hàng với phần cao của bản mã, đối xứng qua bụng.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_11966_3.png" width="120" height="53" alt="Không sườn" loading="lazy"><p><strong>Không sườn</strong></p><p>BB: không tạo sườn (giống mặc định). BC: cạnh bản mã nghiêng theo dầm phụ dốc thay vì nằm ngang.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11966_1.png" width="240" height="106" style="width:240px" alt="Sườn phía đối diện suốt chiều cao" loading="lazy"><p><strong>Sườn phía đối diện suốt chiều cao</strong></p><p>BB: một sườn suốt khe giữa hai cánh ở phía bụng bên kia, vuông góc trục dầm chính.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11966_2.png" width="240" height="106" style="width:240px" alt="Sườn đối xứng với bản mã" loading="lazy"><p><strong>Sườn đối xứng với bản mã</strong></p><p>BB: sườn thẳng hàng với phần cao của bản mã, đối xứng qua bụng.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11966_3.png" width="240" height="106" style="width:240px" alt="Không sườn" loading="lazy"><p><strong>Không sườn</strong></p><p>BB: không tạo sườn (giống mặc định). BC: cạnh bản mã nghiêng theo dầm phụ dốc thay vì nằm ngang.</p></div>
         </div>
-        <p class="opt-head"><span class="dlg-num">30</span> <strong>Tab outer corner</strong> <code>ctab1_idx</code><br>Góc ngoài phía trên của tai.</p>
+        <p class="opt-head"><span class="dlg-num">27</span> <strong>Tab outer corner</strong> <code>ctab1_idx</code><br>Góc ngoài phía trên của tai.</p>
         <div class="feature-grid opt-grid opt-grid-native">
-        <div class="feature"><img src="img/shear-cc1/opt_11980_1.png" width="80" height="31" alt="Vuông (mặc định)" loading="lazy"><p><strong>Vuông (mặc định)</strong></p><p>Giữ góc vuông.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_11980_2.png" width="80" height="31" alt="Vát 5" loading="lazy"><p><strong>Vát 5</strong></p><p>Vát góc 5 mm.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11980_1.png" width="160" height="62" style="width:160px" alt="Vuông (mặc định)" loading="lazy"><p><strong>Vuông (mặc định)</strong></p><p>Giữ góc vuông.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11980_2.png" width="160" height="62" style="width:160px" alt="Vát 5" loading="lazy"><p><strong>Vát 5</strong></p><p>Vát góc 5 mm.</p></div>
         </div>
         <figure class="media"><img src="img/shear-cc1/tekla-dam-suon.png" width="1020" height="740" alt="Dầm vào dầm, có sườn đối xứng với bản mã" loading="lazy"><figcaption>Trong mô hình Tekla: Dầm vào dầm, có sườn đối xứng với bản mã — Tekla Structures 2022</figcaption></figure>
         <figure class="media"><img src="img/shear-cc1/tekla-cot-a.png" width="1020" height="740" alt="Dầm vào bụng cột: bản mã và sườn trong cột" loading="lazy"><figcaption>Trong mô hình Tekla: Dầm vào bụng cột: bản mã và sườn trong cột — Tekla Structures 2022</figcaption></figure>
@@ -271,13 +275,12 @@
         <tr><td><span class="dlg-num">9</span> <strong>Brace slope</strong><br><code>ctab4_idx</code></td><td>Default (45°)</td><td>Góc thanh giằng: Default / 45deg dựng 45°; mục 60deg dựng 30° so với phương ngang (60° so với phương đứng).</td></tr>
         <tr><td><span class="dlg-num">10</span> <strong>Origin drop</strong><br><code>r2</code></td><td>0</td><td>Hạ điểm gốc đường giằng xuống thêm.</td></tr>
         <tr><td><span class="dlg-num">11</span> <strong>Leg corner</strong><br><code>bdist4</code></td><td>20</td><td>Kích thước bo / vát góc chân tay giằng.</td></tr>
-        <tr><td><span class="dlg-num">12</span> <strong>Bảng Plate / Part phía trên (trừ t) và ô kiểu cạnh ô bo góc</strong><br><code>ctab3_idx</code>, <code>prof</code>, <code>mat3</code>, <code>mat4</code>, <code>prefix_pos3</code>, <code>startno_pos3</code>, <code>prefix_pos4</code>, <code>startno_pos4</code>, <code>prefix_pos14</code>, <code>startno_pos14</code>, <code>partname3</code>, <code>partname4</code></td><td>—</td><td>Chưa có tác dụng trong CC1: giá trị chỉ được lưu, để hộp thoại giống liên kết gốc.</td></tr>
         </tbody></table></div>
-        <p class="opt-head"><span class="dlg-num">13</span> <strong>Brace angles</strong> <code>ctab5_idx</code><br>Số thanh thép góc.</p>
+        <p class="opt-head"><span class="dlg-num">12</span> <strong>Brace angles</strong> <code>ctab5_idx</code><br>Số thanh thép góc.</p>
         <div class="feature-grid opt-grid opt-grid-native">
-        <div class="feature"><img src="img/shear-cc1/opt_12065_1.png" width="105" height="40" alt="Hai thanh (mặc định)" loading="lazy"><p><strong>Hai thanh (mặc định)</strong></p><p>Kẹp hai bên bản mã.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_12065_2.png" width="105" height="40" alt="Một thanh, mặt A" loading="lazy"><p><strong>Một thanh, mặt A</strong></p><p>Chỉ thanh ở một mặt.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_12065_3.png" width="105" height="40" alt="Một thanh, mặt B" loading="lazy"><p><strong>Một thanh, mặt B</strong></p><p>Chỉ thanh ở mặt còn lại.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_12065_1.png" width="210" height="80" style="width:210px" alt="Hai thanh (mặc định)" loading="lazy"><p><strong>Hai thanh (mặc định)</strong></p><p>Kẹp hai bên bản mã.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_12065_2.png" width="210" height="80" style="width:210px" alt="Một thanh, mặt A" loading="lazy"><p><strong>Một thanh, mặt A</strong></p><p>Chỉ thanh ở một mặt.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_12065_3.png" width="210" height="80" style="width:210px" alt="Một thanh, mặt B" loading="lazy"><p><strong>Một thanh, mặt B</strong></p><p>Chỉ thanh ở mặt còn lại.</p></div>
         </div>
         <figure class="media"><img src="img/shear-cc1/tekla-dam-giang.png" width="1020" height="740" alt="Bản mã có tay giằng chéo" loading="lazy"><figcaption>Trong mô hình Tekla: Bản mã có tay giằng chéo — Tekla Structures 2022</figcaption></figure>
         <h3 id="tab-general">Tab General</h3>
@@ -285,7 +288,6 @@
         <p>Tab chung của liên kết gốc. Trong CC1 chỉ ô <strong>Class</strong> có tác dụng.</p>
         <div class="table-wrap"><table><thead><tr><th>Ô</th><th>Mặc định</th><th>Ý nghĩa</th></tr></thead><tbody>
         <tr><td><span class="dlg-num">1</span> <strong>Class</strong><br><code>group_no</code></td><td>99</td><td>Class của mọi tấm và thép góc do liên kết tạo ra (màu hiển thị).</td></tr>
-        <tr><td><span class="dlg-num">2</span> <strong>Các ô còn lại (Up direction, Rotation, Locked, Connection code, AutoDefaults, AutoConnection)</strong><br><code>zsuunta_idx</code>, <code>zang1</code>, <code>zang2</code>, <code>OBJECT_LOCKED_idx</code>, <code>joint_code</code>, <code>ad_root_idx</code>, <code>ac_root_idx</code></td><td>—</td><td>Chưa có tác dụng trong CC1: giá trị chỉ được lưu, để hộp thoại giống liên kết gốc.</td></tr>
         </tbody></table></div>
         <h3 id="tab-bolts">Tab Bolts</h3>
         <figure class="media"><img src="img/shear-cc1/dlg-bolts.png" alt="Tab Bolts" loading="lazy"><figcaption>Tab Bolts — Shear (CC1) 2.19P</figcaption></figure>
@@ -309,13 +311,12 @@
         <tr><td><span class="dlg-num">16</span> <strong>First column from beam end</strong><br><code>rw1</code></td><td>BB 40 · BC 50</td><td>Cột bu-lông đầu cách đầu dầm phụ đã cắt.</td></tr>
         <tr><td><span class="dlg-num">17</span> <strong>Far edge</strong><br><code>rw2</code></td><td>BB 40 · BC 50</td><td>Mép xa bản mã tính từ cột bu-lông cuối.</td></tr>
         <tr><td><span class="dlg-num">18</span> <strong>Columns + spacing</strong><br><code>nw</code>, <code>lwd</code></td><td>BB: 1 cột · BC: 2 cột, 60</td><td>Số cột và khoảng cách giữa các cột.</td></tr>
-        <tr><td><span class="dlg-num">19</span> <strong>Delete</strong><br><code>estring</code></td><td>—</td><td>Chưa có tác dụng trong CC1: giá trị chỉ được lưu, để hộp thoại giống liên kết gốc.</td></tr>
         </tbody></table></div>
-        <p class="opt-head"><span class="dlg-num">20</span> <strong>Gusset (bolt layout)</strong> <code>btab4_idx</code><br>Chỉ khác nhau khi dầm phụ dốc.</p>
+        <p class="opt-head"><span class="dlg-num">19</span> <strong>Gusset (bolt layout)</strong> <code>btab4_idx</code><br>Chỉ khác nhau khi dầm phụ dốc.</p>
         <div class="feature-grid opt-grid opt-grid-native">
-        <div class="feature"><img src="img/shear-cc1/opt_12186_1.png" width="86" height="73" alt="Theo phương đứng (mặc định)" loading="lazy"><p><strong>Theo phương đứng (mặc định)</strong></p><p>Hàng bu-lông và mép tai theo phương ngang / đứng.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_12186_2.png" width="86" height="73" alt="Mép tai theo dốc" loading="lazy"><p><strong>Mép tai theo dốc</strong></p><p>Mép trên / dưới tai song song trục dầm phụ.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_12186_3.png" width="86" height="73" alt="Bu-lông theo dốc" loading="lazy"><p><strong>Bu-lông theo dốc</strong></p><p>Mép tai song song trục dầm và khoảng cách hàng đo vuông góc trục dầm.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_12186_1.png" width="172" height="146" style="width:172px" alt="Theo phương đứng (mặc định)" loading="lazy"><p><strong>Theo phương đứng (mặc định)</strong></p><p>Hàng bu-lông và mép tai theo phương ngang / đứng.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_12186_2.png" width="172" height="146" style="width:172px" alt="Mép tai theo dốc" loading="lazy"><p><strong>Mép tai theo dốc</strong></p><p>Mép trên / dưới tai song song trục dầm phụ.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_12186_3.png" width="172" height="146" style="width:172px" alt="Bu-lông theo dốc" loading="lazy"><p><strong>Bu-lông theo dốc</strong></p><p>Mép tai song song trục dầm và khoảng cách hàng đo vuông góc trục dầm.</p></div>
         </div>
         <h3 id="tab-welds">Tab Welds</h3>
         <figure class="media"><img src="img/shear-cc1/dlg-welds.png" alt="Tab Welds" loading="lazy"><figcaption>Tab Welds — Shear (CC1) 2.19P</figcaption></figure>
@@ -323,7 +324,6 @@
         <div class="table-wrap"><table><thead><tr><th>Ô</th><th>Mặc định</th><th>Ý nghĩa</th></tr></thead><tbody>
         <tr><td><span class="dlg-num">1</span> <strong>Row 1 · Size above / below</strong><br><code>WeldSize</code>, <code>WeldSizeBelow</code></td><td>6</td><td>Cỡ đường hàn góc hai mặt. BC dùng cỡ <em>above</em> (bằng 0 thì lấy 5).</td></tr>
         <tr><td><span class="dlg-num">2</span> <strong>Row 1 · Type above / below</strong><br><code>WeldTypeAbove</code>, <code>WeldTypeBelow</code></td><td>Fillet</td><td>None / Fillet. Tắt cả hai thì không hàn, và ô đánh số assembly ở tab Parts có tác dụng.</td></tr>
-        <tr><td><span class="dlg-num">3</span> <strong>Hàng 2–4</strong><br><code>W2SizeA</code>, <code>W3SizeA</code>, <code>W4SizeA</code>, <code>W2Use</code>, <code>W3Use</code>, <code>W4Use</code></td><td>—</td><td>Chưa có tác dụng trong CC1: giá trị chỉ được lưu, để hộp thoại giống liên kết gốc.</td></tr>
         </tbody></table></div>
         <h3 id="tab-settings">Tab Settings (CC1)</h3>
         <figure class="media"><img src="img/shear-cc1/dlg-settings.png" alt="Tab Settings (CC1)" loading="lazy"><figcaption>Tab Settings (CC1) — Shear (CC1) 2.19P</figcaption></figure>
@@ -483,7 +483,6 @@
         </figure>
 
         <h2 id="dialog">5. The dialog: every tab, every setting</h2>
-        <!-- Sinh boi docs/cc1-bai-viet/dung_bai.py - dung sua tay. img/shear-cc1/ = thu muc anh tren web -->
         <p>Red numbers on each picture match the table. <strong>BB</strong> = beam to beam, <strong>BC</strong> = beam to column; boxes without a mark apply to both.</p>
         <h3 id="tab-picture-en">Tab Picture</h3>
         <figure class="media"><img src="img/shear-cc1/dlg-picture.png" alt="Tab Picture" loading="lazy"><figcaption>Tab Picture — Shear (CC1) 2.19P</figcaption></figure>
@@ -493,33 +492,32 @@
         <tr><td><span class="dlg-num">2</span> <strong>Cope length</strong><br><code>adist5</code></td><td>10</td><td>BB: how far the bottom flange cope runs past the far edge of the gusset.</td></tr>
         <tr><td><span class="dlg-num">3</span> <strong>Cope height</strong><br><code>cdist4</code></td><td>auto</td><td>BB: cope height measured from the outer face of the secondary beam flange (also used for a top cope). Blank: flange thickness plus root radius.</td></tr>
         <tr><td><span class="dlg-num">4</span> <strong>Cope block height</strong><br><code>cdist3</code></td><td>auto</td><td>BB: total height of the bottom cope block; it always reaches at least 10 below the beam.</td></tr>
-        <tr><td><span class="dlg-num">5</span> <strong>The other three boxes</strong><br><code>cdist2</code>, <code>bdist1</code>, <code>bdist2</code></td><td>—</td><td>No effect in CC1: the value is only stored, so the dialog matches the original connection.</td></tr>
         </tbody></table></div>
-        <p class="opt-head"><span class="dlg-num">6</span> <strong>Gusset shape</strong> <code>typ_idx</code><br>Gusset shape. This also decides whether the Lacing tab is used.</p>
+        <p class="opt-head"><span class="dlg-num">5</span> <strong>Gusset shape</strong> <code>typ_idx</code><br>Gusset shape. This also decides whether the Lacing tab is used.</p>
         <div class="feature-grid opt-grid opt-grid-native">
-        <div class="feature"><img src="img/shear-cc1/opt_11914_1.png" width="86" height="63" alt="Tapered (default)" loading="lazy"><p><strong>Tapered (default)</strong></p><p>Tall part welded to the web, bolted tab, tapered lower edge.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_11914_2.png" width="86" height="63" alt="Square step" loading="lazy"><p><strong>Square step</strong></p><p>The tall part ends level with the bottom of the tab, no taper.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_11914_3.png" width="86" height="63" alt="Tab only" loading="lazy"><p><strong>Tab only</strong></p><p>BB: a rectangular tab from the main web to the far edge, no tall part; normally welded to the web only.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_11914_4.png" width="86" height="63" alt="With diagonal brace" loading="lazy"><p><strong>With diagonal brace</strong></p><p>Gusset with a leg, a second plate under the secondary beam, L70*70*6 angles and bolts. Set up on the Lacing tab.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_11914_5.png" width="86" height="63" alt="Trimmed rectangle" loading="lazy"><p><strong>Trimmed rectangle</strong></p><p>CC1 addition: the tab stays between the secondary beam flanges, so no cope is needed. BC: only the narrow bolted part remains.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11914_1.png" width="172" height="126" style="width:172px" alt="Tapered (default)" loading="lazy"><p><strong>Tapered (default)</strong></p><p>Tall part welded to the web, bolted tab, tapered lower edge.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11914_2.png" width="172" height="126" style="width:172px" alt="Square step" loading="lazy"><p><strong>Square step</strong></p><p>The tall part ends level with the bottom of the tab, no taper.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11914_3.png" width="172" height="126" style="width:172px" alt="Tab only" loading="lazy"><p><strong>Tab only</strong></p><p>BB: a rectangular tab from the main web to the far edge, no tall part; normally welded to the web only.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11914_4.png" width="172" height="126" style="width:172px" alt="With diagonal brace" loading="lazy"><p><strong>With diagonal brace</strong></p><p>Gusset with a leg, a second plate under the secondary beam, L70*70*6 angles and bolts. Set up on the Lacing tab.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11914_5.png" width="172" height="126" style="width:172px" alt="Trimmed rectangle" loading="lazy"><p><strong>Trimmed rectangle</strong></p><p>CC1 addition: the tab stays between the secondary beam flanges, so no cope is needed. BC: only the narrow bolted part remains.</p></div>
         </div>
-        <p class="opt-head"><span class="dlg-num">7</span> <strong>Bottom flange cope</strong> <code>atab1_idx</code><br>BB: how the bottom flange of the secondary beam is coped.</p>
+        <p class="opt-head"><span class="dlg-num">6</span> <strong>Bottom flange cope</strong> <code>atab1_idx</code><br>BB: how the bottom flange of the secondary beam is coped.</p>
         <div class="feature-grid opt-grid opt-grid-native">
-        <div class="feature"><img src="img/shear-cc1/opt_11907_1.png" width="137" height="52" alt="Cope both sides (default)" loading="lazy"><p><strong>Cope both sides (default)</strong></p><p>Cuts the full width of the bottom flange.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_11907_2.png" width="137" height="52" alt="Cope one side" loading="lazy"><p><strong>Cope one side</strong></p><p>Cuts only the half on the gusset side; the tab bottom drops level with the beam soffit.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_11907_3.png" width="137" height="52" alt="No cope" loading="lazy"><p><strong>No cope</strong></p><p>Leaves the bottom flange as it is.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_11907_4.png" width="137" height="52" alt="Auto" loading="lazy"><p><strong>Auto</strong></p><p>Currently gives the same result as the default.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11907_1.png" width="274" height="104" style="width:274px" alt="Cope both sides (default)" loading="lazy"><p><strong>Cope both sides (default)</strong></p><p>Cuts the full width of the bottom flange.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11907_2.png" width="274" height="104" style="width:274px" alt="Cope one side" loading="lazy"><p><strong>Cope one side</strong></p><p>Cuts only the half on the gusset side; the tab bottom drops level with the beam soffit.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11907_3.png" width="274" height="104" style="width:274px" alt="No cope" loading="lazy"><p><strong>No cope</strong></p><p>Leaves the bottom flange as it is.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11907_4.png" width="274" height="104" style="width:274px" alt="Auto" loading="lazy"><p><strong>Auto</strong></p><p>Currently gives the same result as the default.</p></div>
         </div>
-        <p class="opt-head"><span class="dlg-num">8</span> <strong>End cut direction</strong> <code>atab2_idx</code><br>Only differs when the secondary beam is sloped.</p>
+        <p class="opt-head"><span class="dlg-num">7</span> <strong>End cut direction</strong> <code>atab2_idx</code><br>Only differs when the secondary beam is sloped.</p>
         <div class="feature-grid opt-grid opt-grid-native">
-        <div class="feature"><img src="img/shear-cc1/opt_11929_1.png" width="120" height="53" alt="Plumb cut (default)" loading="lazy"><p><strong>Plumb cut (default)</strong></p><p>The beam end is cut vertically.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_11929_2.png" width="120" height="53" alt="Square to the beam" loading="lazy"><p><strong>Square to the beam</strong></p><p>End cut, tab and bolts follow the real axis of the secondary beam.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11929_1.png" width="240" height="106" style="width:240px" alt="Plumb cut (default)" loading="lazy"><p><strong>Plumb cut (default)</strong></p><p>The beam end is cut vertically.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11929_2.png" width="240" height="106" style="width:240px" alt="Square to the beam" loading="lazy"><p><strong>Square to the beam</strong></p><p>End cut, tab and bolts follow the real axis of the secondary beam.</p></div>
         </div>
-        <p class="opt-head"><span class="dlg-num">9</span> <strong>Clearance measuring point</strong> <code>atab3_idx</code><br>BB: where the end clearance is measured when the secondary beam is skewed in plan.</p>
+        <p class="opt-head"><span class="dlg-num">8</span> <strong>Clearance measuring point</strong> <code>atab3_idx</code><br>BB: where the end clearance is measured when the secondary beam is skewed in plan.</p>
         <div class="feature-grid opt-grid opt-grid-native">
-        <div class="feature"><img src="img/shear-cc1/opt_11923_1.png" width="120" height="53" alt="Default" loading="lazy"><p><strong>Default</strong></p><p>Same measuring rule as the original connection.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_11923_2.png" width="120" height="53" alt="Outer flange corner" loading="lazy"><p><strong>Outer flange corner</strong></p><p>Clearance is taken to the outer corner of the secondary flange.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_11923_3.png" width="120" height="53" alt="Web face + root radius" loading="lazy"><p><strong>Web face + root radius</strong></p><p>Clearance is taken to the end of the web root radius.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11923_1.png" width="240" height="106" style="width:240px" alt="Default" loading="lazy"><p><strong>Default</strong></p><p>Same measuring rule as the original connection.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11923_2.png" width="240" height="106" style="width:240px" alt="Outer flange corner" loading="lazy"><p><strong>Outer flange corner</strong></p><p>Clearance is taken to the outer corner of the secondary flange.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11923_3.png" width="240" height="106" style="width:240px" alt="Web face + root radius" loading="lazy"><p><strong>Web face + root radius</strong></p><p>Clearance is taken to the end of the web root radius.</p></div>
         </div>
         <figure class="media"><img src="img/shear-cc1/tekla-dam-mac-dinh.png" width="1020" height="740" alt="Tapered (default)" loading="lazy"><figcaption>In the Tekla model: Tapered (default) — Tekla Structures 2022</figcaption></figure>
         <figure class="media"><img src="img/shear-cc1/tekla-dam-bac-vuong.png" width="1020" height="740" alt="Square step" loading="lazy"><figcaption>In the Tekla model: Square step — Tekla Structures 2022</figcaption></figure>
@@ -541,37 +539,34 @@
         <tr><td><span class="dlg-num">11</span> <strong>Stiffener · profile prefix</strong><br><code>ProfPrefix2_idx</code></td><td>PL</td><td>Stiffener profile prefix.</td></tr>
         <tr><td><span class="dlg-num">12</span> <strong>Near: Yes / No</strong><br><code>StiffNear_idx</code></td><td>Yes</td><td>BC: create the column stiffeners on the near side or not.</td></tr>
         <tr><td><span class="dlg-num">13</span> <strong>Far: Yes / No</strong><br><code>StiffFar_idx</code></td><td>Yes</td><td>BC: stiffeners on the far side.</td></tr>
-        <tr><td><span class="dlg-num">14</span> <strong>Size up for market plate thickness</strong><br><code>cut</code></td><td>—</td><td>No effect in CC1: the value is only stored, so the dialog matches the original connection.</td></tr>
-        <tr><td><span class="dlg-num">15</span> <strong>Gusset gap to top / bottom flange</strong><br><code>ddist1</code>, <code>ddist2</code></td><td>0</td><td>Gap between the top / bottom of the tall part and the inner flange of the main member (BB) or the stiffener (BC). Negative values allowed.</td></tr>
-        <tr><td><span class="dlg-num">16</span> <strong>Stiffener gap to flange</strong><br><code>edist1</code>, <code>edist2</code></td><td>0</td><td>Stiffener set back (positive) or pushed out (negative) from the inner flange faces.</td></tr>
-        <tr><td><span class="dlg-num">17</span> <strong>Gusset setback from flange edge</strong><br><code>ddist3</code></td><td>BB 10 · BC 0</td><td>How far inside the main flange edge the tall part ends.</td></tr>
-        <tr><td><span class="dlg-num">18</span> <strong>Stiffener setback from flange edge</strong><br><code>edist3</code></td><td>BB 10 · BC 0</td><td>How far inside the flange edge the stiffener ends.</td></tr>
-        <tr><td><span class="dlg-num">19</span> <strong>Gusset gap to web</strong><br><code>ddist4</code></td><td>0</td><td>Gap between the gusset and the main web.</td></tr>
-        <tr><td><span class="dlg-num">20</span> <strong>Stiffener gap to web</strong><br><code>edist4</code></td><td>0</td><td>Gap between the stiffener and the web.</td></tr>
-        <tr><td><span class="dlg-num">21</span> <strong>Corner chamfer</strong><br><code>edist5</code></td><td>BB: main root radius · BC: 7</td><td>Chamfer size at the web / flange corners of gusset and stiffener. Entering 0: BB still uses the automatic size, BC makes no chamfer. Use <em>No Side</em> to remove the gusset chamfer.</td></tr>
-        <tr><td><span class="dlg-num">22</span> <strong>Line (next to the chamfer box)</strong><br><code>btab2_idx</code></td><td>—</td><td>No effect in CC1: the value is only stored, so the dialog matches the original connection.</td></tr>
-        <tr><td><span class="dlg-num">23</span> <strong>Default / Only Top / Only Below / No Side</strong><br><code>ChamferSide_idx</code></td><td>Default</td><td>Which <strong>gusset</strong> corners get the chamfer: both, top only, bottom only, or none. Stiffeners always get both.</td></tr>
-        <tr><td><span class="dlg-num">24</span> <strong>Top step radius + type</strong><br><code>ddist5</code>, <code>btab1_idx</code></td><td>20</td><td>Upper corner between tall part and tab: size and type Default / No / Line / Cope / Arc.</td></tr>
-        <tr><td><span class="dlg-num">25</span> <strong>Bottom step radius + type</strong><br><code>cdist5</code>, <code>btab5_idx</code></td><td>as top corner</td><td>Lower step corner: size and type.</td></tr>
-        <tr><td><span class="dlg-num">26</span> <strong>Taper start</strong><br><code>adist4</code></td><td>20</td><td>BB: height of the taper foot above the bottom flange.</td></tr>
-        <tr><td><span class="dlg-num">27</span> <strong>Remaining boxes of the right-hand figure</strong><br><code>adist2</code>, <code>adist3</code>, <code>bdist3</code>, <code>cdist1</code>, <code>btab3_idx</code>, <code>ctab2_idx</code></td><td>—</td><td>No effect in CC1: the value is only stored, so the dialog matches the original connection.</td></tr>
+        <tr><td><span class="dlg-num">14</span> <strong>Gusset gap to top / bottom flange</strong><br><code>ddist1</code>, <code>ddist2</code></td><td>0</td><td>Gap between the top / bottom of the tall part and the inner flange of the main member (BB) or the stiffener (BC). Negative values allowed.</td></tr>
+        <tr><td><span class="dlg-num">15</span> <strong>Stiffener gap to flange</strong><br><code>edist1</code>, <code>edist2</code></td><td>0</td><td>Stiffener set back (positive) or pushed out (negative) from the inner flange faces.</td></tr>
+        <tr><td><span class="dlg-num">16</span> <strong>Gusset setback from flange edge</strong><br><code>ddist3</code></td><td>BB 10 · BC 0</td><td>How far inside the main flange edge the tall part ends.</td></tr>
+        <tr><td><span class="dlg-num">17</span> <strong>Stiffener setback from flange edge</strong><br><code>edist3</code></td><td>BB 10 · BC 0</td><td>How far inside the flange edge the stiffener ends.</td></tr>
+        <tr><td><span class="dlg-num">18</span> <strong>Gusset gap to web</strong><br><code>ddist4</code></td><td>0</td><td>Gap between the gusset and the main web.</td></tr>
+        <tr><td><span class="dlg-num">19</span> <strong>Stiffener gap to web</strong><br><code>edist4</code></td><td>0</td><td>Gap between the stiffener and the web.</td></tr>
+        <tr><td><span class="dlg-num">20</span> <strong>Corner chamfer</strong><br><code>edist5</code></td><td>BB: main root radius · BC: 7</td><td>Chamfer size at the web / flange corners of gusset and stiffener. Entering 0: BB still uses the automatic size, BC makes no chamfer. Use <em>No Side</em> to remove the gusset chamfer.</td></tr>
+        <tr><td><span class="dlg-num">21</span> <strong>Default / Only Top / Only Below / No Side</strong><br><code>ChamferSide_idx</code></td><td>Default</td><td>Which <strong>gusset</strong> corners get the chamfer: both, top only, bottom only, or none. Stiffeners always get both.</td></tr>
+        <tr><td><span class="dlg-num">22</span> <strong>Top step radius + type</strong><br><code>ddist5</code>, <code>btab1_idx</code></td><td>20</td><td>Upper corner between tall part and tab: size and type Default / No / Line / Cope / Arc.</td></tr>
+        <tr><td><span class="dlg-num">23</span> <strong>Bottom step radius + type</strong><br><code>cdist5</code>, <code>btab5_idx</code></td><td>as top corner</td><td>Lower step corner: size and type.</td></tr>
+        <tr><td><span class="dlg-num">24</span> <strong>Taper start</strong><br><code>adist4</code></td><td>20</td><td>BB: height of the taper foot above the bottom flange.</td></tr>
         </tbody></table></div>
-        <p class="opt-head"><span class="dlg-num">28</span> <strong>Gusset Position</strong> <code>atab5_idx</code><br>Which side of the secondary web the gusset sits on.</p>
+        <p class="opt-head"><span class="dlg-num">25</span> <strong>Gusset Position</strong> <code>atab5_idx</code><br>Which side of the secondary web the gusset sits on.</p>
         <div class="feature-grid opt-grid opt-grid-native">
-        <div class="feature"><img src="img/shear-cc1/opt_11973_1.png" width="105" height="40" alt="Default" loading="lazy"><p><strong>Default</strong></p><p>As the original: the acute-angle side when the beam is skewed.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_11973_2.png" width="105" height="40" alt="Opposite side" loading="lazy"><p><strong>Opposite side</strong></p><p>Moves the gusset to the other side of the web.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_11973_3.png" width="105" height="40" alt="Auto" loading="lazy"><p><strong>Auto</strong></p><p>Currently the same as the default.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11973_1.png" width="210" height="80" style="width:210px" alt="Default" loading="lazy"><p><strong>Default</strong></p><p>As the original: the acute-angle side when the beam is skewed.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11973_2.png" width="210" height="80" style="width:210px" alt="Opposite side" loading="lazy"><p><strong>Opposite side</strong></p><p>Moves the gusset to the other side of the web.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11973_3.png" width="210" height="80" style="width:210px" alt="Auto" loading="lazy"><p><strong>Auto</strong></p><p>Currently the same as the default.</p></div>
         </div>
-        <p class="opt-head"><span class="dlg-num">29</span> <strong>Stiffener creation control</strong> <code>atab4_idx</code><br>BB: whether stiffeners are created. BC: stiffeners follow Near / Far; this only changes the edge direction.</p>
+        <p class="opt-head"><span class="dlg-num">26</span> <strong>Stiffener creation control</strong> <code>atab4_idx</code><br>BB: whether stiffeners are created. BC: stiffeners follow Near / Far; this only changes the edge direction.</p>
         <div class="feature-grid opt-grid opt-grid-native">
-        <div class="feature"><img src="img/shear-cc1/opt_11966_1.png" width="120" height="53" alt="Full-depth stiffener, far side" loading="lazy"><p><strong>Full-depth stiffener, far side</strong></p><p>BB: one stiffener filling the depth on the other side of the web, square to the main beam.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_11966_2.png" width="120" height="53" alt="Stiffener mirroring the gusset" loading="lazy"><p><strong>Stiffener mirroring the gusset</strong></p><p>BB: a stiffener in line with the tall part of the gusset, mirrored across the web.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_11966_3.png" width="120" height="53" alt="No stiffener" loading="lazy"><p><strong>No stiffener</strong></p><p>BB: no stiffener (same as default). BC: gusset edges follow a sloped beam instead of staying level.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11966_1.png" width="240" height="106" style="width:240px" alt="Full-depth stiffener, far side" loading="lazy"><p><strong>Full-depth stiffener, far side</strong></p><p>BB: one stiffener filling the depth on the other side of the web, square to the main beam.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11966_2.png" width="240" height="106" style="width:240px" alt="Stiffener mirroring the gusset" loading="lazy"><p><strong>Stiffener mirroring the gusset</strong></p><p>BB: a stiffener in line with the tall part of the gusset, mirrored across the web.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11966_3.png" width="240" height="106" style="width:240px" alt="No stiffener" loading="lazy"><p><strong>No stiffener</strong></p><p>BB: no stiffener (same as default). BC: gusset edges follow a sloped beam instead of staying level.</p></div>
         </div>
-        <p class="opt-head"><span class="dlg-num">30</span> <strong>Tab outer corner</strong> <code>ctab1_idx</code><br>Upper outer corner of the tab.</p>
+        <p class="opt-head"><span class="dlg-num">27</span> <strong>Tab outer corner</strong> <code>ctab1_idx</code><br>Upper outer corner of the tab.</p>
         <div class="feature-grid opt-grid opt-grid-native">
-        <div class="feature"><img src="img/shear-cc1/opt_11980_1.png" width="80" height="31" alt="Square (default)" loading="lazy"><p><strong>Square (default)</strong></p><p>Keeps a square corner.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_11980_2.png" width="80" height="31" alt="Chamfer 5" loading="lazy"><p><strong>Chamfer 5</strong></p><p>Chamfers the corner by 5 mm.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11980_1.png" width="160" height="62" style="width:160px" alt="Square (default)" loading="lazy"><p><strong>Square (default)</strong></p><p>Keeps a square corner.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_11980_2.png" width="160" height="62" style="width:160px" alt="Chamfer 5" loading="lazy"><p><strong>Chamfer 5</strong></p><p>Chamfers the corner by 5 mm.</p></div>
         </div>
         <figure class="media"><img src="img/shear-cc1/tekla-dam-suon.png" width="1020" height="740" alt="Beam to beam with the mirrored stiffener" loading="lazy"><figcaption>In the Tekla model: Beam to beam with the mirrored stiffener — Tekla Structures 2022</figcaption></figure>
         <figure class="media"><img src="img/shear-cc1/tekla-cot-a.png" width="1020" height="740" alt="Beam to column web: gusset and column stiffeners" loading="lazy"><figcaption>In the Tekla model: Beam to column web: gusset and column stiffeners — Tekla Structures 2022</figcaption></figure>
@@ -591,13 +586,12 @@
         <tr><td><span class="dlg-num">9</span> <strong>Brace slope</strong><br><code>ctab4_idx</code></td><td>Default (45°)</td><td>Brace angle: Default / 45deg gives 45°; 60deg gives 30° from horizontal (60° from vertical).</td></tr>
         <tr><td><span class="dlg-num">10</span> <strong>Origin drop</strong><br><code>r2</code></td><td>0</td><td>Lowers the brace line origin.</td></tr>
         <tr><td><span class="dlg-num">11</span> <strong>Leg corner</strong><br><code>bdist4</code></td><td>20</td><td>Corner size at the root of the gusset leg.</td></tr>
-        <tr><td><span class="dlg-num">12</span> <strong>Plate / Part table at the top (except t) and the corner type box</strong><br><code>ctab3_idx</code>, <code>prof</code>, <code>mat3</code>, <code>mat4</code>, <code>prefix_pos3</code>, <code>startno_pos3</code>, <code>prefix_pos4</code>, <code>startno_pos4</code>, <code>prefix_pos14</code>, <code>startno_pos14</code>, <code>partname3</code>, <code>partname4</code></td><td>—</td><td>No effect in CC1: the value is only stored, so the dialog matches the original connection.</td></tr>
         </tbody></table></div>
-        <p class="opt-head"><span class="dlg-num">13</span> <strong>Brace angles</strong> <code>ctab5_idx</code><br>Number of angle bars.</p>
+        <p class="opt-head"><span class="dlg-num">12</span> <strong>Brace angles</strong> <code>ctab5_idx</code><br>Number of angle bars.</p>
         <div class="feature-grid opt-grid opt-grid-native">
-        <div class="feature"><img src="img/shear-cc1/opt_12065_1.png" width="105" height="40" alt="Two angles (default)" loading="lazy"><p><strong>Two angles (default)</strong></p><p>One on each face of the gusset.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_12065_2.png" width="105" height="40" alt="Single angle, face A" loading="lazy"><p><strong>Single angle, face A</strong></p><p>Only one face.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_12065_3.png" width="105" height="40" alt="Single angle, face B" loading="lazy"><p><strong>Single angle, face B</strong></p><p>Only the other face.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_12065_1.png" width="210" height="80" style="width:210px" alt="Two angles (default)" loading="lazy"><p><strong>Two angles (default)</strong></p><p>One on each face of the gusset.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_12065_2.png" width="210" height="80" style="width:210px" alt="Single angle, face A" loading="lazy"><p><strong>Single angle, face A</strong></p><p>Only one face.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_12065_3.png" width="210" height="80" style="width:210px" alt="Single angle, face B" loading="lazy"><p><strong>Single angle, face B</strong></p><p>Only the other face.</p></div>
         </div>
         <figure class="media"><img src="img/shear-cc1/tekla-dam-giang.png" width="1020" height="740" alt="Gusset with diagonal brace" loading="lazy"><figcaption>In the Tekla model: Gusset with diagonal brace — Tekla Structures 2022</figcaption></figure>
         <h3 id="tab-general-en">Tab General</h3>
@@ -605,7 +599,6 @@
         <p>The general tab of the original connection. In CC1 only <strong>Class</strong> has an effect.</p>
         <div class="table-wrap"><table><thead><tr><th>Box</th><th>Default</th><th>What it does</th></tr></thead><tbody>
         <tr><td><span class="dlg-num">1</span> <strong>Class</strong><br><code>group_no</code></td><td>99</td><td>Class of every plate and angle the connection creates (display colour).</td></tr>
-        <tr><td><span class="dlg-num">2</span> <strong>All other boxes (Up direction, Rotation, Locked, Connection code, AutoDefaults, AutoConnection)</strong><br><code>zsuunta_idx</code>, <code>zang1</code>, <code>zang2</code>, <code>OBJECT_LOCKED_idx</code>, <code>joint_code</code>, <code>ad_root_idx</code>, <code>ac_root_idx</code></td><td>—</td><td>No effect in CC1: the value is only stored, so the dialog matches the original connection.</td></tr>
         </tbody></table></div>
         <h3 id="tab-bolts-en">Tab Bolts</h3>
         <figure class="media"><img src="img/shear-cc1/dlg-bolts.png" alt="Tab Bolts" loading="lazy"><figcaption>Tab Bolts — Shear (CC1) 2.19P</figcaption></figure>
@@ -629,13 +622,12 @@
         <tr><td><span class="dlg-num">16</span> <strong>First column from beam end</strong><br><code>rw1</code></td><td>BB 40 · BC 50</td><td>First bolt column from the cut beam end.</td></tr>
         <tr><td><span class="dlg-num">17</span> <strong>Far edge</strong><br><code>rw2</code></td><td>BB 40 · BC 50</td><td>Gusset far edge beyond the last column.</td></tr>
         <tr><td><span class="dlg-num">18</span> <strong>Columns + spacing</strong><br><code>nw</code>, <code>lwd</code></td><td>BB: 1 column · BC: 2 columns, 60</td><td>Column count and column spacing.</td></tr>
-        <tr><td><span class="dlg-num">19</span> <strong>Delete</strong><br><code>estring</code></td><td>—</td><td>No effect in CC1: the value is only stored, so the dialog matches the original connection.</td></tr>
         </tbody></table></div>
-        <p class="opt-head"><span class="dlg-num">20</span> <strong>Gusset (bolt layout)</strong> <code>btab4_idx</code><br>Only differs when the secondary beam is sloped.</p>
+        <p class="opt-head"><span class="dlg-num">19</span> <strong>Gusset (bolt layout)</strong> <code>btab4_idx</code><br>Only differs when the secondary beam is sloped.</p>
         <div class="feature-grid opt-grid opt-grid-native">
-        <div class="feature"><img src="img/shear-cc1/opt_12186_1.png" width="86" height="73" alt="Vertical (default)" loading="lazy"><p><strong>Vertical (default)</strong></p><p>Rows and tab edges stay level and plumb.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_12186_2.png" width="86" height="73" alt="Tab edges follow slope" loading="lazy"><p><strong>Tab edges follow slope</strong></p><p>Top and bottom tab edges run parallel to the beam.</p></div>
-        <div class="feature"><img src="img/shear-cc1/opt_12186_3.png" width="86" height="73" alt="Bolts follow slope" loading="lazy"><p><strong>Bolts follow slope</strong></p><p>Tab edges parallel to the beam and row pitch measured square to it.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_12186_1.png" width="172" height="146" style="width:172px" alt="Vertical (default)" loading="lazy"><p><strong>Vertical (default)</strong></p><p>Rows and tab edges stay level and plumb.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_12186_2.png" width="172" height="146" style="width:172px" alt="Tab edges follow slope" loading="lazy"><p><strong>Tab edges follow slope</strong></p><p>Top and bottom tab edges run parallel to the beam.</p></div>
+        <div class="feature"><img src="img/shear-cc1/opt_12186_3.png" width="172" height="146" style="width:172px" alt="Bolts follow slope" loading="lazy"><p><strong>Bolts follow slope</strong></p><p>Tab edges parallel to the beam and row pitch measured square to it.</p></div>
         </div>
         <h3 id="tab-welds-en">Tab Welds</h3>
         <figure class="media"><img src="img/shear-cc1/dlg-welds.png" alt="Tab Welds" loading="lazy"><figcaption>Tab Welds — Shear (CC1) 2.19P</figcaption></figure>
@@ -643,7 +635,6 @@
         <div class="table-wrap"><table><thead><tr><th>Box</th><th>Default</th><th>What it does</th></tr></thead><tbody>
         <tr><td><span class="dlg-num">1</span> <strong>Row 1 · Size above / below</strong><br><code>WeldSize</code>, <code>WeldSizeBelow</code></td><td>6</td><td>Fillet size on both sides. BC uses the <em>above</em> size (5 when it is 0).</td></tr>
         <tr><td><span class="dlg-num">2</span> <strong>Row 1 · Type above / below</strong><br><code>WeldTypeAbove</code>, <code>WeldTypeBelow</code></td><td>Fillet</td><td>None / Fillet. With both off there is no weld, and the assembly numbering boxes on Parts take effect.</td></tr>
-        <tr><td><span class="dlg-num">3</span> <strong>Rows 2–4</strong><br><code>W2SizeA</code>, <code>W3SizeA</code>, <code>W4SizeA</code>, <code>W2Use</code>, <code>W3Use</code>, <code>W4Use</code></td><td>—</td><td>No effect in CC1: the value is only stored, so the dialog matches the original connection.</td></tr>
         </tbody></table></div>
         <h3 id="tab-settings-en">Tab Settings (CC1)</h3>
         <figure class="media"><img src="img/shear-cc1/dlg-settings.png" alt="Tab Settings (CC1)" loading="lazy"><figcaption>Tab Settings (CC1) — Shear (CC1) 2.19P</figcaption></figure>
