@@ -164,10 +164,10 @@
       "en": "Beam to column flange or web, beam to beam, column-top joints with 1 to 4 beams; plates, bolts and stiffeners as in PEB Splice."
     },
     "tag": {
-      "vi": "Giới thiệu",
-      "en": "Overview"
+      "vi": "Hướng dẫn",
+      "en": "Guide"
     },
-    "date": "2026-11-15",
+    "date": "2026-12-07",
     "cover": "/tekla/component/img/peb-bracket-icon.webp"
   },
   {
@@ -277,10 +277,10 @@
       "en": "Pick the main beam and the floor beam and the gusset, bolts and flange cuts are built automatically; for rolled sections and built-up PEB Member beams."
     },
     "tag": {
-      "vi": "Giới thiệu",
-      "en": "Overview"
+      "vi": "Hướng dẫn",
+      "en": "Guide"
     },
-    "date": "2026-11-04",
+    "date": "2026-12-07",
     "cover": "/tekla/component/img/shear-cc1-icon.webp"
   },
   {
