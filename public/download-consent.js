@@ -16,23 +16,23 @@
 
   var TEXT = {
     vi: {
-      title: 'Lưu ý trước khi tải',
-      lead: 'Vui lòng đọc kỹ trước khi tải phần mềm:',
+      title: 'Trước khi tải',
+      lead: 'Vài điều iViDLab muốn nói rõ với người làm nghề:',
       items: [
-        'Phần mềm và chức năng như được giới thiệu. Các nâng cấp, vá lỗi được bao gồm không giới hạn.',
-        'Mọi kết quả mô hình, bản vẽ phải được kiểm tra bởi người vẽ. Phần mềm chỉ hỗ trợ thao tác, không thay thế người vẽ.',
-        'Hãy dùng thử và kiểm tra chức năng phần mềm trước khi ứng dụng vào dự án thực tế. Mọi rủi ro phát sinh từ việc sử dụng phần mềm, chúng tôi rất lấy làm tiếc không thể chịu trách nhiệm.'
+        'Phần mềm và chức năng đúng như được giới thiệu. Nâng cấp và vá lỗi đi kèm, không giới hạn.',
+        'Phần mềm chỉ hỗ trợ thao tác, không thay người vẽ. Mô hình và bản vẽ vẫn phải do người vẽ kiểm tra.',
+        'Hãy dùng thử và kiểm chức năng trước khi đưa vào dự án thực tế. Rủi ro phát sinh từ việc sử dụng, chúng tôi rất tiếc nhưng không thể chịu trách nhiệm.'
       ],
       cancel: 'Huỷ',
       agree: 'Tôi đã đọc và đồng ý'
     },
     en: {
       title: 'Before you download',
-      lead: 'Please read before downloading the software:',
+      lead: 'A few things iViDLab wants to be clear about, from one practitioner to another:',
       items: [
-        'The software and its features are as described. Upgrades and bug fixes are included without limit.',
-        'All model and drawing results must be checked by the drafter. The software only assists with operations and does not replace the drafter.',
-        'Please try the software and test its features before applying it to real projects. We are sorry, but we cannot be held responsible for any risk arising from its use.'
+        'The software and its features are as described. Upgrades and bug fixes come with it, without limit.',
+        'The software only assists with operations; it does not replace the drafter. Models and drawings must still be checked by the person who drew them.',
+        'Please try it and test its features before using it on a real project. We are sorry, but we cannot be held responsible for risks arising from its use.'
       ],
       cancel: 'Cancel',
       agree: 'I have read and agree'
