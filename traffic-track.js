@@ -116,3 +116,12 @@ window.iViDTrack = {
     visitorCountry(2500).then((country) => logHit('/download/' + packageKey, 'download', country));
   }
 };
+
+// Hộp thoại miễn trừ trách nhiệm trước mọi lần tải file (public/download-consent.js).
+// Nạp từ đây vì file này có mặt trên mọi trang công khai — khỏi phải sửa từng bài.
+try {
+  const s = document.createElement('script');
+  s.src = '/download-consent.js';
+  s.defer = true;
+  document.head.appendChild(s);
+} catch (e) { /* bỏ qua */ }
