@@ -16,23 +16,23 @@
 
   var TEXT = {
     vi: {
-      title: 'Trước khi tải, bạn lưu ý giúp mình nhé',
-      lead: 'Phần mềm của iViDLab được chia sẻ để hỗ trợ công việc của bạn. Bạn xem qua vài điều sau nhé:',
+      title: 'Lưu ý trước khi tải',
+      lead: 'Vui lòng đọc kỹ trước khi tải phần mềm:',
       items: [
-        'Phần mềm được cung cấp “như hiện có”, chưa kèm bảo hành.',
-        'Bạn nhớ sao lưu model/bản vẽ và kiểm tra lại kết quả trước khi dùng cho công việc thật nhé.',
-        'Nếu có thiệt hại phát sinh từ việc tải, cài đặt hoặc sử dụng, iViDLab rất tiếc nhưng không thể chịu trách nhiệm.'
+        'Phần mềm và chức năng như được giới thiệu. Các nâng cấp, vá lỗi được bao gồm không giới hạn.',
+        'Mọi kết quả mô hình, bản vẽ phải được kiểm tra bởi người vẽ. Phần mềm chỉ hỗ trợ thao tác, không thay thế người vẽ.',
+        'Hãy dùng thử và kiểm tra chức năng phần mềm trước khi ứng dụng vào dự án thực tế. Mọi rủi ro phát sinh từ việc sử dụng phần mềm, chúng tôi rất lấy làm tiếc không thể chịu trách nhiệm.'
       ],
       cancel: 'Huỷ',
       agree: 'Tôi đã đọc và đồng ý'
     },
     en: {
-      title: 'A quick note before you download',
-      lead: 'iViDLab software is shared to help with your work. Please take a moment to read this:',
+      title: 'Before you download',
+      lead: 'Please read before downloading the software:',
       items: [
-        'The software is provided “as is”, without any warranty.',
-        'Please back up your model/drawings and double-check the results before using them on real projects.',
-        'If any damage arises from downloading, installing or using the software, we are sorry, but iViDLab cannot be held responsible.'
+        'The software and its features are as described. Upgrades and bug fixes are included without limit.',
+        'All model and drawing results must be checked by the drafter. The software only assists with operations and does not replace the drafter.',
+        'Please try the software and test its features before applying it to real projects. We are sorry, but we cannot be held responsible for any risk arising from its use.'
       ],
       cancel: 'Cancel',
       agree: 'I have read and agree'
