@@ -19,7 +19,7 @@
       title: 'Trước khi tải',
       lead: 'Vài điều iViDLab muốn nói rõ với người làm nghề:',
       items: [
-        'Phần mềm và chức năng đúng như được giới thiệu.',
+        'Phần mềm và chức năng đúng như được giới thiệu. Các tính năng lỗi (nếu có) hoặc nâng cấp, vui lòng phản hồi. Chúng tôi sẽ cập nhật, vá lỗi nếu điều kiện cho phép.',
         'Phần mềm chỉ hỗ trợ thao tác, không thay người vẽ. Mô hình và bản vẽ vẫn phải do người vẽ kiểm tra.',
         'Hãy dùng thử và kiểm chức năng trước khi đưa vào dự án thực tế. Rủi ro phát sinh từ việc sử dụng, chúng tôi rất tiếc nhưng không thể chịu trách nhiệm.'
       ],
@@ -30,7 +30,7 @@
       title: 'Before you download',
       lead: 'A few things iViDLab wants to be clear about, from one practitioner to another:',
       items: [
-        'The software and its features are exactly as described.',
+        'The software and its features are exactly as described. If you find a faulty feature, or want an upgrade, please tell us. We will update and fix it where conditions allow.',
         'The software only assists with operations; it does not replace the drafter. Models and drawings must still be checked by the person who drew them.',
         'Please try it and test its features before using it on a real project. We are sorry, but we cannot be held responsible for risks arising from its use.'
       ],
