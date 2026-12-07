@@ -44,6 +44,24 @@
   <script src="/tekla/peb-member/assets/article.js?v=fc8b36f4d7" defer></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"iVidLab PEB Bracket (CC3) — Nối dầm PEB vào cột bằng đoạn dầm chờ và hai bản mã bu-lông","url":"https://ividlab.com/tekla/component/peb-bracket.html","description":"PEB Bracket (CC3): nối dầm PEB vào cột PEB hoặc dầm vào dầm bằng đoạn dầm chờ hàn xưởng và hai bản mã bu-lông trong Tekla Structures. Tekla 2016 trở lên.","image":"https://ividlab.com/tekla/component/img/peb-bracket-icon.png","inLanguage":"vi","datePublished":"2026-11-15","dateModified":"2026-12-04","author":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com"},"publisher":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com","logo":{"@type":"ImageObject","url":"https://ividlab.com/logo.svg"}}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"iViDLab","item":"https://ividlab.com/"},{"@type":"ListItem","position":2,"name":"Tekla App & Component","item":"https://ividlab.com/tekla-component/"},{"@type":"ListItem","position":3,"name":"iVidLab PEB Bracket (CC3) — Nối dầm PEB vào cột bằng đoạn dầm chờ và hai bản mã bu-lông","item":"https://ividlab.com/tekla/component/peb-bracket.html"}]}</script>
+  <style>
+    .opt-head { margin: 26px 0 0; }
+    .opt-grid { grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr)); margin-top: 10px; }
+    .opt-grid .feature { padding: 12px; }
+    .opt-grid img { display: block; width: 100%; height: auto; background: #fff; border: 1px solid var(--border-soft); border-radius: 6px; margin-bottom: 8px; }
+    .opt-grid .feature p + p { margin-top: 4px; }
+    .dlg-num { display: inline-flex; align-items: center; justify-content: center; min-width: 22px; height: 22px; padding: 0 5px; margin-right: 6px; border-radius: 11px; background: #d62828; color: #fff; font-size: 0.8rem; font-weight: 700; line-height: 1; vertical-align: 1px; }
+    .opt-grid-native img { width: auto; max-width: 100%; margin-inline: auto; }
+    @media (max-width: 600px) {
+      .table-wrap table:has(.dlg-num), .table-wrap table:has(.dlg-num) :is(tbody, tr, td) { display: block; width: auto; min-width: 0; }
+      .table-wrap table:has(.dlg-num) thead { display: none; }
+      .table-wrap table:has(.dlg-num) td { border: 0; padding: 4px 14px; }
+      .table-wrap table:has(.dlg-num) tr { padding: 8px 0; border-top: 1px solid var(--border-soft); }
+      .table-wrap table:has(.dlg-num) tr:first-child { border-top: 0; }
+      .table-wrap table:has(.dlg-num) td:nth-child(2)::before { content: "Mặc định: "; font-weight: 600; }
+      [data-lang="en"] .table-wrap table:has(.dlg-num) td:nth-child(2)::before { content: "Default: "; }
+    }
+  </style>
 </head>
 <body>
 
@@ -182,19 +200,170 @@
         </ul>
 
         <h2 id="hop-thoai">4. Hộp thoại</h2>
-        <p>Các tab: Picture (bốn ô Joint, nhãn Joint, Cap offset, gân cột), Joint 1 đến 4 (Bolts, Parts, Bracket / column của từng nút), Stiffeners, Welds, About, License.</p>
-        <figure class="media">
-          <img src="img/peb-bracket-tab-picture.webp" width="715" height="562" alt="Tab Picture" loading="lazy">
-        </figure>
-        <figure class="media">
-          <img src="img/peb-bracket-tab-joint1.webp" width="1445" height="877" alt="Tab Joint 1" loading="lazy">
-        </figure>
-        <figure class="media">
-          <img src="img/peb-bracket-tab-stiffeners.webp" width="715" height="662" alt="Tab Stiffeners" loading="lazy">
-        </figure>
-        <figure class="media">
-          <img src="img/peb-bracket-tab-welds.webp" width="350" height="205" alt="Tab Welds" loading="lazy">
-        </figure>
+        <p>Số đỏ trên ảnh khớp với số trong bảng của ảnh đó.</p>
+        <h3 id="tab-picture">Tab Picture</h3>
+        <figure class="media"><img src="img/peb-bracket/dlg-picture.png" width="720" height="560" alt="Tab Picture" loading="lazy"><figcaption>Tab Picture — PEB Bracket (CC3)</figcaption></figure>
+        <p>Chiều dài đoạn bracket của từng nút, phần nhô của bản mã, khe hở lắp dựng và gân cột. Hình minh hoạ là ca dầm vào cột: 1 = cột, 2 = dầm.</p>
+        <div class="table-wrap"><table><thead><tr><th>Ô</th><th>Mặc định</th><th>Ý nghĩa</th></tr></thead><tbody>
+        <tr><td><span class="dlg-num">1</span> <strong>Joint 1</strong><br><code>BracketLen</code></td><td>216</td><td>Chiều dài bracket, tính từ mặt cột tới mặt nối bu-lông. Khi dầm dốc làm bản mã hoặc bu-lông chạm cột, component tự kéo dài và cảnh báo.</td></tr>
+        <tr><td><span class="dlg-num">2</span> <strong>Joint 2 · Joint 3 · Joint 4</strong><br><code>BracketLenJ2</code>, <code>BracketLenJ3</code>, <code>BracketLenJ4</code></td><td>0</td><td>Chiều dài bracket của dầm thứ 2, 3, 4 ở nút đỉnh cột. 0 = lấy theo Joint 1.</td></tr>
+        <tr><td><span class="dlg-num">3</span> <strong>Joint labels</strong><br><code>JointLabels</code></td><td>Bold (white)</td><td>Nhãn JOINT 1–4 vẽ trên model ở nút đỉnh cột có từ 2 dầm, để biết dầm nào dùng tab nào.</td></tr>
+        <tr><td><span class="dlg-num">4</span> <strong>Top extension</strong><br><code>EndPlOutProjFlg</code></td><td>100</td><td>Phần bản mã nhô lên trên mặt ngoài cánh trên.</td></tr>
+        <tr><td><span class="dlg-num">5</span> <strong>Bottom extension</strong><br><code>EndPlInProjFlg</code></td><td>100</td><td>Phần bản mã nhô xuống dưới mặt ngoài cánh dưới.</td></tr>
+        <tr><td><span class="dlg-num">6</span> <strong>Erection gap</strong><br><code>ErectionGap</code></td><td>0</td><td>Khe hở giữa hai bản mã.</td></tr>
+        <tr><td><span class="dlg-num">7</span> <strong>Column stiffeners</strong><br><code>ColStif</code></td><td>Both</td><td>Tạo gân cột ở cao độ cánh bracket. Dầm vào dầm: Both, Top only, Bottom only đều tạo <strong>một</strong> gân dầm chính; None thì không tạo.</td></tr>
+        <tr><td><span class="dlg-num">8</span> <strong>Chamfer</strong><br><code>ColStifCham</code></td><td>15</td><td>Vát góc gân cột ở chỗ giáp bụng và cánh cột. Đây cũng là cỡ vát 4 góc cánh bracket ở nhóm 5 tab Joint.</td></tr>
+        <tr><td><span class="dlg-num">9</span> <strong>Cap offset</strong><br><code>CapOffset</code></td><td>0</td><td>Bản mã đỉnh cột: dịch hai mép bản mã ở phía mặt ngoài hai cánh cột. 0 = ngang mặt cánh, số dương = nhô ra, số âm = thụt vào.</td></tr>
+        </tbody></table></div>
+        <p class="opt-head"><span class="dlg-num">7</span> <strong>Column stiffeners</strong> <code>ColStif</code><br>Chọn gân cột nào được tạo.</p>
+        <div class="feature-grid opt-grid">
+        <div class="feature"><img src="img/peb-bracket/opt_ColStif_0.png" width="280" height="152" alt="Both" loading="lazy"><p><strong>Both</strong></p><p>Gân ở cả cao độ cánh trên và cánh dưới bracket.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_ColStif_1.png" width="280" height="152" alt="None" loading="lazy"><p><strong>None</strong></p><p>Không tạo gân cột.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_ColStif_2.png" width="280" height="152" alt="Top only" loading="lazy"><p><strong>Top only</strong></p><p>Chỉ gân ở cao độ cánh trên.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_ColStif_3.png" width="280" height="152" alt="Bottom only" loading="lazy"><p><strong>Bottom only</strong></p><p>Chỉ gân ở cao độ cánh dưới.</p></div>
+        </div>
+        <h3 id="tab-bolts">Tab Joint 1 — Bu-lông</h3>
+        <figure class="media"><img src="img/peb-bracket/dlg-bolts.png" width="655" height="380" alt="Tab Joint 1 — Bu-lông" loading="lazy"><figcaption>Tab Joint 1 — Bu-lông — PEB Bracket (CC3)</figcaption></figure>
+        <p>Phần trên bên trái của tab Joint: bu-lông nối hai bản mã. Hàng bu-lông tính từ cánh dầm.</p>
+        <div class="table-wrap"><table><thead><tr><th>Ô</th><th>Mặc định</th><th>Ý nghĩa</th></tr></thead><tbody>
+        <tr><td><span class="dlg-num">1</span> <strong>Bolt diameter</strong><br><code>BoltDiameter</code></td><td>20</td><td>Đường kính bu-lông (lấy từ danh mục bu-lông của Tekla).</td></tr>
+        <tr><td><span class="dlg-num">2</span> <strong>Bolt standard</strong><br><code>BoltStandard</code></td><td>8.8XOX</td><td>Tiêu chuẩn bu-lông. Nếu danh mục của model không có tiêu chuẩn này, hãy chọn tiêu chuẩn khác.</td></tr>
+        <tr><td><span class="dlg-num">3</span> <strong>Tolerance</strong><br><code>BoltTolerance</code></td><td>2</td><td>Dung sai lỗ.</td></tr>
+        <tr><td><span class="dlg-num">4</span> <strong>Cut length</strong><br><code>BoltCutLen</code></td><td>0</td><td>Cut length của nhóm bu-lông. 0 = tự tính theo bề dày hai bản mã.</td></tr>
+        <tr><td><span class="dlg-num">5</span> <strong>User field 8</strong><br><code>BoltAttr1</code></td><td>trống</td><td>Chữ ghi vào User field 8 của bu-lông.</td></tr>
+        <tr><td><span class="dlg-num">6</span> <strong>Bu-lông, vòng đệm, đai ốc · Effect in modify</strong><br><code>BoltProj</code>, <code>EffectInModify</code></td><td>theo hình</td><td>Các ô tick chọn bu-lông, vòng đệm, đai ốc; ô số là chiều dài cộng thêm. Khi Modify, các ô tick bộ phận chỉ được áp nếu bật <em>Effect in modify</em>.</td></tr>
+        <tr><td><span class="dlg-num">7</span> <strong>Bước hàng phía trên</strong><br><code>DistListFromTop</code></td><td>120</td><td>Khoảng cách các hàng tiếp theo, tính từ hàng trên cùng đi vào trong. Gõ được nhiều số hoặc dạng 3*100.</td></tr>
+        <tr><td><span class="dlg-num">8</span> <strong>Bước hàng phía dưới</strong><br><code>DistListFromBot</code></td><td>120</td><td>Khoảng cách các hàng tiếp theo, tính từ hàng dưới cùng đi vào trong.</td></tr>
+        <tr><td><span class="dlg-num">9</span> <strong>Hàng trên cùng</strong><br><code>DistFromFlgTop</code></td><td>50</td><td>Khoảng cách từ mặt ngoài cánh trên tới hàng bu-lông ngoài cùng.</td></tr>
+        <tr><td><span class="dlg-num">10</span> <strong>Hàng dưới cùng</strong><br><code>DistFromFlgBot</code></td><td>50</td><td>Khoảng cách từ mặt ngoài cánh dưới tới hàng bu-lông ngoài cùng.</td></tr>
+        <tr><td><span class="dlg-num">11</span> <strong>Gage 1</strong><br><code>Gage1</code></td><td>100</td><td>Khoảng cách ngang của cặp bu-lông trong (đối xứng qua bụng).</td></tr>
+        <tr><td><span class="dlg-num">12</span> <strong>Gage 2</strong><br><code>Gage2</code></td><td>0</td><td>Khoảng cách ngang của cặp bu-lông ngoài. 0 = mỗi hàng chỉ 2 bu-lông.</td></tr>
+        <tr><td><span class="dlg-num">13</span> <strong>Delete bolts</strong><br><code>DeleteBolt</code></td><td>trống</td><td>Số thứ tự các bu-lông cần bỏ, đếm theo hàng từ trên xuống.</td></tr>
+        <tr><td><span class="dlg-num">14</span> <strong>Hole type</strong><br><code>SlotHoleType</code></td><td>Default</td><td>Default = lỗ tròn; Slotted = lỗ ô-van; Oversized = lỗ mở rộng.</td></tr>
+        <tr><td><span class="dlg-num">15</span> <strong>Slotted hole X · Y</strong><br><code>SlotX</code>, <code>SlotY</code></td><td>0</td><td>Kích thước slot theo X, Y. Với Oversized, X là lượng mở rộng.</td></tr>
+        <tr><td><span class="dlg-num">16</span> <strong>Rotate slots</strong><br><code>SlotRotate</code></td><td>Default</td><td>Odd, Even hoặc Parallel: quay slot theo lớp lẻ, chẵn hoặc song song.</td></tr>
+        <tr><td><span class="dlg-num">17</span> <strong>Slots in</strong><br><code>SlotsIn</code></td><td>Default</td><td>Bản nào có slot: tất cả (Default), Part 1 hoặc Part 2.</td></tr>
+        <tr><td><span class="dlg-num">18</span> <strong>Bolt direction</strong><br><code>BoltFlip</code></td><td>Default</td><td>Chiều lắp bu-lông, xem ảnh bên dưới.</td></tr>
+        </tbody></table></div>
+        <p class="opt-head"><span class="dlg-num">18</span> <strong>Bolt direction</strong> <code>BoltFlip</code><br>Chiều đầu bu-lông so với hai bản mã.</p>
+        <div class="feature-grid opt-grid">
+        <div class="feature"><img src="img/peb-bracket/opt_BoltFlip_0.png" width="200" height="152" alt="Default" loading="lazy"><p><strong>Default</strong></p><p>Giữ chiều mặc định của component.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_BoltFlip_1.png" width="200" height="152" alt="Normal" loading="lazy"><p><strong>Normal</strong></p><p>Chiều thường.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_BoltFlip_2.png" width="200" height="152" alt="Flipped" loading="lazy"><p><strong>Flipped</strong></p><p>Lật chiều bu-lông; vị trí lỗ giữ nguyên.</p></div>
+        </div>
+        <h3 id="tab-parts">Tab Joint 1 — Bản mã và chi tiết</h3>
+        <figure class="media"><img src="img/peb-bracket/dlg-parts.png" width="720" height="370" alt="Tab Joint 1 — Bản mã và chi tiết" loading="lazy"><figcaption>Tab Joint 1 — Bản mã và chi tiết — PEB Bracket (CC3)</figcaption></figure>
+        <p>Phần dưới bên trái: thuộc tính bản mã, tiền tố profile tấm, và bốn loại chi tiết của bracket và gân cột. Hai bản mã luôn giống nhau.</p>
+        <div class="table-wrap"><table><thead><tr><th>Ô</th><th>Mặc định</th><th>Ý nghĩa</th></tr></thead><tbody>
+        <tr><td><span class="dlg-num">1</span> <strong>End plate · Width</strong><br><code>EndPlWidth</code></td><td>trống</td><td>Bề rộng bản mã. Trống = theo cánh rộng nhất của dầm.</td></tr>
+        <tr><td><span class="dlg-num">2</span> <strong>End plate · Thickness</strong><br><code>EndPlThickness</code></td><td>16</td><td>Bề dày bản mã.</td></tr>
+        <tr><td><span class="dlg-num">3</span> <strong>End plate · Pos No, Material, Name, Class</strong><br><code>EndPltPrefix</code>, <code>EndPltPos</code>, <code>EndPltMat</code>, <code>EndPltName</code>, <code>EndPltClass</code></td><td>P / 1, SS400, END PLATE, 4</td><td>Thuộc tính chi tiết bản mã.</td></tr>
+        <tr><td><span class="dlg-num">4</span> <strong>Plate profile name</strong><br><code>PlatePrefix</code></td><td>trống</td><td>Tiền tố profile của các tấm. Trống = theo thiết lập của Tekla, nếu không có thì PL.</td></tr>
+        <tr><td><span class="dlg-num">5</span> <strong>Top flange</strong><br><code>BracketTf</code>, <code>BracketPrefix</code>, <code>BracketStartNo</code>, <code>BracketMat</code>, <code>BracketName</code>, <code>BracketClass</code></td><td>0 · S / 1, SS400, BRACKET, 4</td><td>Cánh trên bracket. Thickness 0 = bằng cánh dầm.</td></tr>
+        <tr><td><span class="dlg-num">6</span> <strong>Bottom flange</strong><br><code>BracketTfB</code>, <code>BracketBPrefix</code>, <code>BracketBStNo</code>, <code>BracketBMat</code>, <code>BracketBName</code>, <code>BracketBClass</code></td><td>0 · S / 1, SS400, BRACKET, 4</td><td>Cánh dưới bracket. Thickness 0 = bằng cánh dầm.</td></tr>
+        <tr><td><span class="dlg-num">7</span> <strong>Web</strong><br><code>BracketTw</code>, <code>BracketWPrefix</code>, <code>BracketWStNo</code>, <code>BracketWMat</code>, <code>BracketWName</code>, <code>BracketWClass</code></td><td>0 · S / 1, SS400, BRACKET, 4</td><td>Bụng bracket. Thickness 0 = bằng bụng dầm.</td></tr>
+        <tr><td><span class="dlg-num">8</span> <strong>Column stiffener</strong><br><code>ColStifThk</code>, <code>ColStifPrefix</code>, <code>ColStifStNo</code>, <code>ColStifMat</code>, <code>ColStifName</code>, <code>ColStifClass</code></td><td>0 · S / 1, SS400, STIFFENER, 5</td><td>Gân cột; cũng áp cho gân dầm chính và tấm gusset ở ca dầm vào dầm. Thickness 0 = bằng cánh bracket (dầm vào dầm: bằng bụng).</td></tr>
+        </tbody></table></div>
+        <h3 id="tab-bracket">Tab Joint 1 — Bracket và gân</h3>
+        <figure class="media"><img src="img/peb-bracket/dlg-bracket.png" width="715" height="770" alt="Tab Joint 1 — Bracket và gân" loading="lazy"><figcaption>Tab Joint 1 — Bracket và gân — PEB Bracket (CC3)</figcaption></figure>
+        <p>Nửa phải của tab Joint: hình dạng bracket, gân cột, gân bản mã, ca dầm chính cao hơn, và offset cánh bracket khi dầm vào bụng cột.</p>
+        <div class="table-wrap"><table><thead><tr><th>Ô</th><th>Mặc định</th><th>Ý nghĩa</th></tr></thead><tbody>
+        <tr><td><span class="dlg-num">1</span> <strong>Bracket web chamfer at column</strong><br><code>BracketWebCham</code></td><td>15</td><td>Vát hai góc bụng bracket phía cột để hàn. 0 = không vát.</td></tr>
+        <tr><td><span class="dlg-num">2</span> <strong>Flange shape (column web)</strong><br><code>BracketFlgShape</code></td><td>Tapered</td><td>Dầm vào bụng cột: hình cánh bracket, xem ảnh.</td></tr>
+        <tr><td><span class="dlg-num">3</span> <strong>Flange tab (Bracket length = 0)</strong><br><code>FlushEar</code></td><td>0</td><td>Dầm vào dầm khi chiều dài bracket = 0: giữ lại đoạn cánh ngắn này để hàn gân phía bracket. 0 = không có cánh bracket.</td></tr>
+        <tr><td><span class="dlg-num">4</span> <strong>Inner corner · Size / radius</strong><br><code>BracketFlgCorner</code>, <code>BracketFlgCornR</code></td><td>No · 20</td><td>Xử lý góc lõm ở chỗ cánh bracket cắt bậc.</td></tr>
+        <tr><td><span class="dlg-num">5</span> <strong>Stiffener direction</strong><br><code>ColStifDir</code></td><td>Along beam flange</td><td>Hướng gân cột (và gân dầm chính).</td></tr>
+        <tr><td><span class="dlg-num">6</span> <strong>Height offset · Width offset</strong><br><code>MainStiffOffHt</code>, <code>MainStiffOffset</code></td><td>0</td><td>Lùi gân so với mặt trong hai cánh (Height) và so với mép cánh (Width).</td></tr>
+        <tr><td><span class="dlg-num">7</span> <strong>Outer / inner flange stiffeners on</strong><br><code>FlgStifSide</code></td><td>Both sides</td><td>Gân cánh của bản mã đặt ở phía nào. Hình dạng và kích thước gân ở tab Stiffeners.</td></tr>
+        <tr><td><span class="dlg-num">8</span> <strong>Flange stiffener on bracket side</strong><br><code>BracketFlgStifType</code></td><td>Rectangle</td><td>Kiểu gân phía bracket; phía dầm luôn theo tab Stiffeners.</td></tr>
+        <tr><td><span class="dlg-num">9</span> <strong>Main beam deeper below · Gusset thk.</strong><br><code>MainDeep</code>, <code>DeepThk</code></td><td>Gusset plate · 0</td><td>Dầm vào dầm khi dầm chính cao hơn dầm phụ. Gusset thk. 0 = bằng gân cánh dưới.</td></tr>
+        <tr><td><span class="dlg-num">10</span> <strong>Flange width offset</strong><br><code>BracketFlgOffW</code>, <code>BracketFlgOffWR</code>, <code>BracketFlgOffWB</code>, <code>BracketFlgOffWBR</code></td><td>0</td><td>Dầm vào bụng cột: khe giữa cánh cột và mép cánh bracket, đặt riêng từng cánh (trên, dưới) và từng bên (trái, phải).</td></tr>
+        <tr><td><span class="dlg-num">11</span> <strong>Flange height offset</strong><br><code>BracketFlgOffH</code>, <code>BracketFlgOffHB</code></td><td>0</td><td>Dầm vào bụng cột: phần rộng của cánh bracket bắt đầu lùi vào so với mép cánh cột. Không dùng ở bên mà cánh dầm vượt ra ngoài cánh cột.</td></tr>
+        <tr><td><span class="dlg-num">12</span> <strong>Yes / No ở bốn góc</strong><br><code>BracketChamTL</code>, <code>BracketChamTR</code>, <code>BracketChamBL</code>, <code>BracketChamBR</code></td><td>Yes</td><td>Vát bốn góc cánh bracket sát bụng cột (trên trái, trên phải, dưới trái, dưới phải). Cỡ vát = ô Chamfer ở tab Picture.</td></tr>
+        </tbody></table></div>
+        <p class="opt-head"><span class="dlg-num">2</span> <strong>Flange shape (column web)</strong> <code>BracketFlgShape</code><br>Dầm vào bụng cột.</p>
+        <div class="feature-grid opt-grid">
+        <div class="feature"><img src="img/peb-bracket/opt_BracketFlgShape_0.png" width="280" height="152" alt="Tapered" loading="lazy"><p><strong>Tapered</strong></p><p>Cánh vát; phần cánh dầm lệch ra ngoài cánh cột thì cắt bậc.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_BracketFlgShape_1.png" width="280" height="152" alt="Square step" loading="lazy"><p><strong>Square step</strong></p><p>Cắt bậc vuông cả hai phía.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_BracketFlgShape_2.png" width="280" height="152" alt="Diagonal" loading="lazy"><p><strong>Diagonal</strong></p><p>Vát; phần ngoài cánh cột cắt chéo tới góc bản mã.</p></div>
+        </div>
+        <p class="opt-head"><span class="dlg-num">4</span> <strong>Inner corner</strong> <code>BracketFlgCorner</code><br>Góc lõm của cánh cắt bậc.</p>
+        <div class="feature-grid opt-grid">
+        <div class="feature"><img src="img/peb-bracket/opt_BracketFlgCorner_0.png" width="280" height="152" alt="No" loading="lazy"><p><strong>No</strong></p><p>Giữ góc vuông.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_BracketFlgCorner_1.png" width="280" height="152" alt="Line" loading="lazy"><p><strong>Line</strong></p><p>Vát thẳng.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_BracketFlgCorner_2.png" width="280" height="152" alt="Cope" loading="lazy"><p><strong>Cope</strong></p><p>Khoét cung.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_BracketFlgCorner_3.png" width="280" height="152" alt="Arc" loading="lazy"><p><strong>Arc</strong></p><p>Bo tròn.</p></div>
+        </div>
+        <p class="opt-head"><span class="dlg-num">5</span> <strong>Stiffener direction</strong> <code>ColStifDir</code><br>Hướng gân.</p>
+        <div class="feature-grid opt-grid">
+        <div class="feature"><img src="img/peb-bracket/opt_ColStifDir_0.png" width="240" height="120" alt="Along beam flange" loading="lazy"><p><strong>Along beam flange</strong></p><p>Gân nghiêng theo cánh dầm.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_ColStifDir_1.png" width="240" height="120" alt="Square to column" loading="lazy"><p><strong>Square to column</strong></p><p>Gân vuông góc với cột.</p></div>
+        </div>
+        <p class="opt-head"><span class="dlg-num">7</span> <strong>Outer / inner flange stiffeners on</strong> <code>FlgStifSide</code><br>Phía đặt gân cánh bản mã (hình: cột bên trái, dầm bên phải).</p>
+        <div class="feature-grid opt-grid">
+        <div class="feature"><img src="img/peb-bracket/opt_FlgStifSide_0.png" width="280" height="152" alt="Both sides" loading="lazy"><p><strong>Both sides</strong></p><p>Cả phía bracket và phía dầm.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_FlgStifSide_1.png" width="280" height="152" alt="Bracket side" loading="lazy"><p><strong>Bracket side</strong></p><p>Chỉ phía bracket.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_FlgStifSide_2.png" width="280" height="152" alt="Beam side" loading="lazy"><p><strong>Beam side</strong></p><p>Chỉ phía dầm.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_FlgStifSide_3.png" width="280" height="152" alt="None" loading="lazy"><p><strong>None</strong></p><p>Không có gân cánh.</p></div>
+        </div>
+        <p class="opt-head"><span class="dlg-num">8</span> <strong>Flange stiffener on bracket side</strong> <code>BracketFlgStifType</code><br>Gân phía gối.</p>
+        <div class="feature-grid opt-grid">
+        <div class="feature"><img src="img/peb-bracket/opt_BracketFlgStifType_0.png" width="280" height="152" alt="Triangle" loading="lazy"><p><strong>Triangle</strong></p><p>Tam giác như PEB Splice.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_BracketFlgStifType_1.png" width="280" height="152" alt="Rectangle" loading="lazy"><p><strong>Rectangle</strong></p><p>Chữ nhật từ bản mã tới mặt cột, vát hai góc sát cánh.</p></div>
+        </div>
+        <p class="opt-head"><span class="dlg-num">9</span> <strong>Main beam deeper below</strong> <code>MainDeep</code><br>Dầm vào dầm, cánh dưới dầm chính thấp hơn cánh dưới dầm phụ.</p>
+        <div class="feature-grid opt-grid">
+        <div class="feature"><img src="img/peb-bracket/opt_MainDeep_0.png" width="280" height="152" alt="Gusset plate" loading="lazy"><p><strong>Gusset plate</strong></p><p>Bracket cao bằng dầm, thêm tấm hình thang xuống cánh dưới dầm chính.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_MainDeep_1.png" width="280" height="152" alt="Haunch (bent flange)" loading="lazy"><p><strong>Haunch (bent flange)</strong></p><p>Bụng bracket xuống tới cánh dưới dầm chính, cánh dưới uốn xiên lên bản mã.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_MainDeep_2.png" width="280" height="152" alt="Straight down" loading="lazy"><p><strong>Straight down</strong></p><p>Bản mã, bụng và cánh dưới kéo thẳng xuống cao độ cánh dưới dầm chính, thêm gân bụng.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_MainDeep_3.png" width="280" height="152" alt="None" loading="lazy"><p><strong>None</strong></p><p>Không thêm gì.</p></div>
+        </div>
+        <h3 id="tab-joints">Tab Joint 2, 3, 4</h3>
+        <figure class="media"><img src="img/peb-bracket/dlg-joints.png" width="420" height="56" alt="Tab Joint 2, 3, 4" loading="lazy"><figcaption>Tab Joint 2, 3, 4 — PEB Bracket (CC3)</figcaption></figure>
+        <p>Chỉ dùng khi nút đỉnh cột có nhiều dầm: mỗi dầm một tab, cùng các ô như Joint 1. Để nguyên thì lấy theo Joint 1; nút <strong>Get from Joint 1</strong> (2, 3) chép nhanh giá trị. Gân (tab Stiffeners) và đường hàn dùng chung.</p>
+        <h3 id="tab-stiffeners">Tab Stiffeners</h3>
+        <figure class="media"><img src="img/peb-bracket/dlg-stiffeners.png" width="715" height="645" alt="Tab Stiffeners" loading="lazy"><figcaption>Tab Stiffeners — PEB Bracket (CC3)</figcaption></figure>
+        <p>Gân của bản mã: gân bụng và gân cánh, dùng chung cho mọi nút. Nhóm 4 chỉ bật khi Inner flange stiffener không còn là Same as OF stiffener.</p>
+        <div class="table-wrap"><table><thead><tr><th>Ô</th><th>Mặc định</th><th>Ý nghĩa</th></tr></thead><tbody>
+        <tr><td><span class="dlg-num">1</span> <strong>2 Web stiffener</strong><br><code>WebStifThk</code>, <code>WebStifPrefix</code>, <code>WebStifPos</code>, <code>WebStifMat</code>, <code>WebStifName</code>, <code>WebStifClass</code></td><td>8 · S, SS400, STIFFENER, 5</td><td>Bề dày và thuộc tính gân bụng.</td></tr>
+        <tr><td><span class="dlg-num">2</span> <strong>Hình dạng và kích thước</strong><br><code>WebStifType</code>, <code>WebStifWidth</code>, <code>WebStifLength</code>, <code>WebStifWChamHor</code>, <code>WebStifWChamVer</code>, <code>WebStifWldcham</code></td><td>Tam giác · hai ô trống (= 80)</td><td>Kiểu gân (ảnh bên dưới), ô bên phải hình = dài dọc dầm, ô dưới hình = vươn ra khỏi bụng; các ô còn lại là cạnh vát và vát góc hàn.</td></tr>
+        <tr><td><span class="dlg-num">3</span> <strong>2a Bolt pitch center stiffener</strong><br><code>WebStifCntrBlt</code></td><td>No</td><td>Yes: đặt một cặp gân bụng ở giữa mỗi bước hàng bu-lông.</td></tr>
+        <tr><td><span class="dlg-num">4</span> <strong>Web stiffener side</strong><br><code>WebStifSide</code></td><td>Both side</td><td>Both side = cả hai bản mã; Near side = chỉ phía dầm; Far side = chỉ phía bracket.</td></tr>
+        <tr><td><span class="dlg-num">5</span> <strong>Delete bolt pitch center stiffener</strong><br><code>WebStifDelList</code></td><td>trống</td><td>Số thứ tự các gân giữa bước cần bỏ.</td></tr>
+        <tr><td><span class="dlg-num">6</span> <strong>Additional stiffeners</strong><br><code>WebStifAddList</code></td><td>trống</td><td>Thêm gân bụng: số đầu tính từ mặt trong cánh trên xuống, các số sau là bước.</td></tr>
+        <tr><td><span class="dlg-num">7</span> <strong>3 Outer flange stiffener</strong><br><code>FlgOtStifThk</code>, <code>FlgOtStifPrefix</code>, <code>FlgOtStifPos</code>, <code>FlgOtStifMat</code>, <code>FlgOtStifName</code>, <code>FlgOtStifClass</code></td><td>10 · S, SS400, STIFFENER, 5</td><td>Bề dày và thuộc tính gân cánh ngoài (cánh trên).</td></tr>
+        <tr><td><span class="dlg-num">8</span> <strong>Hình dạng và kích thước</strong><br><code>FlgOtStifTyp</code>, <code>FlgOtStifLength</code>, <code>FlgOtStifWidth</code>, <code>FlgOtStifWChamHor</code>, <code>FlgOtStifWChamVer</code>, <code>FlgOtStifWldcham</code></td><td>Tam giác · 90 × 150</td><td>Ô dưới hình (90) = chiều cao gân tính từ mặt cánh; ô bên phải (150) = chiều dài dọc dầm.</td></tr>
+        <tr><td><span class="dlg-num">9</span> <strong>3a Main stiffener</strong><br><code>FlgOtStifMainRqd</code></td><td>Yes</td><td>Gân nằm trong mặt phẳng bụng.</td></tr>
+        <tr><td><span class="dlg-num">10</span> <strong>3b Bolt gage center stiffener</strong><br><code>FlgOtStifCntrBlt</code></td><td>No</td><td>Thêm hai gân ở giữa Gage 1 và Gage 2 (chỉ khi có Gage 2).</td></tr>
+        <tr><td><span class="dlg-num">11</span> <strong>Additional stiffeners</strong><br><code>FlgOtStifAddList</code></td><td>trống</td><td>Thêm gân cánh: mỗi số là khoảng lệch so với tâm bụng.</td></tr>
+        <tr><td><span class="dlg-num">12</span> <strong>Inner flange stiffener</strong><br><code>FlgInSameAsOut</code></td><td>Same as OF stiffener</td><td>Giống gân cánh ngoài, hoặc khai riêng ở nhóm 4.</td></tr>
+        <tr><td><span class="dlg-num">13</span> <strong>4 Inner flange stiffener</strong><br><code>FlgInStifThk</code>, <code>FlgInStifTyp</code>, <code>FlgInStifLength</code>, <code>FlgInStifWidth</code>, <code>FlgInStifMainRqd</code>, <code>FlgInStifCntrBlt</code>, <code>FlgInStifAddList</code>, <code>FlgInStifPrefix</code>, <code>FlgInStifPos</code>, <code>FlgInStifMat</code>, <code>FlgInStifName</code>, <code>FlgInStifClass</code>, <code>FlgInStifWChamHor</code>, <code>FlgInStifWChamVer</code>, <code>FlgInStifWldcham</code></td><td>theo nhóm 3</td><td>Cùng các ô như nhóm 3, áp cho gân cánh trong (cánh dưới).</td></tr>
+        </tbody></table></div>
+        <p class="opt-head"><span class="dlg-num">2</span> <strong>Hình dạng gân</strong> <code>WebStifType, FlgOtStifTyp, FlgInStifTyp</code><br>Sáu kiểu, dùng cho cả gân bụng và gân cánh.</p>
+        <div class="feature-grid opt-grid">
+        <div class="feature"><img src="img/peb-bracket/opt_StifType_0.png" width="260" height="152" alt="1" loading="lazy"><p><strong>1</strong></p><p>Tam giác.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_StifType_1.png" width="260" height="152" alt="2" loading="lazy"><p><strong>2</strong></p><p>Tam giác, vát góc hàn.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_StifType_2.png" width="260" height="152" alt="3" loading="lazy"><p><strong>3</strong></p><p>Chữ nhật.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_StifType_3.png" width="260" height="152" alt="4" loading="lazy"><p><strong>4</strong></p><p>Chữ nhật, vát góc hàn.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_StifType_4.png" width="260" height="152" alt="5" loading="lazy"><p><strong>5</strong></p><p>Chữ nhật, vát góc ngoài.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_StifType_5.png" width="260" height="152" alt="6" loading="lazy"><p><strong>6</strong></p><p>Chữ nhật, vát cả hai góc.</p></div>
+        </div>
+        <h3 id="tab-welds">Tab Welds</h3>
+        <figure class="media"><img src="img/peb-bracket/dlg-welds.png" width="360" height="185" alt="Tab Welds" loading="lazy"><figcaption>Tab Welds — PEB Bracket (CC3)</figcaption></figure>
+        <p>Cỡ đường hàn góc, dùng chung cho mọi nút.</p>
+        <div class="table-wrap"><table><thead><tr><th>Ô</th><th>Mặc định</th><th>Ý nghĩa</th></tr></thead><tbody>
+        <tr><td><span class="dlg-num">1</span> <strong>Bracket to column</strong><br><code>WeldBracket</code></td><td>8</td><td>Hàn bracket vào cột (hoặc dầm chính).</td></tr>
+        <tr><td><span class="dlg-num">2</span> <strong>Bracket flange to web</strong><br><code>WeldBracketFW</code></td><td>6</td><td>Hàn cánh bracket với bụng bracket.</td></tr>
+        <tr><td><span class="dlg-num">3</span> <strong>End plate</strong><br><code>WeldEp</code></td><td>8</td><td>Hàn bản mã vào bracket và vào dầm.</td></tr>
+        <tr><td><span class="dlg-num">4</span> <strong>End plate stiffeners</strong><br><code>WeldStif</code></td><td>6</td><td>Hàn gân bản mã, gồm cả tấm gusset.</td></tr>
+        <tr><td><span class="dlg-num">5</span> <strong>Column stiffeners</strong><br><code>WeldColStif</code></td><td>6</td><td>Hàn gân cột và gân dầm chính.</td></tr>
+        </tbody></table></div>
+        <h3 id="tab-about">Tab About</h3>
+        <figure class="media"><img src="img/peb-bracket/dlg-about.png" width="960" height="330" alt="Tab About" loading="lazy"><figcaption>Tab About — PEB Bracket (CC3)</figcaption></figure>
+        <p>Phiên bản đang cài và đường dẫn file nhật ký. Khi báo lỗi, gửi kèm file nhật ký này.</p>
+        <h3 id="tab-license">Tab License</h3>
+        <figure class="media"><img src="img/peb-bracket/dlg-license.png" width="960" height="380" alt="Tab License" loading="lazy"><figcaption>Tab License — PEB Bracket (CC3)</figcaption></figure>
+        <p>Copy <strong>Product Key</strong>, gửi tới ividlab.com@gmail.com, dán <strong>Active Key</strong> nhận được rồi bấm <strong>Activate</strong>.</p>
 
         <h2 id="luu-y">5. Lưu ý</h2>
         <ul>
@@ -339,19 +508,170 @@
         </ul>
 
         <h2 id="dialog">4. The dialog</h2>
-        <p>Tabs: Picture (four Joint boxes, Joint labels, Cap offset, column stiffeners), Joint 1 to 4 (Bolts, Parts, Bracket / column of each joint), Stiffeners, Welds, About, License.</p>
-        <figure class="media">
-          <img src="img/peb-bracket-tab-picture.webp" width="715" height="562" alt="Picture tab" loading="lazy">
-        </figure>
-        <figure class="media">
-          <img src="img/peb-bracket-tab-joint1.webp" width="1445" height="877" alt="Joint 1 tab" loading="lazy">
-        </figure>
-        <figure class="media">
-          <img src="img/peb-bracket-tab-stiffeners.webp" width="715" height="662" alt="Stiffeners tab" loading="lazy">
-        </figure>
-        <figure class="media">
-          <img src="img/peb-bracket-tab-welds.webp" width="350" height="205" alt="Welds tab" loading="lazy">
-        </figure>
+        <p>Red numbers on each picture match the table below it.</p>
+        <h3 id="tab-picture-en">Tab Picture</h3>
+        <figure class="media"><img src="img/peb-bracket/dlg-picture.png" width="720" height="560" alt="Tab Picture" loading="lazy"><figcaption>Tab Picture — PEB Bracket (CC3)</figcaption></figure>
+        <p>Bracket length of each joint, end plate extensions, erection gap and column stiffeners. The drawing shows a beam to column case: 1 = column, 2 = beam.</p>
+        <div class="table-wrap"><table><thead><tr><th>Box</th><th>Default</th><th>What it does</th></tr></thead><tbody>
+        <tr><td><span class="dlg-num">1</span> <strong>Joint 1</strong><br><code>BracketLen</code></td><td>216</td><td>Bracket length from the column face to the bolted joint. If a sloped beam would make the end plate or bolts touch the column, the component lengthens it and warns.</td></tr>
+        <tr><td><span class="dlg-num">2</span> <strong>Joint 2 · Joint 3 · Joint 4</strong><br><code>BracketLenJ2</code>, <code>BracketLenJ3</code>, <code>BracketLenJ4</code></td><td>0</td><td>Bracket length of the 2nd, 3rd and 4th beam at a column top. 0 = same as Joint 1.</td></tr>
+        <tr><td><span class="dlg-num">3</span> <strong>Joint labels</strong><br><code>JointLabels</code></td><td>Bold (white)</td><td>JOINT 1–4 labels drawn on the model at a column top with 2 or more beams, so you know which tab drives which beam.</td></tr>
+        <tr><td><span class="dlg-num">4</span> <strong>Top extension</strong><br><code>EndPlOutProjFlg</code></td><td>100</td><td>End plate projection above the outer face of the top flange.</td></tr>
+        <tr><td><span class="dlg-num">5</span> <strong>Bottom extension</strong><br><code>EndPlInProjFlg</code></td><td>100</td><td>End plate projection below the outer face of the bottom flange.</td></tr>
+        <tr><td><span class="dlg-num">6</span> <strong>Erection gap</strong><br><code>ErectionGap</code></td><td>0</td><td>Gap between the two end plates.</td></tr>
+        <tr><td><span class="dlg-num">7</span> <strong>Column stiffeners</strong><br><code>ColStif</code></td><td>Both</td><td>Column stiffeners at the bracket flange levels. Beam to beam: Both, Top only and Bottom only each create <strong>one</strong> main beam stiffener; None creates none.</td></tr>
+        <tr><td><span class="dlg-num">8</span> <strong>Chamfer</strong><br><code>ColStifCham</code></td><td>15</td><td>Chamfer of the column stiffener corners at the column web and flanges. It also sets the size of the four bracket flange corner chamfers in group 5 of the Joint tabs.</td></tr>
+        <tr><td><span class="dlg-num">9</span> <strong>Cap offset</strong><br><code>CapOffset</code></td><td>0</td><td>Column top cap plate: moves the two plate edges at the column flange outer faces. 0 = flush, positive = projects, negative = set back.</td></tr>
+        </tbody></table></div>
+        <p class="opt-head"><span class="dlg-num">7</span> <strong>Column stiffeners</strong> <code>ColStif</code><br>Which column stiffeners are created.</p>
+        <div class="feature-grid opt-grid">
+        <div class="feature"><img src="img/peb-bracket/opt_ColStif_0.png" width="280" height="152" alt="Both" loading="lazy"><p><strong>Both</strong></p><p>Stiffeners at both the top and bottom bracket flange levels.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_ColStif_1.png" width="280" height="152" alt="None" loading="lazy"><p><strong>None</strong></p><p>No column stiffeners.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_ColStif_2.png" width="280" height="152" alt="Top only" loading="lazy"><p><strong>Top only</strong></p><p>Top level only.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_ColStif_3.png" width="280" height="152" alt="Bottom only" loading="lazy"><p><strong>Bottom only</strong></p><p>Bottom level only.</p></div>
+        </div>
+        <h3 id="tab-bolts-en">Tab Joint 1 — Bolts</h3>
+        <figure class="media"><img src="img/peb-bracket/dlg-bolts.png" width="655" height="380" alt="Tab Joint 1 — Bolts" loading="lazy"><figcaption>Tab Joint 1 — Bolts — PEB Bracket (CC3)</figcaption></figure>
+        <p>Upper left of a Joint tab: the bolts through the two end plates. Rows are measured from the beam flanges.</p>
+        <div class="table-wrap"><table><thead><tr><th>Box</th><th>Default</th><th>What it does</th></tr></thead><tbody>
+        <tr><td><span class="dlg-num">1</span> <strong>Bolt diameter</strong><br><code>BoltDiameter</code></td><td>20</td><td>Bolt diameter (from the Tekla bolt catalog).</td></tr>
+        <tr><td><span class="dlg-num">2</span> <strong>Bolt standard</strong><br><code>BoltStandard</code></td><td>8.8XOX</td><td>Bolt standard. If your catalog has no such standard, pick another one.</td></tr>
+        <tr><td><span class="dlg-num">3</span> <strong>Tolerance</strong><br><code>BoltTolerance</code></td><td>2</td><td>Hole tolerance.</td></tr>
+        <tr><td><span class="dlg-num">4</span> <strong>Cut length</strong><br><code>BoltCutLen</code></td><td>0</td><td>Cut length of the bolt group. 0 = computed from the two plate thicknesses.</td></tr>
+        <tr><td><span class="dlg-num">5</span> <strong>User field 8</strong><br><code>BoltAttr1</code></td><td>blank</td><td>Text written to the bolt's User field 8.</td></tr>
+        <tr><td><span class="dlg-num">6</span> <strong>Bolt, washers, nuts · Effect in modify</strong><br><code>BoltProj</code>, <code>EffectInModify</code></td><td>as shown</td><td>Tick boxes for bolt, washers and nuts; the number box is the extra length. On Modify the part ticks apply only when <em>Effect in modify</em> is on.</td></tr>
+        <tr><td><span class="dlg-num">7</span> <strong>Top row pitches</strong><br><code>DistListFromTop</code></td><td>120</td><td>Pitches of the following rows, from the top row inwards. Several values or 3*100 are accepted.</td></tr>
+        <tr><td><span class="dlg-num">8</span> <strong>Bottom row pitches</strong><br><code>DistListFromBot</code></td><td>120</td><td>Pitches of the following rows, from the bottom row inwards.</td></tr>
+        <tr><td><span class="dlg-num">9</span> <strong>Top row</strong><br><code>DistFromFlgTop</code></td><td>50</td><td>From the outer face of the top flange to the outermost bolt row.</td></tr>
+        <tr><td><span class="dlg-num">10</span> <strong>Bottom row</strong><br><code>DistFromFlgBot</code></td><td>50</td><td>From the outer face of the bottom flange to the outermost bolt row.</td></tr>
+        <tr><td><span class="dlg-num">11</span> <strong>Gage 1</strong><br><code>Gage1</code></td><td>100</td><td>Horizontal spacing of the inner bolt pair (symmetric about the web).</td></tr>
+        <tr><td><span class="dlg-num">12</span> <strong>Gage 2</strong><br><code>Gage2</code></td><td>0</td><td>Horizontal spacing of the outer pair. 0 = two bolts per row.</td></tr>
+        <tr><td><span class="dlg-num">13</span> <strong>Delete bolts</strong><br><code>DeleteBolt</code></td><td>blank</td><td>Numbers of the bolts to remove, counted row by row from the top.</td></tr>
+        <tr><td><span class="dlg-num">14</span> <strong>Hole type</strong><br><code>SlotHoleType</code></td><td>Default</td><td>Default = round holes; Slotted; Oversized.</td></tr>
+        <tr><td><span class="dlg-num">15</span> <strong>Slotted hole X · Y</strong><br><code>SlotX</code>, <code>SlotY</code></td><td>0</td><td>Slot size in X and Y. For Oversized, X is the oversize amount.</td></tr>
+        <tr><td><span class="dlg-num">16</span> <strong>Rotate slots</strong><br><code>SlotRotate</code></td><td>Default</td><td>Odd, Even or Parallel slot rotation.</td></tr>
+        <tr><td><span class="dlg-num">17</span> <strong>Slots in</strong><br><code>SlotsIn</code></td><td>Default</td><td>Which plate gets slots: all (Default), Part 1 or Part 2.</td></tr>
+        <tr><td><span class="dlg-num">18</span> <strong>Bolt direction</strong><br><code>BoltFlip</code></td><td>Default</td><td>Bolt direction, see the pictures below.</td></tr>
+        </tbody></table></div>
+        <p class="opt-head"><span class="dlg-num">18</span> <strong>Bolt direction</strong> <code>BoltFlip</code><br>Which side of the plates the bolt head is on.</p>
+        <div class="feature-grid opt-grid">
+        <div class="feature"><img src="img/peb-bracket/opt_BoltFlip_0.png" width="200" height="152" alt="Default" loading="lazy"><p><strong>Default</strong></p><p>Keeps the component's default direction.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_BoltFlip_1.png" width="200" height="152" alt="Normal" loading="lazy"><p><strong>Normal</strong></p><p>Normal direction.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_BoltFlip_2.png" width="200" height="152" alt="Flipped" loading="lazy"><p><strong>Flipped</strong></p><p>Reverses the bolt; hole positions stay.</p></div>
+        </div>
+        <h3 id="tab-parts-en">Tab Joint 1 — End plate and parts</h3>
+        <figure class="media"><img src="img/peb-bracket/dlg-parts.png" width="720" height="370" alt="Tab Joint 1 — End plate and parts" loading="lazy"><figcaption>Tab Joint 1 — End plate and parts — PEB Bracket (CC3)</figcaption></figure>
+        <p>Lower left: end plate attributes, plate profile prefix, and the bracket and column stiffener parts. Both end plates are always identical.</p>
+        <div class="table-wrap"><table><thead><tr><th>Box</th><th>Default</th><th>What it does</th></tr></thead><tbody>
+        <tr><td><span class="dlg-num">1</span> <strong>End plate · Width</strong><br><code>EndPlWidth</code></td><td>blank</td><td>End plate width. Blank = widest beam flange.</td></tr>
+        <tr><td><span class="dlg-num">2</span> <strong>End plate · Thickness</strong><br><code>EndPlThickness</code></td><td>16</td><td>End plate thickness.</td></tr>
+        <tr><td><span class="dlg-num">3</span> <strong>End plate · Pos No, Material, Name, Class</strong><br><code>EndPltPrefix</code>, <code>EndPltPos</code>, <code>EndPltMat</code>, <code>EndPltName</code>, <code>EndPltClass</code></td><td>P / 1, SS400, END PLATE, 4</td><td>End plate part attributes.</td></tr>
+        <tr><td><span class="dlg-num">4</span> <strong>Plate profile name</strong><br><code>PlatePrefix</code></td><td>blank</td><td>Plate profile prefix. Blank = the Tekla setting, otherwise PL.</td></tr>
+        <tr><td><span class="dlg-num">5</span> <strong>Top flange</strong><br><code>BracketTf</code>, <code>BracketPrefix</code>, <code>BracketStartNo</code>, <code>BracketMat</code>, <code>BracketName</code>, <code>BracketClass</code></td><td>0 · S / 1, SS400, BRACKET, 4</td><td>Bracket top flange. Thickness 0 = same as the beam flange.</td></tr>
+        <tr><td><span class="dlg-num">6</span> <strong>Bottom flange</strong><br><code>BracketTfB</code>, <code>BracketBPrefix</code>, <code>BracketBStNo</code>, <code>BracketBMat</code>, <code>BracketBName</code>, <code>BracketBClass</code></td><td>0 · S / 1, SS400, BRACKET, 4</td><td>Bracket bottom flange. Thickness 0 = same as the beam flange.</td></tr>
+        <tr><td><span class="dlg-num">7</span> <strong>Web</strong><br><code>BracketTw</code>, <code>BracketWPrefix</code>, <code>BracketWStNo</code>, <code>BracketWMat</code>, <code>BracketWName</code>, <code>BracketWClass</code></td><td>0 · S / 1, SS400, BRACKET, 4</td><td>Bracket web. Thickness 0 = same as the beam web.</td></tr>
+        <tr><td><span class="dlg-num">8</span> <strong>Column stiffener</strong><br><code>ColStifThk</code>, <code>ColStifPrefix</code>, <code>ColStifStNo</code>, <code>ColStifMat</code>, <code>ColStifName</code>, <code>ColStifClass</code></td><td>0 · S / 1, SS400, STIFFENER, 5</td><td>Column stiffeners; also used for the main beam stiffener and gusset in beam to beam cases. Thickness 0 = bracket flange thickness (beam to beam: web thickness).</td></tr>
+        </tbody></table></div>
+        <h3 id="tab-bracket-en">Tab Joint 1 — Bracket and stiffeners</h3>
+        <figure class="media"><img src="img/peb-bracket/dlg-bracket.png" width="715" height="770" alt="Tab Joint 1 — Bracket and stiffeners" loading="lazy"><figcaption>Tab Joint 1 — Bracket and stiffeners — PEB Bracket (CC3)</figcaption></figure>
+        <p>Right half of a Joint tab: bracket shape, column stiffeners, end plate stiffeners, the deeper main beam case, and flange offsets for beam to column web.</p>
+        <div class="table-wrap"><table><thead><tr><th>Box</th><th>Default</th><th>What it does</th></tr></thead><tbody>
+        <tr><td><span class="dlg-num">1</span> <strong>Bracket web chamfer at column</strong><br><code>BracketWebCham</code></td><td>15</td><td>Chamfers the two bracket web corners at the column for weld access. 0 = none.</td></tr>
+        <tr><td><span class="dlg-num">2</span> <strong>Flange shape (column web)</strong><br><code>BracketFlgShape</code></td><td>Tapered</td><td>Beam to column web: shape of the bracket flange, see pictures.</td></tr>
+        <tr><td><span class="dlg-num">3</span> <strong>Flange tab (Bracket length = 0)</strong><br><code>FlushEar</code></td><td>0</td><td>Beam to beam with Bracket length = 0: keeps a short flange tab of this length for the bracket-side stiffeners. 0 = no bracket flange.</td></tr>
+        <tr><td><span class="dlg-num">4</span> <strong>Inner corner · Size / radius</strong><br><code>BracketFlgCorner</code>, <code>BracketFlgCornR</code></td><td>No · 20</td><td>Treatment of the inner corners where the bracket flange steps.</td></tr>
+        <tr><td><span class="dlg-num">5</span> <strong>Stiffener direction</strong><br><code>ColStifDir</code></td><td>Along beam flange</td><td>Direction of the column (and main beam) stiffeners.</td></tr>
+        <tr><td><span class="dlg-num">6</span> <strong>Height offset · Width offset</strong><br><code>MainStiffOffHt</code>, <code>MainStiffOffset</code></td><td>0</td><td>Sets the stiffener back from the flange inner faces (Height) and from the flange tip (Width).</td></tr>
+        <tr><td><span class="dlg-num">7</span> <strong>Outer / inner flange stiffeners on</strong><br><code>FlgStifSide</code></td><td>Both sides</td><td>Which side gets the end plate flange stiffeners. Their shape and size are on the Stiffeners tab.</td></tr>
+        <tr><td><span class="dlg-num">8</span> <strong>Flange stiffener on bracket side</strong><br><code>BracketFlgStifType</code></td><td>Rectangle</td><td>Stiffener type on the bracket side; the beam side always follows the Stiffeners tab.</td></tr>
+        <tr><td><span class="dlg-num">9</span> <strong>Main beam deeper below · Gusset thk.</strong><br><code>MainDeep</code>, <code>DeepThk</code></td><td>Gusset plate · 0</td><td>Beam to beam when the main beam is deeper. Gusset thk. 0 = inner flange stiffener thickness.</td></tr>
+        <tr><td><span class="dlg-num">10</span> <strong>Flange width offset</strong><br><code>BracketFlgOffW</code>, <code>BracketFlgOffWR</code>, <code>BracketFlgOffWB</code>, <code>BracketFlgOffWBR</code></td><td>0</td><td>Beam to column web: gap between the column flange and the bracket flange edge, set per flange (top, bottom) and per side (left, right).</td></tr>
+        <tr><td><span class="dlg-num">11</span> <strong>Flange height offset</strong><br><code>BracketFlgOffH</code>, <code>BracketFlgOffHB</code></td><td>0</td><td>Beam to column web: how far the wide part of the bracket flange starts back from the column flange edge. Not used where the beam flange passes outside the column flange.</td></tr>
+        <tr><td><span class="dlg-num">12</span> <strong>Yes / No at the four corners</strong><br><code>BracketChamTL</code>, <code>BracketChamTR</code>, <code>BracketChamBL</code>, <code>BracketChamBR</code></td><td>Yes</td><td>Chamfers the four bracket flange corners at the column web (top left, top right, bottom left, bottom right). Size = the Chamfer box on the Picture tab.</td></tr>
+        </tbody></table></div>
+        <p class="opt-head"><span class="dlg-num">2</span> <strong>Flange shape (column web)</strong> <code>BracketFlgShape</code><br>Beam to column web.</p>
+        <div class="feature-grid opt-grid">
+        <div class="feature"><img src="img/peb-bracket/opt_BracketFlgShape_0.png" width="280" height="152" alt="Tapered" loading="lazy"><p><strong>Tapered</strong></p><p>Tapered; the part outside the column flange is stepped.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_BracketFlgShape_1.png" width="280" height="152" alt="Square step" loading="lazy"><p><strong>Square step</strong></p><p>Square step on both sides.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_BracketFlgShape_2.png" width="280" height="152" alt="Diagonal" loading="lazy"><p><strong>Diagonal</strong></p><p>Tapered; the outside part is cut diagonally to the end plate corner.</p></div>
+        </div>
+        <p class="opt-head"><span class="dlg-num">4</span> <strong>Inner corner</strong> <code>BracketFlgCorner</code><br>Inner corner of a stepped flange.</p>
+        <div class="feature-grid opt-grid">
+        <div class="feature"><img src="img/peb-bracket/opt_BracketFlgCorner_0.png" width="280" height="152" alt="No" loading="lazy"><p><strong>No</strong></p><p>Square corner.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_BracketFlgCorner_1.png" width="280" height="152" alt="Line" loading="lazy"><p><strong>Line</strong></p><p>Straight chamfer.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_BracketFlgCorner_2.png" width="280" height="152" alt="Cope" loading="lazy"><p><strong>Cope</strong></p><p>Cope (rounding).</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_BracketFlgCorner_3.png" width="280" height="152" alt="Arc" loading="lazy"><p><strong>Arc</strong></p><p>Arc.</p></div>
+        </div>
+        <p class="opt-head"><span class="dlg-num">5</span> <strong>Stiffener direction</strong> <code>ColStifDir</code><br>Stiffener direction.</p>
+        <div class="feature-grid opt-grid">
+        <div class="feature"><img src="img/peb-bracket/opt_ColStifDir_0.png" width="240" height="120" alt="Along beam flange" loading="lazy"><p><strong>Along beam flange</strong></p><p>Inclined, in line with the beam flange.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_ColStifDir_1.png" width="240" height="120" alt="Square to column" loading="lazy"><p><strong>Square to column</strong></p><p>Square to the column.</p></div>
+        </div>
+        <p class="opt-head"><span class="dlg-num">7</span> <strong>Outer / inner flange stiffeners on</strong> <code>FlgStifSide</code><br>Where the end plate flange stiffeners go (column on the left, beam on the right).</p>
+        <div class="feature-grid opt-grid">
+        <div class="feature"><img src="img/peb-bracket/opt_FlgStifSide_0.png" width="280" height="152" alt="Both sides" loading="lazy"><p><strong>Both sides</strong></p><p>Bracket side and beam side.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_FlgStifSide_1.png" width="280" height="152" alt="Bracket side" loading="lazy"><p><strong>Bracket side</strong></p><p>Bracket side only.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_FlgStifSide_2.png" width="280" height="152" alt="Beam side" loading="lazy"><p><strong>Beam side</strong></p><p>Beam side only.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_FlgStifSide_3.png" width="280" height="152" alt="None" loading="lazy"><p><strong>None</strong></p><p>No flange stiffeners.</p></div>
+        </div>
+        <p class="opt-head"><span class="dlg-num">8</span> <strong>Flange stiffener on bracket side</strong> <code>BracketFlgStifType</code><br>Stiffener on the bracket side.</p>
+        <div class="feature-grid opt-grid">
+        <div class="feature"><img src="img/peb-bracket/opt_BracketFlgStifType_0.png" width="280" height="152" alt="Triangle" loading="lazy"><p><strong>Triangle</strong></p><p>Triangle, as in PEB Splice.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_BracketFlgStifType_1.png" width="280" height="152" alt="Rectangle" loading="lazy"><p><strong>Rectangle</strong></p><p>Rectangle from the end plate to the column face, two corners chamfered.</p></div>
+        </div>
+        <p class="opt-head"><span class="dlg-num">9</span> <strong>Main beam deeper below</strong> <code>MainDeep</code><br>Beam to beam, main beam bottom flange lower than the beam bottom flange.</p>
+        <div class="feature-grid opt-grid">
+        <div class="feature"><img src="img/peb-bracket/opt_MainDeep_0.png" width="280" height="152" alt="Gusset plate" loading="lazy"><p><strong>Gusset plate</strong></p><p>Bracket as deep as the beam plus a trapezoid plate down to the main bottom flange.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_MainDeep_1.png" width="280" height="152" alt="Haunch (bent flange)" loading="lazy"><p><strong>Haunch (bent flange)</strong></p><p>Bracket web reaches the main bottom flange; the bottom flange slopes up to the end plate.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_MainDeep_2.png" width="280" height="152" alt="Straight down" loading="lazy"><p><strong>Straight down</strong></p><p>End plate, web and bottom flange go straight down to the main bottom flange level, with extra web stiffeners.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_MainDeep_3.png" width="280" height="152" alt="None" loading="lazy"><p><strong>None</strong></p><p>Nothing added.</p></div>
+        </div>
+        <h3 id="tab-joints-en">Tab Joint 2, 3, 4</h3>
+        <figure class="media"><img src="img/peb-bracket/dlg-joints.png" width="420" height="56" alt="Tab Joint 2, 3, 4" loading="lazy"><figcaption>Tab Joint 2, 3, 4 — PEB Bracket (CC3)</figcaption></figure>
+        <p>Used only when several beams meet at a column top: one tab per beam, with the same boxes as Joint 1. Unchanged boxes follow Joint 1; <strong>Get from Joint 1</strong> (2, 3) copies values. Stiffeners and welds are shared.</p>
+        <h3 id="tab-stiffeners-en">Tab Stiffeners</h3>
+        <figure class="media"><img src="img/peb-bracket/dlg-stiffeners.png" width="715" height="645" alt="Tab Stiffeners" loading="lazy"><figcaption>Tab Stiffeners — PEB Bracket (CC3)</figcaption></figure>
+        <p>End plate stiffeners: web and flange stiffeners, shared by all joints. Group 4 is enabled only when Inner flange stiffener is not Same as OF stiffener.</p>
+        <div class="table-wrap"><table><thead><tr><th>Box</th><th>Default</th><th>What it does</th></tr></thead><tbody>
+        <tr><td><span class="dlg-num">1</span> <strong>2 Web stiffener</strong><br><code>WebStifThk</code>, <code>WebStifPrefix</code>, <code>WebStifPos</code>, <code>WebStifMat</code>, <code>WebStifName</code>, <code>WebStifClass</code></td><td>8 · S, SS400, STIFFENER, 5</td><td>Web stiffener thickness and attributes.</td></tr>
+        <tr><td><span class="dlg-num">2</span> <strong>Shape and size</strong><br><code>WebStifType</code>, <code>WebStifWidth</code>, <code>WebStifLength</code>, <code>WebStifWChamHor</code>, <code>WebStifWChamVer</code>, <code>WebStifWldcham</code></td><td>Triangle · both blank (= 80)</td><td>Shape (pictures below), box right of the picture = length along the beam, box below = reach out from the web; the other boxes are chamfers and weld chamfer.</td></tr>
+        <tr><td><span class="dlg-num">3</span> <strong>2a Bolt pitch center stiffener</strong><br><code>WebStifCntrBlt</code></td><td>No</td><td>Yes: a pair of web stiffeners midway between bolt rows.</td></tr>
+        <tr><td><span class="dlg-num">4</span> <strong>Web stiffener side</strong><br><code>WebStifSide</code></td><td>Both side</td><td>Both side = both end plates; Near side = beam side only; Far side = bracket side only.</td></tr>
+        <tr><td><span class="dlg-num">5</span> <strong>Delete bolt pitch center stiffener</strong><br><code>WebStifDelList</code></td><td>blank</td><td>Numbers of the pitch center stiffeners to remove.</td></tr>
+        <tr><td><span class="dlg-num">6</span> <strong>Additional stiffeners</strong><br><code>WebStifAddList</code></td><td>blank</td><td>Extra web stiffeners: first value from the top flange inner face downwards, then pitches.</td></tr>
+        <tr><td><span class="dlg-num">7</span> <strong>3 Outer flange stiffener</strong><br><code>FlgOtStifThk</code>, <code>FlgOtStifPrefix</code>, <code>FlgOtStifPos</code>, <code>FlgOtStifMat</code>, <code>FlgOtStifName</code>, <code>FlgOtStifClass</code></td><td>10 · S, SS400, STIFFENER, 5</td><td>Outer (top) flange stiffener thickness and attributes.</td></tr>
+        <tr><td><span class="dlg-num">8</span> <strong>Shape and size</strong><br><code>FlgOtStifTyp</code>, <code>FlgOtStifLength</code>, <code>FlgOtStifWidth</code>, <code>FlgOtStifWChamHor</code>, <code>FlgOtStifWChamVer</code>, <code>FlgOtStifWldcham</code></td><td>Triangle · 90 × 150</td><td>Box below the picture (90) = height from the flange face; box on the right (150) = length along the beam.</td></tr>
+        <tr><td><span class="dlg-num">9</span> <strong>3a Main stiffener</strong><br><code>FlgOtStifMainRqd</code></td><td>Yes</td><td>Stiffener in the plane of the web.</td></tr>
+        <tr><td><span class="dlg-num">10</span> <strong>3b Bolt gage center stiffener</strong><br><code>FlgOtStifCntrBlt</code></td><td>No</td><td>Two more stiffeners midway between Gage 1 and Gage 2 (only with Gage 2).</td></tr>
+        <tr><td><span class="dlg-num">11</span> <strong>Additional stiffeners</strong><br><code>FlgOtStifAddList</code></td><td>blank</td><td>Extra flange stiffeners: each value is an offset from the web centre.</td></tr>
+        <tr><td><span class="dlg-num">12</span> <strong>Inner flange stiffener</strong><br><code>FlgInSameAsOut</code></td><td>Same as OF stiffener</td><td>Same as the outer one, or set separately in group 4.</td></tr>
+        <tr><td><span class="dlg-num">13</span> <strong>4 Inner flange stiffener</strong><br><code>FlgInStifThk</code>, <code>FlgInStifTyp</code>, <code>FlgInStifLength</code>, <code>FlgInStifWidth</code>, <code>FlgInStifMainRqd</code>, <code>FlgInStifCntrBlt</code>, <code>FlgInStifAddList</code>, <code>FlgInStifPrefix</code>, <code>FlgInStifPos</code>, <code>FlgInStifMat</code>, <code>FlgInStifName</code>, <code>FlgInStifClass</code>, <code>FlgInStifWChamHor</code>, <code>FlgInStifWChamVer</code>, <code>FlgInStifWldcham</code></td><td>as group 3</td><td>Same boxes as group 3, for the inner (bottom) flange.</td></tr>
+        </tbody></table></div>
+        <p class="opt-head"><span class="dlg-num">2</span> <strong>Stiffener shape</strong> <code>WebStifType, FlgOtStifTyp, FlgInStifTyp</code><br>Six shapes, for web and flange stiffeners.</p>
+        <div class="feature-grid opt-grid">
+        <div class="feature"><img src="img/peb-bracket/opt_StifType_0.png" width="260" height="152" alt="1" loading="lazy"><p><strong>1</strong></p><p>Triangle.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_StifType_1.png" width="260" height="152" alt="2" loading="lazy"><p><strong>2</strong></p><p>Triangle with weld chamfer.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_StifType_2.png" width="260" height="152" alt="3" loading="lazy"><p><strong>3</strong></p><p>Rectangle.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_StifType_3.png" width="260" height="152" alt="4" loading="lazy"><p><strong>4</strong></p><p>Rectangle with weld chamfer.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_StifType_4.png" width="260" height="152" alt="5" loading="lazy"><p><strong>5</strong></p><p>Rectangle with outer chamfer.</p></div>
+        <div class="feature"><img src="img/peb-bracket/opt_StifType_5.png" width="260" height="152" alt="6" loading="lazy"><p><strong>6</strong></p><p>Rectangle with both chamfers.</p></div>
+        </div>
+        <h3 id="tab-welds-en">Tab Welds</h3>
+        <figure class="media"><img src="img/peb-bracket/dlg-welds.png" width="360" height="185" alt="Tab Welds" loading="lazy"><figcaption>Tab Welds — PEB Bracket (CC3)</figcaption></figure>
+        <p>Fillet weld sizes, shared by all joints.</p>
+        <div class="table-wrap"><table><thead><tr><th>Box</th><th>Default</th><th>What it does</th></tr></thead><tbody>
+        <tr><td><span class="dlg-num">1</span> <strong>Bracket to column</strong><br><code>WeldBracket</code></td><td>8</td><td>Bracket to column (or main beam).</td></tr>
+        <tr><td><span class="dlg-num">2</span> <strong>Bracket flange to web</strong><br><code>WeldBracketFW</code></td><td>6</td><td>Bracket flange to bracket web.</td></tr>
+        <tr><td><span class="dlg-num">3</span> <strong>End plate</strong><br><code>WeldEp</code></td><td>8</td><td>End plates to bracket and beam.</td></tr>
+        <tr><td><span class="dlg-num">4</span> <strong>End plate stiffeners</strong><br><code>WeldStif</code></td><td>6</td><td>End plate stiffeners, including the gusset.</td></tr>
+        <tr><td><span class="dlg-num">5</span> <strong>Column stiffeners</strong><br><code>WeldColStif</code></td><td>6</td><td>Column and main beam stiffeners.</td></tr>
+        </tbody></table></div>
+        <h3 id="tab-about-en">Tab About</h3>
+        <figure class="media"><img src="img/peb-bracket/dlg-about.png" width="960" height="330" alt="Tab About" loading="lazy"><figcaption>Tab About — PEB Bracket (CC3)</figcaption></figure>
+        <p>Installed version and the log file path. Attach this log when reporting a problem.</p>
+        <h3 id="tab-license-en">Tab License</h3>
+        <figure class="media"><img src="img/peb-bracket/dlg-license.png" width="960" height="380" alt="Tab License" loading="lazy"><figcaption>Tab License — PEB Bracket (CC3)</figcaption></figure>
+        <p>Copy the <strong>Product Key</strong>, email it to ividlab.com@gmail.com, paste the <strong>Active Key</strong> you receive and press <strong>Activate</strong>.</p>
 
         <h2 id="notes">5. Notes</h2>
         <ul>
