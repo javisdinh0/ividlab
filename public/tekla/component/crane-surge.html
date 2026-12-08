@@ -52,6 +52,15 @@
     .opt-grid img { display: block; width: 100%; height: auto; background: #fff; border: 1px solid var(--border-soft); border-radius: 6px; margin-bottom: 8px; }
     .opt-grid .feature p + p { margin-top: 4px; }
     .dlg-num { display: inline-flex; align-items: center; justify-content: center; min-width: 22px; height: 22px; padding: 0 5px; margin-right: 6px; border-radius: 11px; background: #d62828; color: #fff; font-size: 0.8rem; font-weight: 700; line-height: 1; vertical-align: 1px; }
+    @media (max-width: 600px) {
+      .table-wrap table:has(.dlg-num), .table-wrap table:has(.dlg-num) :is(tbody, tr, td) { display: block; width: auto; min-width: 0; }
+      .table-wrap table:has(.dlg-num) thead { display: none; }
+      .table-wrap table:has(.dlg-num) td { border: 0; padding: 4px 14px; }
+      .table-wrap table:has(.dlg-num) tr { padding: 8px 0; border-top: 1px solid var(--border-soft); }
+      .table-wrap table:has(.dlg-num) tr:first-child { border-top: 0; }
+      .table-wrap table:has(.dlg-num) td:nth-child(2)::before { content: "Mặc định: "; font-weight: 600; }
+      [data-lang="en"] .table-wrap table:has(.dlg-num) td:nth-child(2)::before { content: "Default: "; }
+    }
   </style>
 </head>
 <body>
