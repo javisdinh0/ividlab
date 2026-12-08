@@ -12,10 +12,10 @@
       "en": "Select the crane girder and the outer member: angle web bars in a Warren, N or X layout, gusset plates under the flanges, bolts and welds are created in Tekla. Free 180-day activation by email."
     },
     "tag": {
-      "vi": "Giới thiệu",
-      "en": "Introduction"
+      "vi": "Cập nhật 1.14",
+      "en": "Update 1.14"
     },
-    "date": "2026-12-05",
+    "date": "2026-12-08",
     "cover": "/tekla/component/img/crane-surge-cover.png"
   },
   {
