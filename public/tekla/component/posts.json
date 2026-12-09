@@ -447,10 +447,10 @@
       "en": "Pick the purlins and the component builds an X of two angle diagonals with clips and bolts between each pair of adjacent purlins. Every tab explained (Picture, Parts, Bolts), the defaults and install steps for Tekla 2016 – 2026."
     },
     "tag": {
-      "vi": "Giới thiệu",
-      "en": "Overview"
+      "vi": "Cập nhật 1.57",
+      "en": "Update 1.57"
     },
-    "date": "2026-10-03",
+    "date": "2026-12-10",
     "cover": "/tekla/component/img/2v-cross-cover.webp",
     "featured": true,
     "product": "2V Purlin Bracing (CC4)"
