@@ -1,6 +1,7 @@
 {
   "version": "2.0",
-  "released": "2026-10-08",
+  "released": "2026-12-07",
+  "guide": "/tekla/component/bolt-quick-dim.html",
   "baseUrl": "/fordownload/tekla-component/",
   "title": {
     "vi": "Tải iVidLab Bolt Quick Dim V2",
@@ -10,7 +11,7 @@
     "bolt": {
       "file": "iVidLab.BoltQuickDimV2_2.0P.tsep",
       "size": "77 KB",
-      "bytes": 78540,
+      "bytes": 78691,
       "range": "2016+"
     }
   },
