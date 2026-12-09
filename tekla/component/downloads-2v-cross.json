@@ -1,6 +1,6 @@
 {
-  "version": "1.55P",
-  "released": "2026-12-01",
+  "version": "1.57P",
+  "released": "2026-12-10",
   "guide": "/tekla/component/anti-sag-2v-cross.html",
   "baseUrl": "/fordownload/tekla-component/",
   "title": {
@@ -9,9 +9,9 @@
   },
   "packages": {
     "2v-cross": {
-      "file": "iVidLab.AntiSag2VCross_1.55P.tsep",
-      "size": "162 KB",
-      "bytes": 166263,
+      "file": "iVidLab.AntiSag2VCross_1.57P.tsep",
+      "size": "164 KB",
+      "bytes": 168021,
       "range": "2016+"
     }
   },
@@ -82,12 +82,14 @@
   ],
   "notes": {
     "vi": [
+      "1.57P: hàng lỗ bu-lông trên bụng xà gồ nằm đúng vị trí hàng (một hàng giữa nhịp: đúng giữa xà gồ); klip giống nhau (cùng số) dù bước hay độ nghiêng xà gồ lệch vài mm; sửa lỗi giằng nối nhầm xà gồ trên mái phẳng. Liên kết cũ bấm Modify sẽ dịch lỗ theo vị trí mới.",
       "1.55P: tên mới 2V Purlin Bracing (CC4), thêm tab About và License; cần license miễn phí 180 ngày qua email.",
       "Máy đang cài 1.52 trở về trước: gỡ gói cũ \"iVidLab 2V Cross Anti-Sag Roof\" trước khi cài.",
       "Site weld: thanh giằng và klip nhận assembly riêng để gửi ra công trường.",
       "Klip flip: lật đối xứng klip xen kẽ giữa các khoang xà gồ."
     ],
     "en": [
+      "1.57P: the bolt row on the purlin web sits exactly at its set position (one mid-span row: exactly at mid-purlin); clips stay identical (same number) even when purlin spacing or slope differs by a few mm; fixes braces joining the wrong purlins on flat roofs. Existing connections move their holes to the new position on Modify.",
       "1.55P: new name 2V Purlin Bracing (CC4), adds About and License tabs; needs a free 180-day license by email.",
       "If 1.52 or older is installed: uninstall the old \"iVidLab 2V Cross Anti-Sag Roof\" package first.",
       "Site weld: braces and clips get separate assemblies to ship to site.",
