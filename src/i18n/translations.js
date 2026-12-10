@@ -5,7 +5,6 @@ export const translations = {
       tools: '// CÔNG CỤ',
       guides: '// HƯỚNG DẪN & CHIA SẺ',
       teklacomponent: '// TEKLA APP & COMPONENT',
-      amcprivate: '// PRIVATE',
       about: '// GIỚI THIỆU'
     },
     hero: {
@@ -97,14 +96,6 @@ export const translations = {
       license_free: 'Miễn phí',
       license_trial: 'Dùng thử'
     },
-    amcprivate: {
-      badge: 'PRIVATE // TOOLS',
-      title: 'Private tools',
-      desc: 'Chuyên mục nội bộ: các công cụ iViDLab phát triển riêng theo tiêu chuẩn của từng công ty, kèm giới thiệu và hướng dẫn sử dụng.',
-      highlights: ['Phát triển riêng', 'Theo tiêu chuẩn công ty', 'Chỉ người được cấp quyền'],
-      note: 'Nội dung chỉ hiển thị sau khi đăng nhập bằng tài khoản Google đã được cấp quyền.',
-      btn_login: '🔒 Đăng nhập để đọc →'
-    },
     about: {
       badge: 'ABOUT // IVIDLAB',
       title: 'Giới thiệu về iViDLab',
@@ -122,7 +113,6 @@ export const translations = {
       tools: '// TOOLS',
       guides: '// GUIDES & TIPS',
       teklacomponent: '// TEKLA APP & COMPONENT',
-      amcprivate: '// PRIVATE',
       about: '// ABOUT'
     },
     hero: {
@@ -213,14 +203,6 @@ export const translations = {
       empty: 'No articles in this category yet.',
       license_free: 'Free',
       license_trial: 'Free trial'
-    },
-    amcprivate: {
-      badge: 'PRIVATE // TOOLS',
-      title: 'Private tools',
-      desc: 'An internal category: tools iViDLab builds specifically to the standards of each company, with introductions and user guides.',
-      highlights: ['Built to order', 'Company-specific standards', 'Authorized readers only'],
-      note: 'Content is shown only after signing in with an authorized Google account.',
-      btn_login: '🔒 Sign in to read →'
     },
     about: {
       badge: 'ABOUT // IVIDLAB',

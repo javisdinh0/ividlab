@@ -1,6 +1,6 @@
 import React, { useEffect, useRef } from 'react';
 
-const NAV_LABEL = { all: 'home', tools: 'tools', guides: 'guides', 'tekla-component': 'teklacomponent', 'amc-private': 'amcprivate', about: 'about' };
+const NAV_LABEL = { all: 'home', tools: 'tools', guides: 'guides', 'tekla-component': 'teklacomponent', about: 'about' };
 
 export default function Header({ activeTab, setActiveTab, routes, lang, setLang, theme, setTheme, t }) {
   const navRef = useRef(null);
@@ -49,11 +49,6 @@ export default function Header({ activeTab, setActiveTab, routes, lang, setLang,
               {t.nav[NAV_LABEL[tab]]}
             </a>
           ))}
-
-          {/* Link tới app RFI Console (trang riêng, ngoài SPA) */}
-          <a href="/rficonsole/" className="nav-link nav-link--external" title="Cổng quản lý RFI dự án">
-            RFI Console ↗
-          </a>
         </nav>
 
         {/* Toggles (Theme & Language) */}

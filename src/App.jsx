@@ -5,7 +5,6 @@ import HomeHighlights from './components/HomeHighlights';
 import ToolsSection from './components/ToolsSection';
 import GuidesSection from './components/GuidesSection';
 import PebMemberSection from './components/PebMemberSection';
-import AmcPrivateSection from './components/AmcPrivateSection';
 import AboutSection from './components/AboutSection';
 import Footer from './components/Footer';
 import { translations } from './i18n/translations';
@@ -121,12 +120,6 @@ export default function App({ initialTab, initialPostLists }) {
         {activeTab === 'tekla-component' && (
           <div style={{ paddingTop: '2rem' }}>
             <PebMemberSection t={t} lang={lang} initialLists={initialPostLists} />
-          </div>
-        )}
-
-        {activeTab === 'amc-private' && (
-          <div style={{ paddingTop: '2rem' }}>
-            <AmcPrivateSection t={t} />
           </div>
         )}
 

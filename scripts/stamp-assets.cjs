@@ -1,6 +1,6 @@
 // Gắn ?v=<hash nội dung> vào tham chiếu tới các file dùng chung của trang tĩnh (chạy trong postbuild).
 //
-// Cùng lý do với stamp-rficonsole.cjs: file trong public/ giữ nguyên tên khi build, Cloudflare cache
+// Lý do: file trong public/ giữ nguyên tên khi build, Cloudflare cache
 // .js/.css 4 giờ, nên sau deploy trang HTML mới có thể chạy với article.js cũ (vd. video không phát).
 // Nguồn không cần sửa: script tìm đúng chuỗi src/href trong dist/**/*.html và thêm mã phiên bản.
 const fs = require('fs');
