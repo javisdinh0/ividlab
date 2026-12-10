@@ -71,13 +71,17 @@
       mailCopyBody: 'Chép nội dung thư',
       mailNote: 'Mỗi máy được dùng thử một lần; key gửi về đúng địa chỉ bạn dùng để gửi thư. Sau 15 phút chưa thấy thư trả lời: xem thư mục Spam, hoặc báo trong nhóm Zalo người dùng.',
       mailBack: 'Sửa Product Key',
+      mailConsentPre: 'Tôi đồng ý để iViDLab dùng địa chỉ email và Product Key trong thư để cấp, gửi lại và hỗ trợ license. Dữ liệu được lưu trên máy chủ của Google đặt ngoài Việt Nam, xem ',
+      mailConsentLink: 'Chính sách bảo mật',
+      mailConsentHref: '/privacy/#kich-hoat',
+      mailErrConsent: 'Hãy tích ô đồng ý ở trên rồi bấm Tiếp tục.',
       mailSubject: '{product} trial {tag}',
-      mailBody: 'Xin key dùng thử {product} / {product} trial request\r\n\r\nProduct Key: {key}\r\n\r\n(Thư được đọc tự động — vui lòng giữ nguyên dòng Product Key.)',
+      mailBody: 'Xin key dùng thử {product} / {product} trial request\r\n\r\nProduct Key: {key}\r\n\r\nTôi đồng ý để iViDLab xử lý email và Product Key này theo https://ividlab.com/privacy/\r\nI agree to iViDLab processing this email and Product Key under https://ividlab.com/privacy/\r\n\r\n(Thư được đọc tự động — vui lòng giữ nguyên dòng Product Key.)',
       // Sản phẩm miễn phí ("free": true trong trialMail): thay các chuỗi "dùng thử" ở trên.
       mailTitleFree: 'Kích hoạt miễn phí {days} ngày qua email',
       mailNoteFree: 'Mỗi key dùng được {days} ngày; khi còn 7 ngày trở xuống, gửi lại Product Key để nhận key mới (miễn phí). Key gửi về đúng địa chỉ bạn dùng để gửi thư. Sau 15 phút chưa thấy thư trả lời: xem thư mục Spam, hoặc báo trong nhóm Zalo người dùng.',
       mailSubjectFree: '{product} activation',
-      mailBodyFree: 'Xin key kích hoạt {product} / {product} activation request\r\n\r\nProduct Key: {key}\r\n\r\n(Thư được đọc tự động — vui lòng giữ nguyên dòng Product Key.)',
+      mailBodyFree: 'Xin key kích hoạt {product} / {product} activation request\r\n\r\nProduct Key: {key}\r\n\r\nTôi đồng ý để iViDLab xử lý email và Product Key này theo https://ividlab.com/privacy/\r\nI agree to iViDLab processing this email and Product Key under https://ividlab.com/privacy/\r\n\r\n(Thư được đọc tự động — vui lòng giữ nguyên dòng Product Key.)',
       copied: '✔ Đã chép'
     },
     en: {
@@ -132,12 +136,16 @@
       mailCopyBody: 'Copy email text',
       mailNote: 'One trial per computer; the key is sent to the address you email from. No reply after 15 minutes? Check your Spam folder, or ask in the Zalo user group.',
       mailBack: 'Edit Product Key',
+      mailConsentPre: 'I agree that iViDLab may use the email address and Product Key in my email to issue, resend and support my license. The data is stored on Google servers outside Vietnam; see the ',
+      mailConsentLink: 'Privacy policy',
+      mailConsentHref: '/privacy/#activation',
+      mailErrConsent: 'Please tick the consent box above, then click Continue.',
       mailSubject: '{product} trial {tag}',
-      mailBody: 'Xin key dùng thử {product} / {product} trial request\r\n\r\nProduct Key: {key}\r\n\r\n(Thư được đọc tự động — vui lòng giữ nguyên dòng Product Key.)',
+      mailBody: 'Xin key dùng thử {product} / {product} trial request\r\n\r\nProduct Key: {key}\r\n\r\nTôi đồng ý để iViDLab xử lý email và Product Key này theo https://ividlab.com/privacy/\r\nI agree to iViDLab processing this email and Product Key under https://ividlab.com/privacy/\r\n\r\n(Thư được đọc tự động — vui lòng giữ nguyên dòng Product Key.)',
       mailTitleFree: 'Free {days}-day activation by email',
       mailNoteFree: 'Each key lasts {days} days; when 7 days or less are left, send your Product Key again for a new key (free). The key is sent to the address you email from. No reply after 15 minutes? Check your Spam folder, or ask in the Zalo user group.',
       mailSubjectFree: '{product} activation',
-      mailBodyFree: 'Xin key kích hoạt {product} / {product} activation request\r\n\r\nProduct Key: {key}\r\n\r\n(Thư được đọc tự động — vui lòng giữ nguyên dòng Product Key.)',
+      mailBodyFree: 'Xin key kích hoạt {product} / {product} activation request\r\n\r\nProduct Key: {key}\r\n\r\nTôi đồng ý để iViDLab xử lý email và Product Key này theo https://ividlab.com/privacy/\r\nI agree to iViDLab processing this email and Product Key under https://ividlab.com/privacy/\r\n\r\n(Thư được đọc tự động — vui lòng giữ nguyên dòng Product Key.)',
       copied: '✔ Copied'
     }
   };
@@ -312,7 +320,7 @@
     if (!data.tekla.some((item) => item.value === selected)) selected = '';
 
     // Khối dùng thử qua email: giữ Product Key đã dán qua các lần vẽ lại (đổi VI/EN).
-    const mailState = data.trialMail ? { key: '', error: null, ready: '' } : null;
+    const mailState = data.trialMail ? { key: '', error: null, ready: '', consent: false } : null;
     let mailHolder = null;
     const renderMail = () => {
       if (mailHolder) mailHolder.replaceChildren(mailTrialCard(data.trialMail, index, mailState, renderMail));
@@ -454,15 +462,21 @@
       const input = h('textarea', { id: keyId, rows: 2, required: true, spellcheck: 'false', placeholder: t('mailKeyHint', vars) });
       input.value = state.key;
       input.addEventListener('input', () => { state.key = input.value; });
+      // Luật BVDLCN 91/2025 Điều 9: đồng ý phải rõ ràng, không tích sẵn; thư gửi đi cũng có dòng đồng ý (bằng chứng kiểm chứng được).
+      const consentBox = h('input', { type: 'checkbox', checked: state.consent || null });
+      consentBox.addEventListener('change', () => { state.consent = consentBox.checked; });
       body = h('form', { class: 'activate-form' },
         h('label', { for: keyId, text: 'Product Key' }), input,
+        h('label', { class: 'activate-consent' }, consentBox,
+          h('span', {}, t('mailConsentPre'),
+            h('a', { href: t('mailConsentHref'), target: '_blank', rel: 'noopener', text: t('mailConsentLink') }), '.')),
         h('button', { type: 'submit', class: 'btn btn--primary', text: t('mailNext') }),
         state.error && h('p', { class: 'activate-error', role: 'alert', text: t(state.error, vars) }));
       body.addEventListener('submit', async (e) => {
         e.preventDefault();
         const result = await checkProductKey(state.key, cfg.tag);
-        state.error = result.error || null;
-        state.ready = result.key || '';
+        state.error = result.error || (state.consent ? null : 'mailErrConsent');
+        state.ready = state.error ? '' : (result.key || '');
         rerender();
       });
     }

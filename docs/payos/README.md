@@ -2,9 +2,14 @@
 
 Ghi 2026-12-05. Trạng thái:
 
+> **2026-12-10: người dùng chọn không bán key qua website.** Đã gỡ `public/mua-key/` khỏi site
+> (để website không có chức năng đặt hàng trực tuyến, không phải thông báo theo Nghị định 248/2026/NĐ-CP).
+> Mã trang vẫn còn trong lịch sử git, commit `b4c6f8d`: khôi phục bằng `git checkout b4c6f8d -- public/mua-key`
+> và thêm lại 3 file `/mua-key/...` vào `ASSETS` của `scripts/stamp-assets.cjs`. Mở lại thì phải thông báo website trước.
+
 | Phần | Ở đâu | Trạng thái |
 |---|---|---|
-| Trang mua + trang kết quả | repo này, `public/mua-key/`, nhánh `feat/payos-mua-key` | xong, chưa commit/deploy, đang `noindex` |
+| Trang mua + trang kết quả | repo này, `public/mua-key/`, nhánh `feat/payos-mua-key` | đã gỡ khỏi site 2026-12-10 (xem ghi chú trên) |
 | Backend | repo `vid84/asoft-license` (`A-Soft License\ASoft.LicenseTool.Api`), nhánh `feat/payos-payment` | xong, build đạt, chưa commit/deploy |
 | Tài khoản payOS | my.payos.vn | **chưa có** — người dùng tự đăng ký |
 | Thư gửi key (MailBot) | `A-Soft License\MailBot` | giai đoạn 2, chưa làm |
