@@ -2,7 +2,8 @@
 <html lang="vi">
 <head>
   <meta charset="UTF-8">
-  <script type="module" src="/traffic-track.js?v=1a83ba7465"></script>
+  <!-- Hộp miễn trừ trước khi tải file: giữ dòng này ở mọi trang công khai -->
+  <script src="/download-consent.js?v=7b300c8877" defer></script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sử dụng miễn phí — A-Soft License</title>
   <link rel="canonical" href="https://ividlab.com/trial/" />
@@ -10,15 +11,14 @@
   <meta property="og:site_name" content="iViDLab" />
   <meta property="og:locale" content="vi_VN" />
   <meta property="og:title" content="Sử dụng miễn phí" />
-  <meta property="og:description" content="Nhập Product Key từ hộp thoại License của plugin A-Soft để nhận ngay license sử dụng miễn phí, không cần chờ, không cần liên hệ." />
+  <meta property="og:description" content="Cách nhận key sử dụng miễn phí cho plugin của iViDLab: gửi Product Key qua email theo hướng dẫn, hoặc liên hệ qua Zalo." />
   <meta property="og:url" content="https://ividlab.com/trial/" />
   <meta property="og:image" content="https://ividlab.com/og-default.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://ividlab.com/trial/","description":"Nhập Product Key từ hộp thoại License của plugin A-Soft để nhận ngay license sử dụng miễn phí, không cần chờ, không cần liên hệ.","inLanguage":"vi","publisher":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com"},"name":"Sử dụng miễn phí"}</script>
-  <meta name="description" content="Nhập Product Key để nhận ngay license sử dụng miễn phí cho các plugin A-Soft.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://ividlab.com/trial/","description":"Cách nhận key sử dụng miễn phí cho plugin của iViDLab: gửi Product Key qua email theo hướng dẫn, hoặc liên hệ qua Zalo.","inLanguage":"vi","publisher":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com"},"name":"Sử dụng miễn phí"}</script>
+  <meta name="description" content="Cách nhận key sử dụng miễn phí cho plugin của iViDLab: gửi Product Key qua email theo hướng dẫn, hoặc liên hệ qua Zalo.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔑</text></svg>">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="/fonts/fonts.css?v=5462d837e4" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script>
     (function () {
@@ -34,39 +34,13 @@
     <div class="auth-card">
       <div class="brand-mark">🔑</div>
       <h1>Sử dụng miễn phí</h1>
-      <p class="sub">Dán Product Key từ hộp thoại "License" của plugin, nhập email, nhận key ngay.</p>
-
-      <form id="trial-form" class="auth-form">
-        <div class="field">
-          <label>Product Key</label>
-          <textarea id="product-key" rows="2" placeholder="Dán Product Key từ hộp thoại License của plugin" required></textarea>
-        </div>
-        <div class="field">
-          <label>Email</label>
-          <input type="email" id="email" placeholder="you@example.com" autocomplete="email" required>
-        </div>
-        <div class="field" id="product-override-field">
-          <label>Sản phẩm (chỉ cần khi Product Key không tự nhận diện được)</label>
-          <select id="product-override">
-            <option value="">(tự nhận diện)</option>
-            <option value="PurlinShopdrawing">PurlinShopdrawing</option>
-            <option value="SDU">SDU</option>
-            <option value="CADToon">CADToon</option>
-          </select>
-        </div>
-        <button class="btn btn-primary btn-block" type="submit" id="submit-btn">Nhận key dùng thử</button>
-        <p class="form-err" id="form-err"></p>
-      </form>
-
-      <div id="result" class="result-box" style="display:none;">
-        <p class="sub" style="margin-bottom:0.6rem;">Đã tạo Active Key dùng thử 90 ngày cho <strong id="result-product"></strong>:</p>
-        <textarea id="result-key" rows="6" readonly></textarea>
-        <button class="btn btn-ghost btn-block" id="copy-btn" type="button">Copy Active Key</button>
-        <p class="muted" style="margin-top:1rem;">Dán key này vào hộp thoại "License" của plugin, bấm Activate.</p>
-      </div>
+      <p class="sub">Trang này không còn nhận Product Key và email trực tiếp. Để nhận key, chọn một trong hai cách dưới đây.</p>
+      <p><strong>1. Kích hoạt qua email.</strong> Mở hộp thoại License của plugin, chép Product Key, gửi thư theo hướng dẫn. Active Key được gửi lại sau vài phút.</p>
+      <a class="btn btn-primary btn-block" href="/tekla/component/kich-hoat-qua-email.html">Xem hướng dẫn kích hoạt qua email</a>
+      <p style="margin-top:1.6rem;"><strong>2. Liên hệ qua Zalo.</strong> Với plugin chưa có trong hướng dẫn trên, nhắn vào nhóm Zalo iViDLab để được cấp key trực tiếp.</p>
+      <a class="btn btn-ghost btn-block" href="https://zalo.me/g/jqsxa7ptubdcqxf5inwz" target="_blank" rel="noopener">Mở nhóm Zalo iViDLab</a>
+      <p class="muted" style="margin-top:1.6rem;">Dữ liệu dùng khi cấp key: xem <a href="/privacy/#kich-hoat">Chính sách bảo mật</a>.</p>
     </div>
   </main>
-
-  <script type="module" src="trial.js"></script>
 </body>
 </html>

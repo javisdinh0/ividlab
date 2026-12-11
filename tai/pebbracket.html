@@ -2,12 +2,13 @@
 <html lang="vi">
 <head>
   <meta charset="UTF-8" />
-  <script type="module" src="/traffic-track.js?v=1a83ba7465"></script>
+  <!-- Hộp miễn trừ trước khi tải file: giữ dòng này ở mọi trang công khai -->
+  <script src="/download-consent.js?v=7b300c8877" defer></script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex" />
   <title>Tải về - iViDLab</title>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="/fonts/fonts.css?v=5462d837e4" rel="stylesheet">
   <script>
     (function () {
       var root = document.documentElement;
@@ -58,7 +59,6 @@
         a.href = d.file; a.setAttribute('download', d.saveAs);
         a.textContent = (en ? '⬇ Download ' : '⬇ Tải ') + d.saveAs;
         a.style.pointerEvents = ''; a.style.opacity = '';
-        a.addEventListener('click', function () { try { if (window.iViDTrack && d.track) window.iViDTrack.download(d.track); } catch (e) { /* bỏ qua */ } });
         document.getElementById('eyebrow').textContent = en ? 'Download' : 'Tải về';
         document.getElementById('hint').textContent = en ? 'Install: double-click the .tsep file, tick your Tekla version and click Import.' : 'Cài: nhấp đúp file .tsep, tick phiên bản Tekla rồi bấm Import.';
       }).catch(function () { document.getElementById('name').textContent = en ? 'Could not load' : 'Không tải được thông tin'; });
