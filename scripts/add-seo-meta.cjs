@@ -5,7 +5,6 @@ const path = require('path');
 
 const ORIGIN = 'https://ividlab.com';
 const OG_IMAGE = `${ORIGIN}/og-default.png`;
-const ADS = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1234924381658348" crossorigin="anonymous"></script>';
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 
@@ -94,9 +93,6 @@ for (const [rel, cfg] of Object.entries(PAGES)) {
   // trang đã có <meta name="description"> riêng thì không chèn trùng
   if (/<meta name="description"/.test(html)) ins = ins.split(eol).slice(1).join(eol);
   html = html.replace(m[0], m[0] + eol + ins);
-  if (cfg.ads && !html.includes('pagead2')) {
-    html = html.replace(/<meta charset="UTF-8"\s*\/?>/i, (c) => `${c}${eol}  <!-- Google AdSense -->${eol}  ${ADS}${eol}  <script type="module" src="/traffic-track.js"></script>`);
-  }
   fs.writeFileSync(file, html);
   console.log('patched', rel);
 }

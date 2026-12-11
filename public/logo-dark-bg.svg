@@ -3,7 +3,7 @@
 <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
 	 viewBox="0 0 760 500" style="enable-background:new 0 0 760 500;" xml:space="preserve">
 <style type="text/css">
-	@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@800;900&amp;display=swap');
+	@import url('/fonts/fonts.css');
 	.st0{fill:#A2BFC7;}
 	.st1{font-family:'Plus Jakarta Sans', -apple-system, sans-serif; font-weight: 800;}
 	.st2{font-size:42px;}

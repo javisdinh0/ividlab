@@ -1,5 +1,9 @@
 # Cloudflare cache cho ividlab.com
 
+> **2026-12-11: tài liệu này không còn áp dụng nếu Cloudflare đã chuyển sang "DNS only".** Website bỏ proxy
+> Cloudflare để không cho lượt truy cập của khách đi qua máy chủ nước ngoài (xem `docs/no-tracking.md`).
+> Giữ lại để tham khảo nếu sau này bật lại proxy.
+
 Hiện trạng (đo 2026-10-20): HTML `cf-cache-status: DYNAMIC` — Cloudflare **không** cache HTML, mọi lượt
 xem đều chạy về GitHub Pages (TTFB 0,3–0,9 s). File `.js/.css/ảnh` cache theo Browser Cache TTL mặc định
 4 giờ, kể cả `/assets/*` có hash trong tên (đáng ra cache được 1 năm).

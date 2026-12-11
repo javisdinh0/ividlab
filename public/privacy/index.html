@@ -2,13 +2,11 @@
 <html lang="vi">
 <head>
   <meta charset="UTF-8" />
-  <!-- Google AdSense -->
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1234924381658348" crossorigin="anonymous"></script>
-  <!-- Ghi lượt xem cho dashboard /admin — giữ dòng này ở mọi trang công khai -->
-  <script type="module" src="/traffic-track.js"></script>
+  <!-- Hộp miễn trừ trước khi tải file: giữ dòng này ở mọi trang công khai -->
+  <script src="/download-consent.js" defer></script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title data-en="Privacy policy - iViDLab">Chính sách bảo mật - iViDLab</title>
-  <meta name="description" content="Chính sách bảo mật của ividlab.com: dữ liệu thu thập và mục đích, quảng cáo Google AdSense và cookie, kích hoạt license qua email, lưu trữ trên máy chủ ngoài Việt Nam, quyền của chủ thể dữ liệu theo Luật 91/2025/QH15." />
+  <meta name="description" content="Chính sách bảo mật của ividlab.com: website không quảng cáo, không thống kê lượt xem, không đặt cookie; dữ liệu xử lý khi cấp key kích hoạt license, nơi lưu trữ ngoài Việt Nam, quyền của chủ thể dữ liệu theo Luật 91/2025/QH15." />
   <link rel="canonical" href="https://ividlab.com/privacy/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="iViDLab" />
@@ -16,9 +14,7 @@
   <meta property="og:url" content="https://ividlab.com/privacy/" />
   <meta property="og:image" content="https://ividlab.com/og-default.png" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <link href="/fonts/fonts.css" rel="stylesheet">
   <script>
     (function () {
       var root = document.documentElement;
@@ -39,7 +35,7 @@
   </script>
   <link rel="stylesheet" href="/tekla/peb-member/assets/article.css" />
   <script src="/tekla/peb-member/assets/article.js" defer></script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Chính sách bảo mật","url":"https://ividlab.com/privacy/","inLanguage":"vi","dateModified":"2026-12-10","publisher":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Chính sách bảo mật","url":"https://ividlab.com/privacy/","inLanguage":"vi","dateModified":"2026-12-11","publisher":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com"}}</script>
 </head>
 <body>
   <header class="site-header">
@@ -71,69 +67,55 @@
         <header class="article-hero">
           <div class="eyebrow">iViDLab // Chính sách</div>
           <h1>Chính sách bảo mật</h1>
-          <p class="lead">Trang này cho biết ividlab.com thu thập dữ liệu gì, dùng vào việc gì, lưu ở đâu (kể cả máy chủ ngoài Việt Nam) và bạn có những quyền gì theo Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15.</p>
-          <ul class="meta-row"><li>Cập nhật 10/12/2026</li></ul>
+          <p class="lead">ividlab.com chỉ để giới thiệu và cho tải phần mềm: website không thu thập dữ liệu cá nhân khi bạn xem trang hay tải file. Dữ liệu cá nhân chỉ được xử lý khi bạn chủ động xin key kích hoạt license. Trang này nêu rõ dữ liệu đó là gì, lưu ở đâu (kể cả máy chủ ngoài Việt Nam) và bạn có những quyền gì theo Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15.</p>
+          <ul class="meta-row"><li>Cập nhật 11/12/2026</li></ul>
         </header>
 
         <h2 id="ben-xu-ly">1. Ai xử lý dữ liệu của bạn</h2>
         <!-- Bên kiểm soát dữ liệu: bổ sung tên pháp lý và mã số thuế / số đăng ký kinh doanh khi có. -->
         <p>Bên kiểm soát và xử lý dữ liệu cá nhân là <strong>iViDLab</strong>, chủ website ividlab.com. Mọi câu hỏi và yêu cầu về dữ liệu cá nhân gửi tới <a href="mailto:ividlab.com@gmail.com">ividlab.com@gmail.com</a>.</p>
 
-        <h2 id="thong-ke">2. Thống kê lượt xem</h2>
-        <p>Mỗi trang ghi một lượt xem để chúng tôi biết bài nào hữu ích. Mỗi lượt gồm: đường dẫn trang, loại (xem hoặc tải gói cài đặt), quốc gia (do Cloudflare suy ra từ kết nối, chỉ mã quốc gia như <code>VN</code>), số giây đọc theo các mốc 15/45/120/300 giây, và một mã ngẫu nhiên tạo mới cho từng lượt xem.</p>
+        <h2 id="xem-trang">2. Khi bạn xem website</h2>
+        <p>Khi bạn đọc bài hay tải file trên ividlab.com, iViDLab <strong>không thu thập dữ liệu cá nhân</strong> của bạn:</p>
         <ul>
-          <li>Không lưu địa chỉ IP, không lưu tên hay email, <strong>không đặt cookie</strong> cho việc thống kê. Các thông tin này không giúp xác định bạn là ai.</li>
-          <li>Dữ liệu lưu trên Google Firebase (Firestore), chỉ quản trị viên iViDLab xem được.</li>
+          <li>Không có quảng cáo, không có công cụ thống kê hay đếm lượt xem, lượt tải; website <strong>không đặt cookie</strong>.</li>
+          <li>Phông chữ, ảnh, video và file cài đặt đều nằm trên chính website; trang không tải nội dung từ dịch vụ bên thứ ba.</li>
+          <li>Lựa chọn giao diện Sáng/Tối, ngôn ngữ và phiên bản Tekla ở hộp Tải về lưu trong localStorage trên máy bạn, không gửi đi đâu.</li>
+          <li>Website được lưu trên <strong>GitHub Pages</strong>. Như mọi máy chủ web, GitHub nhận địa chỉ IP khi trình duyệt tải trang và ghi vào nhật ký bảo mật theo chính sách riêng của GitHub; iViDLab không nhận và không xem được nhật ký này.</li>
+          <li>Các liên kết Zalo, Facebook chỉ là đường dẫn: khi bạn bấm vào, dịch vụ đó xử lý dữ liệu theo chính sách riêng của họ.</li>
         </ul>
 
-        <h2 id="quang-cao">3. Quảng cáo Google AdSense và cookie</h2>
-        <p>Website hiển thị quảng cáo của Google AdSense để duy trì chi phí. Google là bên thứ ba cung cấp quảng cáo:</p>
-        <ul>
-          <li>Google và các đối tác dùng <strong>cookie</strong> để phân phát quảng cáo dựa trên các lần bạn truy cập website này và các website khác.</li>
-          <li>Cookie quảng cáo cho phép Google và đối tác hiển thị quảng cáo phù hợp với bạn dựa trên lượt truy cập trên Internet. Cookie do Google đặt và xử lý trên hệ thống của Google; iViDLab không nhận và không lưu dữ liệu này.</li>
-          <li>Bạn có thể tắt quảng cáo được cá nhân hoá tại <a href="https://adssettings.google.com" target="_blank" rel="noopener">Cài đặt quảng cáo của Google</a>, hoặc tắt cookie của các nhà cung cấp bên thứ ba tại <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener">aboutads.info</a>.</li>
-          <li>Cách Google dùng dữ liệu khi bạn truy cập website đối tác: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a>.</li>
-        </ul>
-        <p>Khách truy cập từ khu vực châu Âu (EEA), Vương quốc Anh và Thuỵ Sĩ sẽ được hỏi đồng ý trước khi Google dùng cookie cho quảng cáo.</p>
-
-        <h2 id="kich-hoat">4. Cấp key kích hoạt license</h2>
+        <h2 id="kich-hoat">3. Cấp key kích hoạt license</h2>
+        <p>Dữ liệu cá nhân chỉ được xử lý khi bạn chủ động xin key, theo một trong hai cách sau.</p>
         <p><strong>Kích hoạt qua email.</strong> Khi bạn gửi Product Key tới <a href="mailto:ividlab.com@gmail.com">ividlab.com@gmail.com</a> để nhận Active Key (xem <a href="/tekla/component/kich-hoat-qua-email.html">hướng dẫn</a>), chúng tôi xử lý:</p>
         <ul>
           <li><strong>Dữ liệu:</strong> địa chỉ email gửi thư (kèm tên hiển thị nếu hộp thư của bạn có đặt), nội dung thư, Product Key (mã máy đã được băm, không chứa thông tin cá nhân), sản phẩm, ngày cấp và ngày hết hạn của key.</li>
-          <li><strong>Mục đích:</strong> cấp Active Key, gửi lại key, kiểm tra mỗi máy chỉ dùng thử một lần, và hỗ trợ khi license gặp lỗi. Không dùng cho quảng cáo, không bán và không chia sẻ cho bên khác, trừ các nhà cung cấp hạ tầng ở mục 6.</li>
+          <li><strong>Mục đích:</strong> cấp Active Key, gửi lại key, kiểm tra mỗi máy chỉ dùng thử một lần, và hỗ trợ khi license gặp lỗi. Không dùng cho quảng cáo, không bán và không chia sẻ cho bên khác, trừ các nhà cung cấp hạ tầng ở mục 4.</li>
           <li><strong>Cách đồng ý:</strong> trên khung <em>Dùng thử / Kích hoạt qua email</em> ở trang tải về, bạn tích ô đồng ý trước khi soạn thư; thư soạn sẵn có dòng xác nhận đồng ý. Không tích ô thì trang không soạn thư.</li>
-          <li><strong>Thời gian lưu:</strong> trong thời gian bạn còn dùng license và cần cấp lại hoặc hỗ trợ; bạn có thể yêu cầu xoá bất kỳ lúc nào (mục 7).</li>
+          <li><strong>Thời gian lưu:</strong> trong thời gian bạn còn dùng license và cần cấp lại hoặc hỗ trợ; bạn có thể yêu cầu xoá bất kỳ lúc nào (mục 5).</li>
         </ul>
         <p><strong>Key cấp trực tiếp.</strong> Khi bạn mua key hoặc nhờ cấp key trực tiếp (qua Zalo, điện thoại, chuyển khoản…), chủ website nhập thông tin vào công cụ quản trị license:</p>
         <ul>
           <li><strong>Dữ liệu:</strong> tên in trong license (tên của bạn, hoặc tên công ty bạn cung cấp), Product Key, sản phẩm, ngày cấp, thời hạn và ghi chú nội bộ về lần cấp key.</li>
-          <li><strong>Mục đích:</strong> cấp license theo yêu cầu của bạn, cấp lại hoặc chuyển license sang máy khác, và hỗ trợ khi license gặp lỗi. Không dùng cho quảng cáo, không bán và không chia sẻ cho bên khác, trừ các nhà cung cấp hạ tầng ở mục 6.</li>
+          <li><strong>Mục đích:</strong> cấp license theo yêu cầu của bạn, cấp lại hoặc chuyển license sang máy khác, và hỗ trợ khi license gặp lỗi. Không dùng cho quảng cáo, không bán và không chia sẻ cho bên khác, trừ các nhà cung cấp hạ tầng ở mục 4.</li>
           <li><strong>Thời gian lưu và quyền xoá:</strong> như với key cấp qua email ở trên.</li>
         </ul>
 
-        <h2 id="khac">5. Dữ liệu lưu trên trình duyệt</h2>
-        <ul>
-          <li>Lựa chọn giao diện Sáng/Tối, ngôn ngữ và phiên bản Tekla ở hộp Tải về lưu trong localStorage; mã quốc gia của lượt xem lưu tạm trong sessionStorage. Dữ liệu này nằm trên máy bạn.</li>
-          <li><strong>Phông chữ</strong> tải từ Google Fonts; website đi qua <strong>Cloudflare</strong> (mạng phân phối nội dung). Hai dịch vụ này nhận địa chỉ IP của bạn khi tải trang, theo chính sách riêng của họ.</li>
-        </ul>
-
-        <h2 id="ngoai-nuoc">6. Lưu trữ và xử lý ngoài Việt Nam</h2>
-        <p>ividlab.com không có máy chủ riêng tại Việt Nam. Dữ liệu ở mục 4 được lưu và xử lý trên hạ tầng của các nhà cung cấp sau, đặt ngoài Việt Nam:</p>
+        <h2 id="ngoai-nuoc">4. Lưu trữ và xử lý ngoài Việt Nam</h2>
+        <p>ividlab.com không có máy chủ riêng tại Việt Nam. Dữ liệu ở mục 3 được lưu và xử lý trên hạ tầng của các nhà cung cấp sau, đặt ngoài Việt Nam:</p>
         <div class="table-wrap">
           <table>
             <thead><tr><th>Nhà cung cấp</th><th>Dùng cho</th><th>Nơi xử lý</th></tr></thead>
             <tbody>
               <tr><td>Google (Gmail, Google Apps Script)</td><td>Nhận thư có Product Key, trả thư kèm Active Key</td><td>Trung tâm dữ liệu của Google (nhiều quốc gia)</td></tr>
-              <tr><td>Google Cloud, Firebase</td><td>Máy chủ license (license.ividlab.com), cơ sở dữ liệu, thống kê lượt xem</td><td>Máy chủ và cơ sở dữ liệu license đặt ở khu vực Singapore; thống kê lượt xem trong trung tâm dữ liệu của Google</td></tr>
-              <tr><td>Google AdSense, Google Fonts</td><td>Quảng cáo, phông chữ</td><td>Trung tâm dữ liệu của Google</td></tr>
-              <tr><td>Cloudflare</td><td>Phân phối nội dung, chống tấn công</td><td>Mạng máy chủ toàn cầu của Cloudflare</td></tr>
-              <tr><td>GitHub Pages</td><td>Lưu các file của website (không lưu dữ liệu người dùng)</td><td>Hoa Kỳ</td></tr>
+              <tr><td>Google Cloud, Firebase</td><td>Máy chủ license (license.ividlab.com) và cơ sở dữ liệu license</td><td>Khu vực Singapore</td></tr>
+              <tr><td>GitHub Pages</td><td>Lưu các file của website; nhật ký bảo mật của GitHub có địa chỉ IP người truy cập (mục 2)</td><td>Hoa Kỳ</td></tr>
             </tbody>
           </table>
         </div>
-        <p>Các nhà cung cấp này xử lý dữ liệu theo hợp đồng dịch vụ và chính sách bảo mật của họ. Ô đồng ý ở mục 4 cũng nêu rõ dữ liệu được lưu trên máy chủ ngoài Việt Nam.</p>
+        <p>Các nhà cung cấp này xử lý dữ liệu theo hợp đồng dịch vụ và chính sách bảo mật của họ. Ô đồng ý ở mục 3 cũng nêu rõ dữ liệu được lưu trên máy chủ ngoài Việt Nam.</p>
 
-        <h2 id="quyen">7. Quyền của bạn và cách gửi yêu cầu</h2>
+        <h2 id="quyen">5. Quyền của bạn và cách gửi yêu cầu</h2>
         <p>Theo Điều 4 Luật Bảo vệ dữ liệu cá nhân, bạn có quyền:</p>
         <ul>
           <li>được biết về việc xử lý dữ liệu cá nhân của mình;</li>
@@ -144,10 +126,10 @@
         </ul>
         <p>Gửi yêu cầu tới <a href="mailto:ividlab.com@gmail.com">ividlab.com@gmail.com</a> từ chính địa chỉ email liên quan (để chúng tôi xác nhận đúng chủ dữ liệu), ghi rõ yêu cầu, ví dụ <em>"Rút đồng ý và xoá dữ liệu license"</em>. Chúng tôi trả lời trong thời hạn pháp luật quy định. Rút lại đồng ý không ảnh hưởng tới việc xử lý đã làm trước đó; sau khi xoá, chúng tôi không gửi lại hay hỗ trợ được license gắn với email đó.</p>
 
-        <h2 id="bao-mat">8. Bảo mật và sự cố</h2>
-        <p>Chỉ quản trị viên iViDLab truy cập được dữ liệu ở mục 4; kết nối tới website và máy chủ license đều mã hoá (HTTPS). Nếu xảy ra sự cố lộ, mất dữ liệu cá nhân, chúng tôi sẽ thông báo cho cơ quan chuyên trách bảo vệ dữ liệu cá nhân và cho người bị ảnh hưởng theo quy định của pháp luật.</p>
+        <h2 id="bao-mat">6. Bảo mật và sự cố</h2>
+        <p>Chỉ quản trị viên iViDLab truy cập được dữ liệu ở mục 3; kết nối tới website và máy chủ license đều mã hoá (HTTPS). Nếu xảy ra sự cố lộ, mất dữ liệu cá nhân, chúng tôi sẽ thông báo cho cơ quan chuyên trách bảo vệ dữ liệu cá nhân và cho người bị ảnh hưởng theo quy định của pháp luật.</p>
 
-        <h2 id="lien-he">9. Thay đổi chính sách và liên hệ</h2>
+        <h2 id="lien-he">7. Thay đổi chính sách và liên hệ</h2>
         <p>Khi chính sách thay đổi, ngày cập nhật ở đầu trang sẽ đổi theo; thay đổi về mục đích xử lý sẽ được hỏi lại sự đồng ý. Mọi câu hỏi gửi tới <a href="mailto:ividlab.com@gmail.com">ividlab.com@gmail.com</a>.</p>
       </div>
 
@@ -155,68 +137,54 @@
         <header class="article-hero">
           <div class="eyebrow">iViDLab // Policy</div>
           <h1>Privacy policy</h1>
-          <p class="lead">What ividlab.com collects, what it is used for, where it is stored (including servers outside Vietnam), and your rights under Vietnam's Personal Data Protection Law No. 91/2025/QH15.</p>
-          <ul class="meta-row"><li>Updated Dec 10, 2026</li></ul>
+          <p class="lead">ividlab.com only presents and distributes software: the site collects no personal data when you read pages or download files. Personal data is processed only when you ask for a license activation key. This page explains what that data is, where it is stored (including servers outside Vietnam), and your rights under Vietnam's Personal Data Protection Law No. 91/2025/QH15.</p>
+          <ul class="meta-row"><li>Updated Dec 11, 2026</li></ul>
         </header>
 
         <h2 id="controller">1. Who processes your data</h2>
         <p>The personal data controller and processor is <strong>iViDLab</strong>, owner of ividlab.com. Send any question or request about personal data to <a href="mailto:ividlab.com@gmail.com">ividlab.com@gmail.com</a>.</p>
 
-        <h2 id="analytics">2. Page-view statistics</h2>
-        <p>Each page records one view so we know which articles are useful. A view contains: the page path, the type (view or package download), the country (derived by Cloudflare from the connection, a country code such as <code>VN</code> only), reading time at the 15/45/120/300-second marks, and a random ID created fresh for each view.</p>
+        <h2 id="browsing">2. When you browse the site</h2>
+        <p>When you read pages or download files on ividlab.com, iViDLab <strong>collects no personal data</strong> about you:</p>
         <ul>
-          <li>No IP address, name or email is stored, and <strong>no cookie is set</strong> for statistics. None of this identifies you.</li>
-          <li>The data is stored on Google Firebase (Firestore) and only iViDLab administrators can see it.</li>
+          <li>There are no ads and no statistics or view/download counters; the site <strong>sets no cookies</strong>.</li>
+          <li>Fonts, images, videos and installers are all served from the site itself; pages load nothing from third-party services.</li>
+          <li>Your Light/Dark theme, language and the Tekla version chosen in the download box are kept in localStorage on your computer and are not sent anywhere.</li>
+          <li>The site is hosted on <strong>GitHub Pages</strong>. Like any web server, GitHub receives your IP address when your browser loads a page and keeps it in its security logs under GitHub's own policy; iViDLab does not receive or see these logs.</li>
+          <li>Zalo and Facebook links are plain links: once you click one, that service handles your data under its own policy.</li>
         </ul>
 
-        <h2 id="ads">3. Google AdSense ads and cookies</h2>
-        <p>The site shows Google AdSense ads to cover its costs. Google is a third-party vendor serving these ads:</p>
-        <ul>
-          <li>Google and its partners use <strong>cookies</strong> to serve ads based on your prior visits to this website and other websites.</li>
-          <li>Google's advertising cookies enable it and its partners to serve ads to you based on your visits to sites on the Internet. These cookies are set and processed by Google on its own systems; iViDLab does not receive or store this data.</li>
-          <li>You can opt out of personalised advertising in <a href="https://adssettings.google.com" target="_blank" rel="noopener">Google Ads Settings</a>, or opt out of third-party vendors' cookies at <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener">aboutads.info</a>.</li>
-          <li>How Google uses data when you use its partners' sites: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a>.</li>
-        </ul>
-        <p>Visitors from the European Economic Area, the UK and Switzerland are asked for consent before Google uses cookies for ads.</p>
-
-        <h2 id="activation">4. Issuing license keys</h2>
+        <h2 id="activation">3. Issuing license keys</h2>
+        <p>Personal data is processed only when you ask for a key, in one of the two ways below.</p>
         <p><strong>Activation by email.</strong> When you send a Product Key to <a href="mailto:ividlab.com@gmail.com">ividlab.com@gmail.com</a> to receive an Active Key (see the <a href="/tekla/component/kich-hoat-qua-email.html">guide</a>), we process:</p>
         <ul>
           <li><strong>Data:</strong> the sending email address (with its display name, if your mailbox has one), the email text, the Product Key (a hashed machine code with no personal information), the product, and the key's issue and expiry dates.</li>
-          <li><strong>Purpose:</strong> issuing and resending Active Keys, making sure each computer gets only one trial, and supporting you when a license fails. It is not used for advertising, not sold and not shared with anyone else, except the infrastructure providers in section 6.</li>
+          <li><strong>Purpose:</strong> issuing and resending Active Keys, making sure each computer gets only one trial, and supporting you when a license fails. It is not used for advertising, not sold and not shared with anyone else, except the infrastructure providers in section 4.</li>
           <li><strong>How you consent:</strong> in the <em>Trial / Activation by email</em> box on a download page, you tick the consent box before the email is written; the prepared email includes a consent line. Without the tick, the page does not prepare the email.</li>
-          <li><strong>Retention:</strong> for as long as you use the license and may need a key resent or support; you can ask for deletion at any time (section 7).</li>
+          <li><strong>Retention:</strong> for as long as you use the license and may need a key resent or support; you can ask for deletion at any time (section 5).</li>
         </ul>
         <p><strong>Keys issued directly.</strong> When you buy a key or ask for one directly (via Zalo, phone, bank transfer…), the site owner enters the details in the license admin tool:</p>
         <ul>
           <li><strong>Data:</strong> the name printed in the license (your name, or the company name you give), the Product Key, the product, the issue date, the term, and internal notes about the issuance.</li>
-          <li><strong>Purpose:</strong> issuing the license you asked for, reissuing it or moving it to another computer, and supporting you when a license fails. It is not used for advertising, not sold and not shared with anyone else, except the infrastructure providers in section 6.</li>
+          <li><strong>Purpose:</strong> issuing the license you asked for, reissuing it or moving it to another computer, and supporting you when a license fails. It is not used for advertising, not sold and not shared with anyone else, except the infrastructure providers in section 4.</li>
           <li><strong>Retention and deletion:</strong> as for keys issued by email above.</li>
         </ul>
 
-        <h2 id="other">5. Data stored in your browser</h2>
-        <ul>
-          <li>Your Light/Dark theme, language and the Tekla version chosen in the download box are kept in localStorage; the country code of a page view is cached in sessionStorage. This data stays on your computer.</li>
-          <li><strong>Fonts</strong> load from Google Fonts, and the site is served through <strong>Cloudflare</strong> (a content delivery network). Both receive your IP address when a page loads, under their own policies.</li>
-        </ul>
-
-        <h2 id="outside-vietnam">6. Storage and processing outside Vietnam</h2>
-        <p>ividlab.com has no servers of its own in Vietnam. The data in section 4 is stored and processed on the infrastructure of these providers, located outside Vietnam:</p>
+        <h2 id="outside-vietnam">4. Storage and processing outside Vietnam</h2>
+        <p>ividlab.com has no servers of its own in Vietnam. The data in section 3 is stored and processed on the infrastructure of these providers, located outside Vietnam:</p>
         <div class="table-wrap">
           <table>
             <thead><tr><th>Provider</th><th>Used for</th><th>Where</th></tr></thead>
             <tbody>
               <tr><td>Google (Gmail, Google Apps Script)</td><td>Receiving emails with a Product Key, replying with the Active Key</td><td>Google data centres (several countries)</td></tr>
-              <tr><td>Google Cloud, Firebase</td><td>License server (license.ividlab.com), database, page-view statistics</td><td>License server and license database in the Singapore region; page-view statistics in Google data centres</td></tr>
-              <tr><td>Google AdSense, Google Fonts</td><td>Ads, fonts</td><td>Google data centres</td></tr>
-              <tr><td>Cloudflare</td><td>Content delivery, attack protection</td><td>Cloudflare's global network</td></tr>
-              <tr><td>GitHub Pages</td><td>Hosting the website's files (no user data)</td><td>United States</td></tr>
+              <tr><td>Google Cloud, Firebase</td><td>License server (license.ividlab.com) and license database</td><td>Singapore region</td></tr>
+              <tr><td>GitHub Pages</td><td>Hosting the website's files; GitHub's security logs contain visitors' IP addresses (section 2)</td><td>United States</td></tr>
             </tbody>
           </table>
         </div>
-        <p>These providers process data under their service agreements and privacy policies. The consent box in section 4 also states that the data is stored on servers outside Vietnam.</p>
+        <p>These providers process data under their service agreements and privacy policies. The consent box in section 3 also states that the data is stored on servers outside Vietnam.</p>
 
-        <h2 id="rights">7. Your rights and how to make a request</h2>
+        <h2 id="rights">5. Your rights and how to make a request</h2>
         <p>Under Article 4 of the Personal Data Protection Law, you have the right to:</p>
         <ul>
           <li>be informed about the processing of your personal data;</li>
@@ -227,10 +195,10 @@
         </ul>
         <p>Email <a href="mailto:ividlab.com@gmail.com">ividlab.com@gmail.com</a> from the email address concerned (so we can confirm you own the data) and state your request, for example <em>"Withdraw consent and delete my license data"</em>. We reply within the time limits set by law. Withdrawing consent does not affect processing already done; once deleted, we can no longer resend or support a license tied to that email.</p>
 
-        <h2 id="security">8. Security and incidents</h2>
-        <p>Only iViDLab administrators can access the data in section 4; connections to the website and the license server are encrypted (HTTPS). If personal data is leaked or lost, we will notify the personal data protection authority and the people affected as required by law.</p>
+        <h2 id="security">6. Security and incidents</h2>
+        <p>Only iViDLab administrators can access the data in section 3; connections to the website and the license server are encrypted (HTTPS). If personal data is leaked or lost, we will notify the personal data protection authority and the people affected as required by law.</p>
 
-        <h2 id="contact">9. Changes and contact</h2>
+        <h2 id="contact">7. Changes and contact</h2>
         <p>When this policy changes, the date at the top changes too; a change of processing purpose will be put to you for consent again. Questions: <a href="mailto:ividlab.com@gmail.com">ividlab.com@gmail.com</a>.</p>
       </div>
     </article>

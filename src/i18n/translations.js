@@ -18,12 +18,8 @@ export const translations = {
     home: {
       latest_badge: 'LATEST // NEW POSTS',
       latest_title: 'Bài viết mới nhất',
-      read_badge: 'POPULAR // MOST READ',
-      read_title: 'Bài viết được quan tâm nhất',
-      reads: 'lượt đọc',
-      tools_badge: 'POPULAR // TOOLS',
-      tools_title: 'Công cụ phổ biến nhất',
-      downloads: 'lượt tải'
+      tools_badge: 'FEATURED // TOOLS',
+      tools_title: 'Công cụ nổi bật'
     },
     tools: {
       badge: 'PORTFOLIO // TOOLS',
@@ -126,12 +122,8 @@ export const translations = {
     home: {
       latest_badge: 'LATEST // NEW POSTS',
       latest_title: 'Latest articles',
-      read_badge: 'POPULAR // MOST READ',
-      read_title: 'Most read articles',
-      reads: 'reads',
-      tools_badge: 'POPULAR // TOOLS',
-      tools_title: 'Most popular tools',
-      downloads: 'downloads'
+      tools_badge: 'FEATURED // TOOLS',
+      tools_title: 'Featured tools'
     },
     tools: {
       badge: 'PORTFOLIO // TOOLS',

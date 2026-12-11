@@ -1,10 +1,10 @@
 /* Hộp thoại miễn trừ trách nhiệm trước MỌI lần tải file trên ividlab.com.
  *
- * Một component dùng chung, không phải sửa từng bài: traffic-track.js (đã có mặt trên mọi trang
- * công khai) nạp file này. Ở pha capture của document, script chặn click vào bất kỳ <a> nào trỏ tới
+ * Một component dùng chung: mọi trang công khai nhúng <script src="/download-consent.js" defer></script>
+ * ngay sau <meta charset> (trang mới chép từ docs/peb-member/article-template.html là có sẵn). Ở pha capture của document, script chặn click vào bất kỳ <a> nào trỏ tới
  * file tải (/fordownload/..., hoặc đuôi .tsep .gha .exe .lsp .zip .msi .dll, hoặc có thuộc tính download),
  * hiện hộp thoại, và chỉ khi khách bấm "Tôi đã đọc và đồng ý" mới phát lại đúng cú click đó
- * (nên các handler đếm lượt tải của từng trang vẫn chạy như cũ). Nút nào được thêm vào sau
+ * (nên các handler click riêng của từng trang vẫn chạy như cũ). Nút nào được thêm vào sau
  * (vd. article.js dựng nút theo phiên bản Tekla) cũng tự được bao, vì dùng ủy quyền sự kiện.
  *
  * Nội dung lời miễn trừ nằm ở TEXT bên dưới — sửa chữ chỉ cần sửa ở đây.
