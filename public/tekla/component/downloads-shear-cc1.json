@@ -1,6 +1,6 @@
 {
-  "version": "2.19P",
-  "released": "2026-12-05",
+  "version": "2.21P",
+  "released": "2026-12-11",
   "guide": "/tekla/component/shear-cc1.html",
   "baseUrl": "/fordownload/tekla-component/",
   "title": {
@@ -10,9 +10,9 @@
   "packages": {
     "shear": {
       "file": "iVidLab.FloorBeamGusset.tsep",
-      "saveAs": "iVidLab.FloorBeamGusset_2.19P.tsep",
-      "size": "299 KB",
-      "bytes": 306066,
+      "saveAs": "iVidLab.FloorBeamGusset_2.21P.tsep",
+      "size": "301 KB",
+      "bytes": 308642,
       "range": "2016+"
     }
   },
@@ -85,13 +85,13 @@
     "vi": [
       "Dựng bản mã, bu-lông và cắt cánh cho dầm sàn thép hình hoặc dầm tổ hợp PEB Member.",
       "Hình học theo đúng liên kết gốc JP Floor beam gusset; có dầm sàn nghiêng.",
-      "2.19P (gộp 2.18): liên kết đúng khi PEB EndPlate Flange Connection thay cánh dầm chính / cột bằng bản chèn; hai cánh khác bề dày.",
+      "2.21P (gộp 2.20): ô Flat ở tab Parts cho đáy bản mã thẳng theo mép dưới tai, khe hở tự tính; không còn cắt nhầm giằng chéo nối vào cùng nút; nối dầm–cột dùng các ô Settings Columns / Rows / First col / Far edge.",
       "Yêu cầu Tekla 2016 trở lên."
     ],
     "en": [
       "Builds the gusset, bolts and flange cuts for rolled-section or built-up PEB Member floor beams.",
       "Geometry follows the original JP Floor beam gusset connection; sloped floor beams supported.",
-      "2.19P (includes 2.18): correct connections where PEB EndPlate Flange Connection replaces the main beam / column flange with an insert plate; flanges of different thickness.",
+      "2.21P (includes 2.20): Flat box on the Parts tab for a straight gusset bottom along the tab bottom, gap calculated; diagonal braces framing into the same node are no longer cut; beam-to-column uses the Settings Columns / Rows / First col / Far edge boxes.",
       "Requires Tekla 2016 or newer."
     ]
   }
