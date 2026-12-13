@@ -15,7 +15,7 @@
       "range": "2016 – 2026"
     }
   },
-  "trialMail": { "to": "ividlab.com@gmail.com", "tag": "CC6", "days": 180, "product": "Crane Surge (CC6)", "free": true },
+  "activation": { "tag": "CC6", "days": 180, "free": true },
   "tekla": [
     { "value": "2026", "label": "Tekla Structures 2026", "package": "cranesurge" },
     { "value": "2025", "label": "Tekla Structures 2025", "package": "cranesurge" },
@@ -34,14 +34,14 @@
       "Giàn hãm dầm cầu trục: chọn dầm cầu trục và cấu kiện mép ngoài là có thanh giàn hãm thép góc, bản mã, bu-lông và hàn theo sơ đồ Warren, Warren có thanh đứng, N hoặc X.",
       "1.14: thanh giàn hãm luôn nằm ngang khi hai phía lệch cao độ, tự thêm bản đệm (ô Packing plates ở tab Parts); sửa lỗi đo bề dày cánh dầm tổ hợp, khoảng c khi khoang không đều, hộp thoại trống.",
       "1.10: tab Cross Bolt cho sơ đồ X (lật một thanh lưng áp lưng, cắt thanh 2 + bản mã giữa, hoặc thanh 1 trên bản mã; một bu-lông tại giao); thanh giàn hãm Class 6, bản mã Class 99.",
-      "Miễn phí 180 ngày qua email (tìm bằng 'cc6', nhóm iViDLab).",
+      "Miễn phí 180 ngày (tìm bằng 'cc6', nhóm iViDLab).",
       "Một gói cho Tekla 2016 – 2026."
     ],
     "en": [
       "Crane runway surge truss: select the crane girder and the outer member to get angle web bars, gusset plates, bolts and welds in a Warren, Warren with verticals, N or X layout.",
       "1.14: truss members stay level when the two sides differ in level, with packing plates added (Packing plates box on the Parts tab); fixes for built-up flange thickness, distance c with unequal panels and the empty dialog.",
       "1.10: Cross Bolt tab for the X layout (one member flipped back to back, second member cut + centre plate, or first member on the gussets; one bolt at the crossing); truss members Class 6, gussets Class 99.",
-      "Free 180-day activation by email (search 'cc6', iViDLab group).",
+      "Free 180-day activation (search 'cc6', iViDLab group).",
       "One package for Tekla 2016 – 2026."
     ]
   }

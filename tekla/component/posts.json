@@ -8,8 +8,8 @@
       "en": "Crane Surge (CC6) — Crane runway surge truss: web bars, gussets and bolts in one selection"
     },
     "description": {
-      "vi": "Chọn dầm cầu trục và cấu kiện mép ngoài: thanh giàn hãm thép góc theo sơ đồ Warren, N hoặc X, bản mã dưới cánh, bu-lông và hàn được dựng ngay trong Tekla. Miễn phí 180 ngày qua email.",
-      "en": "Select the crane girder and the outer member: angle web bars in a Warren, N or X layout, gusset plates under the flanges, bolts and welds are created in Tekla. Free 180-day activation by email."
+      "vi": "Chọn dầm cầu trục và cấu kiện mép ngoài: thanh giàn hãm thép góc theo sơ đồ Warren, N hoặc X, bản mã dưới cánh, bu-lông và hàn được dựng ngay trong Tekla. Miễn phí 180 ngày.",
+      "en": "Select the crane girder and the outer member: angle web bars in a Warren, N or X layout, gusset plates under the flanges, bolts and welds are created in Tekla. Free 180-day activation."
     },
     "tag": {
       "vi": "Cập nhật 1.14",
@@ -46,8 +46,8 @@
       "en": "PEB Rafter Base (CC7) — Seat a sloped rafter on a concrete column with a horizontal base plate"
     },
     "description": {
-      "vi": "Chọn kèo PEB và pick một điểm: bản mã nằm ngang, cắt đầu kèo, tấm phủ, gân, bu lông neo và bản đệm được dựng ngay trong Tekla. Miễn phí 180 ngày qua email, Tekla 2016 – 2026.",
-      "en": "Select a PEB rafter and pick one point: horizontal base plate, end cuts, cover plate, stiffeners, anchor bolts and washer plates are created in Tekla. Free 180-day activation by email, Tekla 2016 – 2026."
+      "vi": "Chọn kèo PEB và pick một điểm: bản mã nằm ngang, cắt đầu kèo, tấm phủ, gân, bu lông neo và bản đệm được dựng ngay trong Tekla. Miễn phí 180 ngày, Tekla 2016 – 2026.",
+      "en": "Select a PEB rafter and pick one point: horizontal base plate, end cuts, cover plate, stiffeners, anchor bolts and washer plates are created in Tekla. Free 180-day activation, Tekla 2016 – 2026."
     },
     "tag": {
       "vi": "Giới thiệu",
@@ -65,8 +65,8 @@
       "en": "X Brace Stiff to Stiff (CC5) — X-bracing between the stiffeners of two parallel beams, with a filler plate and a middle bolt"
     },
     "description": {
-      "vi": "Chọn hai sườn là có giằng chữ X thép góc hoặc thép dẹt, bản đệm, bu-lông đầu thanh và bu-lông giữa; tự dựng lại khi sửa dầm hay sườn. Miễn phí 180 ngày qua email.",
-      "en": "Pick two stiffeners to get an angle or flat-bar X-brace with filler plate, end bolts and a middle bolt; it rebuilds when the beams or stiffeners change. Free 180-day activation by email."
+      "vi": "Chọn hai sườn là có giằng chữ X thép góc hoặc thép dẹt, bản đệm, bu-lông đầu thanh và bu-lông giữa; tự dựng lại khi sửa dầm hay sườn. Miễn phí 180 ngày.",
+      "en": "Pick two stiffeners to get an angle or flat-bar X-brace with filler plate, end bolts and a middle bolt; it rebuilds when the beams or stiffeners change. Free 180-day activation."
     },
     "tag": {
       "vi": "Giới thiệu",
@@ -84,8 +84,8 @@
       "en": "2V Purlin Bracing (CC4) 1.55 — New name for 2V Cross Anti-Sag Roof, with About and License tabs"
     },
     "description": {
-      "vi": "Từ 1.55 component cần license miễn phí 180 ngày qua email; hình học không đổi. Phải gỡ gói cũ \"iVidLab 2V Cross Anti-Sag Roof\" trước khi cài.",
-      "en": "From 1.55 the component needs a free 180-day license by email; the geometry is unchanged. Uninstall the old \"iVidLab 2V Cross Anti-Sag Roof\" package first."
+      "vi": "Từ 1.55 component cần license miễn phí 180 ngày; hình học không đổi. Phải gỡ gói cũ \"iVidLab 2V Cross Anti-Sag Roof\" trước khi cài.",
+      "en": "From 1.55 the component needs a free 180-day license; the geometry is unchanged. Uninstall the old \"iVidLab 2V Cross Anti-Sag Roof\" package first."
     },
     "tag": {
       "vi": "Cập nhật",
@@ -190,22 +190,22 @@
     "cover": "/tekla/component/img/shear-cc1-model.jpg"
   },
   {
-    "id": "kich-hoat-qua-email",
-    "link": "/tekla/component/kich-hoat-qua-email.html",
+    "id": "kich-hoat",
+    "link": "/tekla/component/kich-hoat.html",
     "title": {
-      "vi": "Kích hoạt qua email — nhận Active Key trong vài phút",
-      "en": "Activate by email — get your Active Key in a few minutes"
+      "vi": "Kích hoạt license tại active.ividlab.com",
+      "en": "Activate your license at active.ividlab.com"
     },
     "description": {
-      "vi": "Từng thao tác có hình: chép Product Key, gửi tới ividlab.com@gmail.com, chép Active Key trong thư trả lời, dán và bấm Activate. Cho Shear (CC1), Stay Hole (CC2), PEB Member.",
-      "en": "Every action illustrated: copy the Product Key, email it to ividlab.com@gmail.com, copy the Active Key from the reply, paste it and click Activate. For Shear (CC1), Stay Hole (CC2), PEB Member."
+      "vi": "Từng bước có hình: chép Product Key trong plugin, dán vào active.ividlab.com, chép Active Key, dán lại và bấm Activate.",
+      "en": "Step by step with pictures: copy the Product Key from the plugin, paste it at active.ividlab.com, copy the Active Key, paste it back and click Activate."
     },
     "tag": {
       "vi": "Hướng dẫn",
       "en": "Guide"
     },
-    "date": "2026-11-13",
-    "cover": "/tekla/component/img/kich-hoat-email-quy-trinh.png"
+    "date": "2026-12-13",
+    "cover": "/tekla/component/img/kich-hoat-cover.png"
   },
   {
     "id": "cap-nhat-stay-hole-1-21",
