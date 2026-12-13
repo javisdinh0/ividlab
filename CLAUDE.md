@@ -26,6 +26,8 @@ There is no test suite and no lint config in this repo.
 
 Runs `scripts/deploy.cjs`: builds `dist/`, refuses to proceed if any `.rules`/`.gs`/`.md` leaked into it, replaces the content of a temp `gh-pages` worktree with the new `dist/`, and commits+pushes only if something actually changed.
 
+**Hosting (since 2026-12-13):** `ividlab.com` is no longer served by GitHub Pages. It runs on a server in Vietnam (Caddy, no access logs) that pulls the `gh-pages` branch every 2 minutes, so `npm run deploy` is unchanged; check the live site 2–3 minutes after deploying. Server notes live outside this repo: `_migration\phap-ly\vps\README.md`. The `/privacy/` page describes this hosting — keep it in step if the hosting changes.
+
 The repo previously shipped the `gh-pages` npm package for this (`gh-pages -d dist`), which is **removed now** — it spawned `git` via `child_process.spawn()` with piped (non-inherited) stdio, which broke Git Credential Manager on this machine (`fatal: Cannot prompt because user interactivity has been disabled`) even though the exact same `git push` succeeds when run directly in a shell. `scripts/deploy.cjs` spawns git with `stdio: 'inherit'` instead, which fixes it — keep that when touching the script.
 
 ### Windows environment notes
@@ -35,7 +37,7 @@ The repo previously shipped the `gh-pages` npm package for this (`gh-pages -d di
 
 ## Architecture
 
-This is **two things sharing one Vite build**, deployed together to GitHub Pages (`gh-pages` branch, custom domain `ividlab.com` via `public/CNAME`):
+This is **two things sharing one Vite build**, deployed together through the `gh-pages` branch to `ividlab.com` (see **Hosting** above):
 
 1. **The main SPA** (`index.html` → `src/`) — a single-page React 19 site (Header/Hero/Tools/Guides/PebMember/About/Footer in `src/components/`). No router library: `App.jsx` holds `activeTab` state and conditionally renders sections; each tab has its own path from `src/routes.json` (`/`, `/tools/`, `/guides/`, `/tekla-component/`, `/private/`, `/about/` — `/private/` because `/amc-private/` is the static login app), mirrored with `pushState`. Legacy `/?tab=<id>` links (incl. `peb-member`) still open the right tab and are rewritten to the path. **Prerender:** `npm run build` also runs `vite build --ssr src/entry-server.jsx` and `scripts/prerender.mjs` writes `dist/<path>/index.html` per route with the React markup + per-tab title/description/canonical/og (the Tekla tab also embeds both `posts.json` as `window.__IVIDLAB_DATA__` so it doesn't refetch). `main.jsx` uses `createRoot` (not hydrate) because the visitor's stored lang/theme can differ from the prerendered `vi`/`light`. Components must therefore render without `window`/`localStorage` (only touch them in effects or guarded). Adding a tab = add it to `routes.json` (+ translations); sitemap picks it up. i18n is a plain lookup object (`src/i18n/translations.js`, `vi`/`en`) indexed by the `lang` state and passed down as a `t` prop — there's no i18n library. Theme (`light`/`dark`) and language are stored in `localStorage` (`ividlab-theme`, `ividlab-lang` — shared with the static pages) and the theme is applied via `data-theme` on `<html>`. Tool/guide listing data lives in `src/data/tools.js` and `src/data/guides.js`.
 
