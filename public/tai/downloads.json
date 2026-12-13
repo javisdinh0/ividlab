@@ -41,9 +41,9 @@
       "vi": "Nối dầm PEB vào cột PEB hoặc dầm vào dầm bằng đoạn dầm chờ và hai bản mã bu-lông. Yêu cầu Tekla 2016 trở lên.",
       "en": "Connects PEB beams to PEB columns or beam to beam with a bracket stub and two bolted plates. Requires Tekla 2016 or newer."
     },
-    "version": "1.71P",
-    "file": "/fordownload/tekla-component/iVidLab.PEBBracket_1.71P.tsep",
-    "saveAs": "iVidLab.PEBBracket_1.71P.tsep",
+    "version": "1.72P",
+    "file": "/fordownload/tekla-component/iVidLab.PEBBracket_1.72P.tsep",
+    "saveAs": "iVidLab.PEBBracket_1.72P.tsep",
     "size": "538 KB",
     "track": "bracket"
   }
