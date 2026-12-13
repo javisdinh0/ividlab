@@ -8,8 +8,8 @@ export const toolsData = [
     category: 'Tekla Plugin',
     tag: 'Tekla Automation',
     description: {
-      vi: 'Plugin dựng cột, kèo, dầm tổ hợp thay đổi tiết diện nhà xưởng tiền chế trong Tekla Structures 2016 – 2024 (cài đặt được trên 2025, 2026): bảng kiểu Excel, xem trước 3D, vẽ và cập nhật hàng loạt. Miễn phí, kích hoạt qua email, mỗi key 180 ngày.',
-      en: 'Tekla Structures 2016 – 2024 plugin (also installs on 2025 and 2026) for modeling tapered built-up PEB columns, rafters and beams: Excel-like table, 3D preview, one-click batch draw and update. Free, activated by email, 180 days per key.'
+      vi: 'Plugin dựng cột, kèo, dầm tổ hợp thay đổi tiết diện nhà xưởng tiền chế trong Tekla Structures 2016 – 2024 (cài đặt được trên 2025, 2026): bảng kiểu Excel, xem trước 3D, vẽ và cập nhật hàng loạt. Miễn phí, kích hoạt tại active.ividlab.com, mỗi key 180 ngày.',
+      en: 'Tekla Structures 2016 – 2024 plugin (also installs on 2025 and 2026) for modeling tapered built-up PEB columns, rafters and beams: Excel-like table, 3D preview, one-click batch draw and update. Free, activated at active.ividlab.com, 180 days per key.'
     },
     status: 'Release',
     license: 'free',

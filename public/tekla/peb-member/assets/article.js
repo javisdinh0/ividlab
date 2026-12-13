@@ -3,9 +3,7 @@
  *  - công tắc Sáng/Tối và nút VN/EN (dùng chung key localStorage với SPA),
  *  - ảnh minh hoạ: phóng to khi bấm; ảnh chưa có thì hiện chỗ trống trên máy dev, ẩn trên site thật,
  *  - hộp Tải về: combobox phiên bản Tekla -> đúng gói .tsep (đọc downloads.json),
- *  - khối Dùng thử / Kích hoạt miễn phí qua email (downloads-*.json có "trialMail"; "free": true = sản phẩm
- *    miễn phí): tự hiện dưới hộp Tải về, soạn sẵn thư có Product Key gửi iViDLab; bot MailBot (repo A-Soft License)
- *    trả lời bằng Active Key,
+ *  - khối Kích hoạt (downloads-*.json có "activation"): dẫn sang active.ividlab.com
  *  - mục "Bài viết khác trong chuyên mục" (đọc posts.json).
  * Theme/ngôn ngữ ban đầu do đoạn script nhỏ trong <head> đặt sẵn để trang không bị nháy.
  */
@@ -36,52 +34,11 @@
       dlWhatsNew: 'Có gì mới trong bản {version}',
       dlError: 'Không tải được danh sách phiên bản. Vui lòng tải lại trang hoặc báo trong nhóm Zalo người dùng.',
       zaloGroup: 'nhóm Zalo người dùng',
-      trialTitle: 'Tự kích hoạt dùng thử 90 ngày',
-      trialIntro: 'Chép Product Key trong cửa sổ License của PEB Tools VN, dán vào ô dưới đây cùng email rồi bấm Nhận key — Active Key hiện ngay, không cần chờ.',
-      trialProductKey: 'Product Key',
-      trialProductKeyHint: 'Dán Product Key (bắt đầu bằng PT1-)',
-      trialEmail: 'Email',
-      trialSubmit: 'Nhận key dùng thử',
-      trialBusy: 'Đang xử lý…',
-      trialDone: 'Active Key dùng thử 90 ngày cho {product}:',
-      trialCopy: 'Chép Active Key',
-      trialNext: 'Dán key này vào ô Active Key trong cửa sổ License rồi bấm Activate.',
-      trialAgain: 'Kích hoạt máy khác',
-      trialAlt: 'Cần dùng thử phần mềm khác của iViDLab? Mở',
-      trialAltLink: 'trang dùng thử',
-      trialNetwork: 'Không kết nối được máy chủ cấp key. Vui lòng thử lại sau.',
-      errEmail: 'Vui lòng nhập email hợp lệ.',
-      errKeyMissing: 'Vui lòng dán Product Key.',
-      errKeyBroken: 'Product Key bị thiếu hoặc thừa ký tự. Hãy bấm Copy trong cửa sổ License của PEB Tools VN rồi dán lại cả chuỗi.',
-      errKeyOther: 'Đây không phải Product Key của PEB Tools VN. Hãy chép Product Key trong cửa sổ License của PEB Tools VN.',
-      errUsedMachine: 'Máy này đã được cấp key dùng thử trước đây. Nếu cần hỗ trợ, vui lòng báo trong nhóm Zalo người dùng.',
-      errUsedEmail: 'Email này đã nhận key dùng thử PEB Tools VN trước đây. Nếu cần hỗ trợ, vui lòng báo trong nhóm Zalo người dùng.',
-      errRateLimit: 'Bạn gửi hơi nhiều yêu cầu. Vui lòng đợi 1 phút rồi thử lại.',
-      errServer: 'Chưa cấp được key ({message}). Vui lòng thử lại sau hoặc báo trong nhóm Zalo người dùng.',
-      mailTitle: 'Dùng thử {days} ngày qua email',
-      mailIntro: 'Trong Tekla mở hộp thoại {product} > tab License, bấm Copy để chép Product Key rồi dán vào ô dưới. Bạn gửi một thư có Product Key tới iViDLab, thư trả lời kèm Active Key sẽ về đúng hộp thư đó trong khoảng 5–10 phút.',
-      mailKeyHint: 'Dán Product Key (bắt đầu bằng {tag}-)',
-      mailNext: 'Tiếp tục',
-      mailErrKey: 'Product Key bị thiếu hoặc thừa ký tự. Hãy bấm Copy trong tab License của {product} rồi dán lại cả chuỗi.',
-      mailErrOther: 'Đây không phải Product Key của {product} (Product Key phải bắt đầu bằng {tag}-).',
-      mailReady: 'Product Key hợp lệ. Chọn cách gửi thư — nội dung đã soạn sẵn, chỉ cần bấm Gửi:',
-      mailApp: 'Mở chương trình mail',
-      mailManual: 'Hoặc tự gửi thư tới {to} với nội dung:',
-      mailCopyAddr: 'Chép địa chỉ',
-      mailCopyBody: 'Chép nội dung thư',
-      mailNote: 'Mỗi máy được dùng thử một lần; key gửi về đúng địa chỉ bạn dùng để gửi thư. Sau 15 phút chưa thấy thư trả lời: xem thư mục Spam, hoặc báo trong nhóm Zalo người dùng.',
-      mailBack: 'Sửa Product Key',
-      mailConsentPre: 'Tôi đồng ý để iViDLab dùng địa chỉ email và Product Key trong thư để cấp, gửi lại và hỗ trợ license. Dữ liệu được lưu trên máy chủ của Google đặt ngoài Việt Nam, xem ',
-      mailConsentLink: 'Chính sách bảo mật',
-      mailConsentHref: '/privacy/#kich-hoat',
-      mailErrConsent: 'Hãy tích ô đồng ý ở trên rồi bấm Tiếp tục.',
-      mailSubject: '{product} trial {tag}',
-      mailBody: 'Xin key dùng thử {product} / {product} trial request\r\n\r\nProduct Key: {key}\r\n\r\nTôi đồng ý để iViDLab xử lý email và Product Key này theo https://ividlab.com/privacy/\r\nI agree to iViDLab processing this email and Product Key under https://ividlab.com/privacy/\r\n\r\n(Thư được đọc tự động — vui lòng giữ nguyên dòng Product Key.)',
-      // Sản phẩm miễn phí ("free": true trong trialMail): thay các chuỗi "dùng thử" ở trên.
-      mailTitleFree: 'Kích hoạt miễn phí {days} ngày qua email',
-      mailNoteFree: 'Mỗi key dùng được {days} ngày; khi còn 7 ngày trở xuống, gửi lại Product Key để nhận key mới (miễn phí). Key gửi về đúng địa chỉ bạn dùng để gửi thư. Sau 15 phút chưa thấy thư trả lời: xem thư mục Spam, hoặc báo trong nhóm Zalo người dùng.',
-      mailSubjectFree: '{product} activation',
-      mailBodyFree: 'Xin key kích hoạt {product} / {product} activation request\r\n\r\nProduct Key: {key}\r\n\r\nTôi đồng ý để iViDLab xử lý email và Product Key này theo https://ividlab.com/privacy/\r\nI agree to iViDLab processing this email and Product Key under https://ividlab.com/privacy/\r\n\r\n(Thư được đọc tự động — vui lòng giữ nguyên dòng Product Key.)',
+      actTitleFree: 'Kích hoạt miễn phí {days} ngày',
+      actTitle: 'Dùng thử {days} ngày',
+      actIntro: 'Trong Tekla mở hộp thoại của plugin > tab License, bấm Copy để chép Product Key. Dán vào trang kích hoạt, chép Active Key rồi dán lại vào tab License và bấm Activate.',
+      actButton: 'Mở active.ividlab.com',
+      actGuide: 'Hướng dẫn có hình',
       copied: '✔ Đã chép'
     },
     en: {
@@ -101,51 +58,11 @@
       dlWhatsNew: "What's new in {version}",
       dlError: 'Could not load the version list. Please reload the page or report it in the Zalo user group.',
       zaloGroup: 'Zalo user group',
-      trialTitle: 'Activate a 90-day trial yourself',
-      trialIntro: 'Copy the Product Key from the PEB Tools VN License window, paste it below with your email and click Get key — the Active Key appears right away, no waiting.',
-      trialProductKey: 'Product Key',
-      trialProductKeyHint: 'Paste the Product Key (starts with PT1-)',
-      trialEmail: 'Email',
-      trialSubmit: 'Get a trial key',
-      trialBusy: 'Working…',
-      trialDone: '90-day trial Active Key for {product}:',
-      trialCopy: 'Copy Active Key',
-      trialNext: 'Paste this key into the Active Key box of the License window, then click Activate.',
-      trialAgain: 'Activate another computer',
-      trialAlt: 'Trying another iViDLab product? Open the',
-      trialAltLink: 'trial page',
-      trialNetwork: 'Could not reach the key server. Please try again later.',
-      errEmail: 'Please enter a valid email address.',
-      errKeyMissing: 'Please paste your Product Key.',
-      errKeyBroken: 'The Product Key is incomplete or has extra characters. Click Copy in the PEB Tools VN License window and paste the whole string again.',
-      errKeyOther: 'This is not a PEB Tools VN Product Key. Copy the Product Key from the PEB Tools VN License window.',
-      errUsedMachine: 'A trial key has already been issued for this computer. If you need help, please ask in the Zalo user group.',
-      errUsedEmail: 'This email has already received a PEB Tools VN trial key. If you need help, please ask in the Zalo user group.',
-      errRateLimit: 'Too many requests. Please wait a minute and try again.',
-      errServer: 'Could not issue a key ({message}). Please try again later or ask in the Zalo user group.',
-      mailTitle: '{days}-day trial by email',
-      mailIntro: 'In Tekla, open the {product} dialog > License tab, click Copy to copy the Product Key and paste it below. You send iViDLab one email with the Product Key; the reply with your Active Key arrives in that same mailbox within about 5–10 minutes.',
-      mailKeyHint: 'Paste the Product Key (starts with {tag}-)',
-      mailNext: 'Continue',
-      mailErrKey: 'The Product Key is incomplete or has extra characters. Click Copy in the {product} License tab and paste the whole string again.',
-      mailErrOther: 'This is not a {product} Product Key (it must start with {tag}-).',
-      mailReady: 'Product Key looks good. Choose how to send the email — it is already written, just click Send:',
-      mailApp: 'Open my mail app',
-      mailManual: 'Or send an email yourself to {to} with this text:',
-      mailCopyAddr: 'Copy address',
-      mailCopyBody: 'Copy email text',
-      mailNote: 'One trial per computer; the key is sent to the address you email from. No reply after 15 minutes? Check your Spam folder, or ask in the Zalo user group.',
-      mailBack: 'Edit Product Key',
-      mailConsentPre: 'I agree that iViDLab may use the email address and Product Key in my email to issue, resend and support my license. The data is stored on Google servers outside Vietnam; see the ',
-      mailConsentLink: 'Privacy policy',
-      mailConsentHref: '/privacy/#activation',
-      mailErrConsent: 'Please tick the consent box above, then click Continue.',
-      mailSubject: '{product} trial {tag}',
-      mailBody: 'Xin key dùng thử {product} / {product} trial request\r\n\r\nProduct Key: {key}\r\n\r\nTôi đồng ý để iViDLab xử lý email và Product Key này theo https://ividlab.com/privacy/\r\nI agree to iViDLab processing this email and Product Key under https://ividlab.com/privacy/\r\n\r\n(Thư được đọc tự động — vui lòng giữ nguyên dòng Product Key.)',
-      mailTitleFree: 'Free {days}-day activation by email',
-      mailNoteFree: 'Each key lasts {days} days; when 7 days or less are left, send your Product Key again for a new key (free). The key is sent to the address you email from. No reply after 15 minutes? Check your Spam folder, or ask in the Zalo user group.',
-      mailSubjectFree: '{product} activation',
-      mailBodyFree: 'Xin key kích hoạt {product} / {product} activation request\r\n\r\nProduct Key: {key}\r\n\r\nTôi đồng ý để iViDLab xử lý email và Product Key này theo https://ividlab.com/privacy/\r\nI agree to iViDLab processing this email and Product Key under https://ividlab.com/privacy/\r\n\r\n(Thư được đọc tự động — vui lòng giữ nguyên dòng Product Key.)',
+      actTitleFree: 'Free {days}-day activation',
+      actTitle: '{days}-day trial',
+      actIntro: "In Tekla open the plugin dialog > License tab and click Copy to copy the Product Key. Paste it on the activation page, copy the Active Key, paste it back into the License tab and click Activate.",
+      actButton: 'Open active.ividlab.com',
+      actGuide: 'Illustrated guide',
       copied: '✔ Copied'
     }
   };
@@ -319,13 +236,6 @@
     let selected = storage.get(TEKLA_CHOICE_KEY) || '';
     if (!data.tekla.some((item) => item.value === selected)) selected = '';
 
-    // Khối dùng thử qua email: giữ Product Key đã dán qua các lần vẽ lại (đổi VI/EN).
-    const mailState = data.trialMail ? { key: '', error: null, ready: '', consent: false } : null;
-    let mailHolder = null;
-    const renderMail = () => {
-      if (mailHolder) mailHolder.replaceChildren(mailTrialCard(data.trialMail, index, mailState, renderMail));
-    };
-
     const render = () => {
       const select = h('select', { id: `tekla-version-${index}` },
         h('option', { value: '', text: t('dlPlaceholder') }),
@@ -363,7 +273,6 @@
       select.addEventListener('change', update);
 
       const notes = data.notes && pick(data.notes);
-      mailHolder = mailState ? h('div', {}) : null;
       box.replaceChildren(...[h('div', { class: 'download-card' },
         h('div', { class: 'download-card__head' },
           h('div', {},
@@ -376,110 +285,28 @@
         button,
         Array.isArray(notes) && notes.length > 0 && h('div', { class: 'whats-new' },
           h('h4', { text: t('dlWhatsNew', { version: data.version }) }),
-          h('ul', {}, notes.map((note) => h('li', { text: note }))))), mailHolder].filter(Boolean));
+          h('ul', {}, notes.map((note) => h('li', { text: note }))))), data.activation && activationCard(data.activation, index)].filter(Boolean));
       update();
-      renderMail();
     };
 
     render();
     langListeners.push(render);
   }
 
-  /* ---------- Dùng thử qua email ("trialMail" trong downloads-*.json) ----------
-   * { "to": hộp thư nhận, "tag": tag Product Key (vd SH1), "days": số ngày, "product": tên hiển thị,
-   *   "free": true nếu sản phẩm miễn phí — đổi tiêu đề, ghi chú và thư soạn sẵn từ "dùng thử" sang "kích hoạt miễn phí" }.
-   * MailBot tìm Product Key ở bất kỳ đâu trong tiêu đề + nội dung thư, nên chữ quanh dòng Product Key đổi được.
-   * Trang chỉ kiểm định dạng + checksum để bắt lỗi chép thiếu sớm; cấp hay không do máy chủ quyết định
-   * (A-Soft License: POST /api/keygen/trial-mail, bot MailBot đọc hộp thư và trả lời). */
-  async function keyChecksum(fp) {
-    // Cùng công thức với plugin (LicMachine.Checksum): 2 byte đầu SHA-256 của vân tay in hoa.
-    if (!window.crypto || !crypto.subtle || typeof TextEncoder === 'undefined') return null;
-    const hash = new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(fp)));
-    return [hash[0], hash[1]].map((b) => b.toString(16).padStart(2, '0')).join('').toUpperCase();
-  }
-
-  async function checkProductKey(raw, tag) {
-    const key = String(raw || '').replace(/\s+/g, '').toUpperCase();
-    if (!key) return { error: 'errKeyMissing' };
-    const m = key.match(/^([A-Z0-9]{2,4})-([0-9A-F]{64})-([0-9A-F]{4})$/);
-    if (!m) return { error: key.startsWith(`${tag}-`) || !/^[A-Z0-9]{2,4}-/.test(key) ? 'mailErrKey' : 'mailErrOther' };
-    if (m[1] !== tag) return { error: 'mailErrOther' };
-    const sum = await keyChecksum(m[2]).catch(() => null);
-    if (sum && sum !== m[3]) return { error: 'mailErrKey' };
-    return { key };
-  }
-
-  function mailTrialCard(cfg, index, state, rerender) {
-    const vars = { product: cfg.product, tag: cfg.tag, days: cfg.days, to: cfg.to };
-    const free = (key) => (cfg.free ? `${key}Free` : key);
-    const head = h('div', { class: 'activate-card__head' },
-      h('div', { class: 'activate-card__icon', 'aria-hidden': 'true', text: '✉️' }),
-      h('div', {},
-        h('h3', { class: 'activate-card__title', text: t(free('mailTitle'), vars) }),
-        h('p', { text: t('mailIntro', vars) })));
-
-    const copyButton = (label, value) => {
-      const btn = h('button', { type: 'button', class: 'btn btn--ghost', text: t(label) });
-      btn.addEventListener('click', async () => {
-        await copyText(value);
-        btn.textContent = t('copied');
-        setTimeout(() => { btn.textContent = t(label); }, 1800);
-      });
-      return btn;
-    };
-
-    let body;
-    if (state.ready) {
-      const subject = t(free('mailSubject'), vars);
-      const text = t(free('mailBody'), { ...vars, key: state.ready });
-      const enc = encodeURIComponent;
-      const links = [
-        [t('mailApp'), `mailto:${cfg.to}?subject=${enc(subject)}&body=${enc(text)}`],
-        ['Gmail', `https://mail.google.com/mail/?view=cm&fs=1&to=${enc(cfg.to)}&su=${enc(subject)}&body=${enc(text)}`],
-        ['Outlook 365', `https://outlook.office.com/mail/deeplink/compose?to=${enc(cfg.to)}&subject=${enc(subject)}&body=${enc(text)}`],
-        ['Outlook.com', `https://outlook.live.com/mail/0/deeplink/compose?to=${enc(cfg.to)}&subject=${enc(subject)}&body=${enc(text)}`]
-      ];
-      const output = h('textarea', { class: 'activate-output', rows: 5, readonly: true });
-      output.value = text;
-      const back = h('button', { type: 'button', class: 'btn btn--ghost', text: t('mailBack') });
-      back.addEventListener('click', () => {
-        state.ready = '';
-        rerender();
-      });
-      body = h('div', { class: 'activate-result', 'aria-live': 'polite' },
-        h('p', { class: 'activate-done', text: t('mailReady') }),
-        h('div', { class: 'activate-actions' }, links.map(([label, href], i) => h('a', {
-          class: `btn ${i === 0 ? 'btn--primary' : 'btn--ghost'}`, href, text: label,
-          target: i > 0 ? '_blank' : null, rel: i > 0 ? 'noopener' : null
-        }))),
-        h('p', { class: 'activate-note', text: t('mailManual', vars) }),
-        output,
-        h('div', { class: 'activate-actions' }, copyButton('mailCopyAddr', cfg.to), copyButton('mailCopyBody', text), back),
-        h('p', { class: 'activate-note', text: t(free('mailNote'), vars) }));
-    } else {
-      const keyId = `mail-trial-key-${index}`;
-      const input = h('textarea', { id: keyId, rows: 2, required: true, spellcheck: 'false', placeholder: t('mailKeyHint', vars) });
-      input.value = state.key;
-      input.addEventListener('input', () => { state.key = input.value; });
-      // Luật BVDLCN 91/2025 Điều 9: đồng ý phải rõ ràng, không tích sẵn; thư gửi đi cũng có dòng đồng ý (bằng chứng kiểm chứng được).
-      const consentBox = h('input', { type: 'checkbox', checked: state.consent || null });
-      consentBox.addEventListener('change', () => { state.consent = consentBox.checked; });
-      body = h('form', { class: 'activate-form' },
-        h('label', { for: keyId, text: 'Product Key' }), input,
-        h('label', { class: 'activate-consent' }, consentBox,
-          h('span', {}, t('mailConsentPre'),
-            h('a', { href: t('mailConsentHref'), target: '_blank', rel: 'noopener', text: t('mailConsentLink') }), '.')),
-        h('button', { type: 'submit', class: 'btn btn--primary', text: t('mailNext') }),
-        state.error && h('p', { class: 'activate-error', role: 'alert', text: t(state.error, vars) }));
-      body.addEventListener('submit', async (e) => {
-        e.preventDefault();
-        const result = await checkProductKey(state.key, cfg.tag);
-        state.error = result.error || (state.consent ? null : 'mailErrConsent');
-        state.ready = state.error ? '' : (result.key || '');
-        rerender();
-      });
-    }
-    return h('div', { class: 'activate-card', id: index ? `dung-thu-email-${index}` : 'dung-thu-email' }, head, body);
+  /* ---------- Kích hoạt ("activation" trong downloads-*.json) ----------
+   * { "tag": tag Product Key (vd CC5), "days": số ngày, "free": true nếu sản phẩm miễn phí }.
+   * Trang chỉ dẫn sang https://active.ividlab.com/; khoá do máy chủ cấp ở đó. */
+  function activationCard(cfg, index) {
+    const vars = { days: cfg.days, tag: cfg.tag };
+    return h('div', { class: 'activate-card', id: index ? `kich-hoat-web-${index}` : 'kich-hoat-web' },
+      h('div', { class: 'activate-card__head' },
+        h('div', { class: 'activate-card__icon', 'aria-hidden': 'true', text: '🔑' }),
+        h('div', {},
+          h('h3', { class: 'activate-card__title', text: t(cfg.free ? 'actTitleFree' : 'actTitle', vars) }),
+          h('p', { text: t('actIntro', vars) }))),
+      h('div', { class: 'activate-actions' },
+        h('a', { class: 'btn btn--primary', href: 'https://active.ividlab.com/', target: '_blank', rel: 'noopener', text: t('actButton') }),
+        h('a', { class: 'btn btn--ghost', href: '/tekla/component/kich-hoat.html', text: t('actGuide') })));
   }
 
   /* ---------- Bài viết khác trong chuyên mục ---------- */

@@ -48,33 +48,18 @@ Gói cài đặt nằm ở `public/fordownload/peb-member/` (chỉ giữ bản m
    để làm `og:image`. Chạy lại bao nhiêu lần cũng được; `-- --dry` để xem trước.
 6. `npm run dev` → kiểm tra `http://localhost:5173/tekla-component/` và trang bài viết, rồi `npm run deploy`.
 
-## Tự kích hoạt dùng thử 90 ngày
+## Kích hoạt (active.ividlab.com)
 
-Khối `<div class="activate-card" id="tu-kich-hoat" data-trial-activate>` (có sẵn trong mẫu, ngay dưới hộp
-Tải về) cho người dùng dán Product Key + email để nhận Active Key 90 ngày ngay trên trang — không cần
-liên hệ. `article.js` gọi cùng API với trang `/trial/` (A-Soft License):
-
-- `POST https://license.ividlab.com/api/keygen/trial` với `productOverride: "PEBToolsVN"` — key PEB dạng
-  cũ (không có tiền tố `PT1-`) vẫn kích hoạt được, key của phần mềm khác bị báo lỗi rõ ràng.
-- Máy chủ chặn trùng theo máy và theo email, giới hạn 5 lần/phút mỗi IP; các lỗi tiếng Anh hay gặp được
-  đổi sang lời dễ hiểu (bảng `TRIAL_ERRORS` + chuỗi `err…` trong `article.js`).
-- CORS chỉ cho `https://ividlab.com` → chạy `npm run dev` bấm Nhận key sẽ báo "Không kết nối được máy chủ",
-  đó là bình thường; muốn thử giao diện thì giả lập `window.fetch` trong DevTools.
-
-## Dùng thử qua email (Shear CC1)
-
-File `downloads-*.json` có trường `trialMail` thì `article.js` tự vẽ khối "Dùng thử N ngày qua email" ngay
-dưới hộp Tải về — mọi bài dùng chung file đó đều có, không phải sửa từng bài (anchor `#dung-thu-email`):
+File `downloads-*.json` có trường `activation` thì `article.js` vẽ khối kích hoạt ngay dưới hộp Tải về,
+dẫn sang https://active.ividlab.com/ và bài `/tekla/component/kich-hoat.html` (anchor `#kich-hoat-web`):
 
 ```json
-"trialMail": { "to": "ividlab.com@gmail.com", "tag": "SH1", "days": 15, "product": "Shear (CC1)" }
+"activation": { "tag": "CC5", "days": 180, "free": true }
 ```
 
-Trang chỉ kiểm định dạng + checksum Product Key (bắt lỗi chép thiếu), rồi soạn sẵn thư (mailto / Gmail /
-Outlook 365 / Outlook.com, kèm nút chép) có tiêu đề chứa tag. Việc cấp key nằm ngoài repo này: bot Apps
-Script trong hộp thư đọc thư và gọi `POST /api/keygen/trial-mail` — mã nguồn + cách cài ở repo A-Soft
-License, thư mục `MailBot/`. `days` chỉ để hiển thị; số ngày thật do máy chủ quyết định — đổi thì sửa cả hai.
-**Chỉ bật `trialMail` khi bot đã chạy**, nếu không khách gửi thư mà không ai trả lời.
+Khách dán Product Key vào trang, nhận Active Key. Máy chủ và quy tắc (thời hạn, gia hạn, hạn mức) nằm ở
+repo A-Soft License (`Activation/WebActivation.cs`, `Program.cs`). Web chỉ cấp cho: Shear11A, CC2–CC8,
+PEBToolsVN, Handrail. Không còn hướng dẫn kích hoạt qua email.
 
 ## Bài hướng dẫn tổng hợp + lịch sử phiên bản (link trong thư cấp key)
 
