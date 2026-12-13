@@ -1,6 +1,6 @@
 {
-  "version": "2.8P",
-  "released": "2026-12-05",
+  "version": "2.10P",
+  "released": "2026-12-13",
   "guide": "/tekla/component/peb-rafter-base.html",
   "baseUrl": "/fordownload/tekla-component/",
   "title": {
@@ -9,9 +9,9 @@
   },
   "packages": {
     "rafterbase": {
-      "file": "iVidLab.PEBRafterBase_2.8P.tsep",
-      "size": "522 KB",
-      "bytes": 534862,
+      "file": "iVidLab.PEBRafterBase_2.10P.tsep",
+      "size": "523 KB",
+      "bytes": 535389,
       "range": "2016 – 2026"
     }
   },
@@ -31,6 +31,8 @@
   ],
   "notes": {
     "vi": [
+      "2.10P: kích hoạt license qua trang active.ividlab.com; phần dựng hình không đổi.",
+      "2.9P: Sửa lỗi nhập độ dày không có tác dụng: chọn \"User defined\" cho gân 7 (chiều dày, chiều rộng) và tấm phủ 2 (chiều dày) nay được lưu vào liên kết. Liên kết đặt từ bản cũ cần chọn lại rồi Modify.",
       "Gối kèo dốc lên đầu cột bê tông bằng bản mã nằm ngang: cắt đầu kèo, tấm phủ, gân, bu lông neo, bản đệm, cảnh báo bố trí.",
       "2.8: kèo ngắn thì tự nối thêm cánh trên tới đúng đoạn nhô Flange proj. (hoặc bằng mặt tấm phủ khi không có gân eaves), chạy cả với PEB 1.4; đã cài 2.6/2.7 thì cài đè được.",
       "2.7: nhóm iViDLab trong danh mục khớp các gói iViDLab khác (có Crane Surge (CC6)); đã cài 2.6 thì cài đè được, không cần gỡ.",
@@ -39,6 +41,8 @@
       "Một gói cho Tekla 2016 – 2026."
     ],
     "en": [
+      "2.10P: license activation through active.ividlab.com; modelling is unchanged.",
+      "2.9P: Fixes typed thickness having no effect: \"User defined\" for stiffener 7 (thickness, width) and cover plate 2 (thickness) is now saved with the connection. For connections placed with an older version, select it again and press Modify.",
       "Seats a sloped rafter on a concrete column with a horizontal base plate: end cuts, cover plate, stiffeners, anchor bolts, washer plates, layout warnings.",
       "2.8: a short rafter now gets its top flange extended to the Flange proj. (or flush with the cover plate when there is no eaves stiffener), also with PEB 1.4; installs over 2.6/2.7.",
       "2.7: the iViDLab catalogue group now matches the other iViDLab packages (includes Crane Surge (CC6)); installs over 2.6 without uninstalling.",

@@ -1,6 +1,6 @@
 {
-  "version": "1.06P",
-  "released": "2026-12-03",
+  "version": "1.07P",
+  "released": "2026-12-13",
   "guide": "/tekla/component/x-brace-stiff-to-stiff.html",
   "baseUrl": "/fordownload/tekla-component/",
   "title": {
@@ -9,9 +9,9 @@
   },
   "packages": {
     "xbrace": {
-      "file": "iVidLab.XBraceStiffToStiff_1.06P.tsep",
+      "file": "iVidLab.XBraceStiffToStiff_1.07P.tsep",
       "size": "150 KB",
-      "bytes": 153639,
+      "bytes": 153833,
       "range": "2016+"
     }
   },
@@ -83,6 +83,7 @@
   ],
   "notes": {
     "vi": [
+      "1.07P: kích hoạt license qua trang active.ividlab.com; phần dựng hình không đổi.",
       "Giằng chữ X thép góc / thép dẹt nối sườn hai dầm song song, có bản đệm và bu-lông giữa.",
       "1.06P: component nằm trong nhóm iViDLab của Applications & components.",
       "1.05P: sửa chữ bị đè ở tiêu đề cột Finish (tab Parts) trong Tekla 2017; các tab dùng nền xám như hộp thoại Tekla.",
@@ -91,6 +92,7 @@
       "Yêu cầu Tekla 2016 trở lên."
     ],
     "en": [
+      "1.07P: license activation through active.ividlab.com; modelling is unchanged.",
       "Angle / flat-bar X-bracing between the stiffeners of two parallel beams, with a filler plate and a middle bolt.",
       "1.06P: the component now appears in the iViDLab group of Applications & components.",
       "1.05P: fixes overlapping text in the Finish column header (Parts tab) in Tekla 2017; tabs now use the grey Tekla dialog background.",

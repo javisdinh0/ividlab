@@ -1,6 +1,6 @@
 {
-  "version": "1.68P",
-  "released": "2026-12-03",
+  "version": "1.71P",
+  "released": "2026-12-13",
   "guide": "/tekla/component/peb-bracket.html",
   "baseUrl": "/fordownload/tekla-component/",
   "title": {
@@ -9,9 +9,9 @@
   },
   "packages": {
     "bracket": {
-      "file": "iVidLab.PEBBracket_1.68P.tsep",
+      "file": "iVidLab.PEBBracket_1.71P.tsep",
       "size": "538 KB",
-      "bytes": 550878,
+      "bytes": 551037,
       "range": "2016+"
     }
   },
@@ -82,10 +82,14 @@
   ],
   "notes": {
     "vi": [
+      "1.71P: kích hoạt license qua trang active.ividlab.com; phần dựng hình không đổi.",
+      "1.70P: Dầm vào bụng cột: offset Width nay cho phép tới mép cánh dầm (trước bị chặn ở 40% bề rộng bụng cột nên không cắt hết cánh bracket); nới 4 ô Yes/No chamfer ở Joint 1 để không bị cắt chữ.",
       "Nối dầm PEB vào cột PEB (hoặc dầm vào dầm) bằng đoạn dầm chờ và hai bản mã bu-lông.",
       "Yêu cầu Tekla 2016 trở lên."
     ],
     "en": [
+      "1.71P: license activation through active.ividlab.com; modelling is unchanged.",
+      "1.70P: Beam to column web: the Width offset can now reach the edge of the beam flange (it used to be capped at 40% of the column web depth, so the bracket flange was not fully trimmed); the four Yes/No chamfer boxes on Joint 1 are wider so the text is no longer clipped.",
       "Connects PEB beams to PEB columns (or beam to beam) with a bracket stub and two bolted plates.",
       "Requires Tekla 2016 or newer."
     ]
