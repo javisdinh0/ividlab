@@ -25,5 +25,5 @@ Dữ liệu cũ trong Firestore project `ividlab-rficonsole` (`trafficHits`, `si
   Facebook, Tekla… thì được.
 - `npm run build` chạy `scripts/check-no-tracking.cjs` ở cuối: build **thất bại** nếu `dist/` có quảng cáo, công cụ
   thống kê, Google Fonts, SDK mạng xã hội hay tài nguyên tải từ ngoài. Sửa theo thông báo rồi build lại.
-- Còn lại duy nhất: GitHub Pages ghi IP khách vào nhật ký bảo mật của GitHub (iViDLab không nhận). Muốn hết hẳn
-  thì chuyển web sang máy chủ đặt tại Việt Nam (mức 2).
+- Từ 13/12/2026 website chạy trên máy chủ đặt tại Việt Nam (mức 2), không ghi nhật ký truy cập; không còn phục vụ qua
+  GitHub Pages.
