@@ -1,43 +1,43 @@
 {
-  "version": "1.3.30",
-  "released": "2026-11-15",
+  "version": "1.3.31",
+  "released": "2026-12-13",
   "guide": "/tekla/peb-member/gioi-thieu-peb-member.html",
   "baseUrl": "/fordownload/peb-member/",
   "packages": {
     "2016": {
-      "file": "PEBToolsVN_2016_v1.3.30.tsep",
-      "size": "712 KB",
-      "bytes": 729264,
+      "file": "PEBToolsVN_2016_v1.3.31.tsep",
+      "size": "713 KB",
+      "bytes": 729687,
       "range": "2016 / 2016i"
     },
     "2017": {
-      "file": "PEBToolsVN_2017_v1.3.30.tsep",
-      "size": "708 KB",
-      "bytes": 725136,
+      "file": "PEBToolsVN_2017_v1.3.31.tsep",
+      "size": "709 KB",
+      "bytes": 725605,
       "range": "2017 / 2017i"
     },
     "2018": {
-      "file": "PEBToolsVN_2018_v1.3.30.tsep",
+      "file": "PEBToolsVN_2018_v1.3.31.tsep",
       "size": "709 KB",
-      "bytes": 725648,
+      "bytes": 726095,
       "range": "2018 / 2018i"
     },
     "2019": {
-      "file": "PEBToolsVN_2019_v1.3.30.tsep",
-      "size": "712 KB",
-      "bytes": 729238,
+      "file": "PEBToolsVN_2019_v1.3.31.tsep",
+      "size": "713 KB",
+      "bytes": 729655,
       "range": "2019 / 2019i"
     },
     "2020": {
-      "file": "PEBToolsVN_2020_v1.3.30.tsep",
+      "file": "PEBToolsVN_2020_v1.3.31.tsep",
       "size": "724 KB",
-      "bytes": 741245,
+      "bytes": 741697,
       "range": "2020"
     },
     "2021_Higher": {
-      "file": "PEBToolsVN_2021_Higher_v1.3.30.tsep",
+      "file": "PEBToolsVN_2021_Higher_v1.3.31.tsep",
       "size": "1.34 MB",
-      "bytes": 1408806,
+      "bytes": 1409690,
       "range": "2021 – 2026"
     }
   },
@@ -108,11 +108,13 @@
   ],
   "notes": {
     "vi": [
+      "1.3.31: cửa sổ License kích hoạt qua trang active.ividlab.com; chức năng không đổi.",
       "Bảng PEB Member thao tác như Excel: Ctrl+A/C/X/V theo từng ô, chọn (Shift, Ctrl hoặc kéo chuột), copy và dán cả hàng, dán vùng ô từ Excel.",
       "Di chuyển bằng mũi tên, Enter, Ctrl+mũi tên, Shift để chọn vùng; kéo điền (Prefix tự tăng số), Ctrl+D, Ctrl+R.",
       "Ctrl+Z hoàn tác, Esc huỷ chỉnh sửa; cột Type gợi ý tự điền khi gõ."
     ],
     "en": [
+      "1.3.31: the License window activates through active.ividlab.com; features are unchanged.",
       "The PEB Member table works like Excel: per-cell Ctrl+A/C/X/V, select rows (Shift, Ctrl or drag), copy and paste whole rows, paste a block of cells from Excel.",
       "Move with the arrows, Enter, Ctrl+arrows and Shift to select a range; drag-fill (a Prefix counts up), Ctrl+D, Ctrl+R.",
       "Ctrl+Z undo, Esc cancels an edit; the Type column autocompletes as you type."
