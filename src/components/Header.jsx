@@ -2,7 +2,7 @@ import React, { useEffect, useRef } from 'react';
 
 const NAV_LABEL = { all: 'home', tools: 'tools', guides: 'guides', 'tekla-component': 'teklacomponent', about: 'about' };
 
-export default function Header({ activeTab, setActiveTab, routes, lang, setLang, theme, setTheme, t }) {
+export default function Header({ activeTab, setActiveTab, routes, lang, setLang, theme, setTheme, t, children }) {
   const navRef = useRef(null);
 
   // Link thật (crawler lần theo được, Ctrl/chuột giữa mở tab mới); bấm thường thì đổi tab tại chỗ.
@@ -33,7 +33,7 @@ export default function Header({ activeTab, setActiveTab, routes, lang, setLang,
       <div className="container site-header__inner">
         {/* Clean iViDLab Brand Title */}
         <a href="/" className="site-brand" onClick={go('all')}>
-          iViD<span style={{ color: 'var(--accent-blue)' }}>Lab</span>
+          iViD<span className="brand-lab" style={{ color: 'var(--accent-blue)' }}>Lab</span>
         </a>
 
         {/* Navigation */}
@@ -71,6 +71,7 @@ export default function Header({ activeTab, setActiveTab, routes, lang, setLang,
           </button>
         </div>
       </div>
+      {children}
     </header>
   );
 }

@@ -1,9 +1,11 @@
 import React from 'react';
 
-export default function Hero({ t }) {
+export default function Hero({ t, greeting }) {
   return (
     <section style={{ padding: '5rem 0 3.5rem 0' }}>
       <div className="container">
+        {greeting && <p className="noel-greeting">🎄 {greeting}</p>}
+        {greeting && <br />}
         <div className="section-label">
           {t.hero.badge}
         </div>

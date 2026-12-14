@@ -23,7 +23,7 @@ export default function Footer({ t }) {
           fontWeight: 800,
           color: 'var(--text-ink)'
         }}>
-          iViD<span style={{ color: 'var(--accent-blue)' }}>Lab</span>
+          iViD<span className="brand-lab" style={{ color: 'var(--accent-blue)' }}>Lab</span>
         </div>
 
         <p style={{

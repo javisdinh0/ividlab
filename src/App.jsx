@@ -10,6 +10,7 @@ import Footer from './components/Footer';
 import { translations } from './i18n/translations';
 import ROUTES from './routes.json';
 import './index.css';
+import { useNoel, Lights, Snow, Skyline, NoelToggle, newYear } from './noel';
 
 const ORIGIN = 'https://ividlab.com';
 const HOME_TITLE = 'iViDLab — BIM & Steel Structure Tools'; // khớp <title> trong index.html
@@ -39,6 +40,7 @@ export default function App({ initialTab, initialPostLists }) {
   const isFirstTabSync = useRef(true);
 
   const t = translations[lang];
+  const noel = useNoel();
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
@@ -89,12 +91,14 @@ export default function App({ initialTab, initialPostLists }) {
         theme={theme}
         setTheme={setTheme}
         t={t}
-      />
+      >
+        {noel.on && <Lights />}
+      </Header>
 
       <main style={{ flex: 1 }}>
         {activeTab === 'all' && (
           <>
-            <Hero t={t} />
+            <Hero t={t} greeting={noel.on && t.noel.greeting.replace('{year}', newYear())} />
             <HomeHighlights t={t} lang={lang} initialLists={initialPostLists} />
             <div className="divider" style={{ marginTop: '2rem' }} />
             <ToolsSection t={t} lang={lang} />
@@ -130,7 +134,10 @@ export default function App({ initialTab, initialPostLists }) {
         )}
       </main>
 
+      {noel.on && <Skyline />}
       <Footer t={t} />
+      {noel.on && <Snow />}
+      {noel.season && <NoelToggle on={noel.on} onToggle={noel.toggle} t={t} />}
     </div>
   );
 }
