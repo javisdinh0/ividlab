@@ -8,6 +8,7 @@ const KEY = 'ividlab-noel';
 
 // Mùa lễ: từ 14/12 đến hết 2/1 (giờ máy người xem). Ngoài mùa không hiện gì, kể cả nút.
 export function inSeason(now = new Date()) {
+  if (typeof window !== 'undefined' && window.__ividlabTet) return false; // đang xem trước giao diện Tết (public/tet.js)
   const m = now.getMonth(), d = now.getDate();
   return (m === 11 && d >= 14) || (m === 0 && d <= 2);
 }
