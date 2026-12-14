@@ -206,7 +206,7 @@ export const translations = {
       content_1: 'iViDLab is a team of civil and structural engineers passionate about design automation applications. Leveraging AI and Vibe Code capabilities, we aim to build truly useful tools that reduce engineering time, streamline operations, minimize errors, and enhance design quality.'
     },
     noel: {
-      greeting: 'Merry Christmas and a happy {year}',
+      greeting: 'Merry Christmas and a Happy New Year {year}',
       off: 'Hide decorations',
       on: '🎄 Show decorations'
     },
