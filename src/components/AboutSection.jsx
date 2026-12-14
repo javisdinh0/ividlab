@@ -25,28 +25,10 @@ export default function AboutSection({ t }) {
             lineHeight: '1.85',
             color: 'var(--text-ink)',
             fontFamily: 'var(--font-body)',
-            marginBottom: '1.5rem'
+            margin: 0
           }}>
             {t.about.content_1}
           </p>
-
-          <div style={{
-            borderLeft: '3px solid var(--accent-blue)',
-            paddingLeft: '1.25rem',
-            marginTop: '1.5rem',
-            backgroundColor: 'var(--accent-blue-light)',
-            padding: '1.25rem 1.5rem',
-            borderRadius: '0 8px 8px 0'
-          }}>
-            <p style={{
-              fontSize: '1rem',
-              lineHeight: '1.7',
-              color: 'var(--text-ink)',
-              fontWeight: 500
-            }}>
-              {t.about.content_2}
-            </p>
-          </div>
         </div>
       </div>
     </section>

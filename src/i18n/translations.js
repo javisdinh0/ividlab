@@ -95,8 +95,7 @@ export const translations = {
     about: {
       badge: 'ABOUT // IVIDLAB',
       title: 'Giới thiệu về iViDLab',
-      content_1: 'iViDLab là nhóm kỹ sư xây dựng có đam mê với các ứng dụng tự động thiết kế xây dựng. Với sự ra đời và hỗ trợ của AI cùng khả năng Vibe Code tuyệt vời hỗ trợ, chúng tôi mong muốn ngày càng có nhiều công cụ thực sự hữu ích giúp giảm thời gian, tối ưu thao tác, giảm thiểu sai sót và nâng cao chất lượng sản phẩm thiết kế.',
-      content_2: 'Nhóm hoạt động phi lợi nhuận phục vụ cộng đồng trên cơ sở tuân thủ tuyệt đối quy định và luật pháp về sở hữu trí tuệ và bản quyền.'
+      content_1: 'iViDLab là nhóm kỹ sư xây dựng có đam mê với các ứng dụng tự động thiết kế xây dựng. Với sự ra đời và hỗ trợ của AI cùng khả năng Vibe Code tuyệt vời hỗ trợ, chúng tôi mong muốn ngày càng có nhiều công cụ thực sự hữu ích giúp giảm thời gian, tối ưu thao tác, giảm thiểu sai sót và nâng cao chất lượng sản phẩm thiết kế.'
     },
     footer: {
       rights: '© 2026 iViDLab. All rights reserved.',
@@ -199,8 +198,7 @@ export const translations = {
     about: {
       badge: 'ABOUT // IVIDLAB',
       title: 'About iViDLab',
-      content_1: 'iViDLab is a team of civil and structural engineers passionate about design automation applications. Leveraging AI and Vibe Code capabilities, we aim to build truly useful tools that reduce engineering time, streamline operations, minimize errors, and enhance design quality.',
-      content_2: 'Our team operates on a non-profit basis serving the engineering community, strictly complying with intellectual property and copyright laws.'
+      content_1: 'iViDLab is a team of civil and structural engineers passionate about design automation applications. Leveraging AI and Vibe Code capabilities, we aim to build truly useful tools that reduce engineering time, streamline operations, minimize errors, and enhance design quality.'
     },
     footer: {
       rights: '© 2026 iViDLab. All rights reserved.',
