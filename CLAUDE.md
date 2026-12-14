@@ -26,7 +26,7 @@ There is no test suite and no lint config in this repo.
 
 Runs `scripts/deploy.cjs`: builds `dist/`, refuses to proceed if any `.rules`/`.gs`/`.md` leaked into it, replaces the content of a temp `gh-pages` worktree with the new `dist/`, and commits+pushes only if something actually changed.
 
-**Hosting (since 2026-12-13):** `ividlab.com` is no longer served by GitHub Pages. It runs on a server in Vietnam (Caddy, no access logs) that pulls the `gh-pages` branch every 2 minutes, so `npm run deploy` is unchanged; check the live site 2–3 minutes after deploying. Server notes live outside this repo: `_migration\phap-ly\vps\README.md`. The `/privacy/` page describes this hosting — keep it in step if the hosting changes.
+**Hosting (since 2026-12-13):** `ividlab.com` is no longer served by GitHub Pages. It runs on a server in Vietnam (Caddy, no stored access logs; only per-day view/download totals, `asoft-license/selfhost/web-count/`) that pulls the `gh-pages` branch every 2 minutes, so `npm run deploy` is unchanged; check the live site 2–3 minutes after deploying. Server notes live outside this repo: `_migration\phap-ly\vps\README.md`. The `/privacy/` page describes this hosting — keep it in step if the hosting changes.
 
 The repo previously shipped the `gh-pages` npm package for this (`gh-pages -d dist`), which is **removed now** — it spawned `git` via `child_process.spawn()` with piped (non-inherited) stdio, which broke Git Credential Manager on this machine (`fatal: Cannot prompt because user interactivity has been disabled`) even though the exact same `git push` succeeds when run directly in a shell. `scripts/deploy.cjs` spawns git with `stdio: 'inherit'` instead, which fixes it — keep that when touching the script.
 

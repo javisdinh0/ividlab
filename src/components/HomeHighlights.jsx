@@ -4,7 +4,7 @@ import { SOURCES } from './PebMemberSection';
 
 // Hai khối trên trang chủ: bài mới đăng nhất và công cụ nổi bật.
 // "Mới nhất" tính từ posts.json (có ngày ISO) và guides.js (chỉ có tháng/năm, quy về ngày 1).
-// Website không đếm lượt xem hay lượt tải (không thu thập dữ liệu khách), nên không có khối "đọc nhiều / tải nhiều".
+// Số lượt xem/tải chỉ cộng ở máy chủ (không đưa lên trang), nên không có khối "đọc nhiều / tải nhiều".
 
 const COUNT = 6;
 
