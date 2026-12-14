@@ -1,0 +1,207 @@
+/* Menu và nền dùng chung cho các trang tĩnh, khớp với đầu trang của trang chính (src/index.css).
+   Đổi kiểu menu ở src/index.css thì đổi cả ở đây. Trang trí Giáng sinh dùng chung: noel.css + site-chrome.js. */
+
+.site-header,
+.noel-skyline,
+.noel-toggle {
+  --bg-card: #FFFFFF;
+  --text-ink: #2B4E64;
+  --text-muted: #4F7C91;
+  --border-rule: #6F9AAB;
+  --accent-blue: #2E6583;
+  --header-bg: rgba(162, 191, 199, 0.92);
+  --font-body: 'Be Vietnam Pro', sans-serif;
+}
+[data-theme="dark"] .site-header,
+[data-theme="dark"] .noel-skyline,
+[data-theme="dark"] .noel-toggle {
+  --bg-card: #223B4B;
+  --text-ink: #F0F6F8;
+  --text-muted: #A2BFC7;
+  --border-rule: #365B6F;
+  --accent-blue: #6F9AAB;
+  --header-bg: rgba(24, 43, 55, 0.92);
+}
+[data-noel] .site-header,
+[data-noel] .noel-skyline { --accent-blue: #b23a48; }
+[data-noel][data-theme="dark"] .site-header,
+[data-noel][data-theme="dark"] .noel-skyline { --accent-blue: #e0707c; }
+[data-noel] footer .brand-lab { color: #b23a48 !important; }
+[data-noel][data-theme="dark"] footer .brand-lab { color: #e0707c !important; }
+
+/* Cùng một màu nền trên mọi trang */
+html { background-color: #A2BFC7; overflow-x: clip; }
+html[data-theme="dark"] { background-color: #182B37; }
+
+/* ---------- Đầu trang ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--header-bg);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-rule);
+  padding: 1rem 0;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: left;
+  transition: background-color 0.3s ease;
+}
+.site-header *,
+.site-header *::before,
+.site-header *::after { box-sizing: border-box; }
+
+.site-header .site-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.site-header a.site-brand {
+  flex-shrink: 0;
+  margin: 0;
+  font-family: 'Plus Jakarta Sans', 'Be Vietnam Pro', sans-serif;
+  font-size: 1.45rem;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  color: var(--text-ink);
+  text-decoration: none;
+}
+.site-header .brand-lab { color: var(--accent-blue); }
+
+.site-header .site-nav {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 0.25rem 1rem;
+  min-width: 0;
+  margin: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.site-header .site-nav::-webkit-scrollbar { display: none; }
+
+.site-header a.nav-link {
+  position: relative;
+  flex-shrink: 0;
+  white-space: nowrap;
+  padding: 0.4rem 0;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+.site-header a.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  border-radius: 2px;
+  background-color: var(--accent-blue);
+  transform: scaleX(0);
+  transition: transform 0.2s ease;
+}
+.site-header a.nav-link:hover { color: var(--text-ink); text-decoration: none; }
+.site-header a.nav-link[aria-current] { color: var(--text-ink); font-weight: 700; }
+.site-header a.nav-link[aria-current]::after { transform: scaleX(1); }
+
+/* Chữ VI/EN trong menu: thắng các luật data-lang riêng của từng nhóm trang */
+html:not(.lang-en) .site-header [data-lang="en"],
+html.lang-en .site-header [data-lang="vi"] { display: none !important; }
+html:not(.lang-en) .site-header [data-lang="vi"],
+html.lang-en .site-header [data-lang="en"] { display: inline !important; }
+
+.site-header .site-header__toggles {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-shrink: 0;
+}
+
+.site-header button.toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0.35rem 0.75rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-rule);
+  border-radius: 20px;
+  box-shadow: none;
+  color: var(--text-ink);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.6;
+  cursor: pointer;
+  transform: none;
+  transition: border-color 0.2s ease;
+}
+.site-header button.toggle-btn:hover { border-color: var(--accent-blue); transform: none; }
+
+.site-header button.theme-switch {
+  position: relative;
+  flex-shrink: 0;
+  width: 52px;
+  height: 28px;
+  margin: 0;
+  padding: 0;
+  border: none;
+  border-radius: 999px;
+  background: var(--border-rule);
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+.site-header button.theme-switch:hover { background: var(--text-muted); }
+.site-header button.theme-switch[aria-checked="true"] { background: var(--accent-blue); }
+.site-header .theme-switch-thumb {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--bg-card);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  line-height: 1;
+  transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.site-header [aria-checked="true"] .theme-switch-thumb { transform: translateX(24px); }
+
+/* Màn hẹp: logo + nút gạt một hàng, menu xuống hàng dưới và cuộn ngang */
+@media (max-width: 1240px) {
+  .site-header { padding: 0.7rem 0 0.35rem; }
+  .site-header .site-header__inner { flex-wrap: wrap; }
+  .site-header .site-nav {
+    order: 3;
+    flex-basis: 100%;
+    mask-image: linear-gradient(to right, #000 calc(100% - 2rem), transparent);
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 2rem), transparent);
+    padding-right: 2rem;
+  }
+}
+
+/* ---------- Trang có thân hẹp (bài hướng dẫn AutoCAD): thân trang rộng hết cỡ, nội dung nằm trong .page-wrap ---------- */
+body.has-page-wrap { max-width: none !important; margin: 0 !important; padding: 0 !important; }
+.page-wrap { max-width: var(--wrap, 940px); margin: 0 auto; padding: 30px 20px; }
+.page-wrap .noel-skyline { margin-inline: calc(50% - 50vw); }
+
+/* Cảnh cuối trang đứng ngay trên chân trang của trang tĩnh */
+.noel-skyline { margin-bottom: 0; }
+
+@media print { .site-header { position: static; } }
+@media (max-width: 640px) { .page-wrap { padding: 15px 10px; } }

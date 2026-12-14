@@ -1,8 +1,7 @@
 // Trang trí Giáng sinh cho SPA: dây đèn, tuyết rơi, khung nhà thép và cây thông cuối trang, mũ trên chữ "Lab"
-// (noel.css). Tự bật trong mùa lễ, tự tắt sau đó; người xem tắt/bật bằng nút ở góc trái dưới.
+// (public/noel.css, nạp ở index.html; trang tĩnh dùng public/site-chrome.js). Tự bật trong mùa lễ, tự tắt sau đó; người xem tắt/bật bằng nút ở góc trái dưới.
 // Mọi hình tự vẽ, không tải gì từ ngoài, không chặn bấm chuột.
 import { useEffect, useRef, useState } from 'react';
-import './noel.css';
 
 const COLORS = ['#e5484d', '#f5b731', '#2fa36b', '#4cb3e6'];
 const KEY = 'ividlab-noel';
