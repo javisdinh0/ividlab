@@ -74,7 +74,7 @@
           <h1>2V Purlin Bracing (CC4) – giằng chéo chữ X giữa các xà gồ</h1>
           <p class="lead">Chọn các xà gồ liên tiếp trên mái, component tự dựng giữa từng cặp xà gồ kề nhau một cụm giằng chữ X: hai thanh V bằng thép góc, klip bắt vào bụng xà gồ và bu-lông. Một gói <code>.tsep</code>, cài được trên Tekla 2016 – 2026.</p>
           <ul class="meta-row">
-            <li>Phiên bản 1.58P</li>
+            <li>Phiên bản 1.59P</li>
             <li>Cập nhật 10/12/2026</li>
             <li>Tekla Structures 2016 – 2026</li>
           </ul>
@@ -127,6 +127,7 @@
           <li>Đóng hẳn Tekla Structures (kể cả tiến trình chạy nền) rồi tải gói <code>.tsep</code> ở mục <a href="#tai-ve">Tải về</a>.</li>
           <li>Mở <strong>Extension Manager</strong> của Tekla, chọn <em>Install / Import</em> và chỉ tới file <code>.tsep</code> vừa tải.</li>
           <li>Mở Tekla, vào <strong>Applications &amp; components</strong> → nhóm <strong>iViDLab</strong> → <strong>2V Purlin Bracing (CC4)</strong> (bản 1.52 trở về trước: <em>2V Cross Anti-Sag Roof</em>).</li>
+          <li>Từ bản 1.59P, chèn component khi chưa kích hoạt sẽ hiện thông báo rồi mở sẵn hộp thoại ở tab <strong>License</strong>.</li>
           <li>Từ bản 1.55 cần license <strong>miễn phí 180 ngày</strong>: tab <strong>License</strong> → <strong>Copy</strong> Product Key, dán vào <a href="https://active.ividlab.com/" target="_blank" rel="noopener">active.ividlab.com</a> để lấy Active Key, dán Active Key vào hộp thoại rồi bấm <strong>Activate</strong>. Chi tiết: <a href="/tekla/component/cap-nhat-2v-purlin-bracing-cc4-1-55.html#license">bài cập nhật 1.55</a>.</li>
         </ol>
         <div class="callout callout--warn"><p>⚠️ Luôn đóng Tekla trước khi cài hoặc thay gói. Tekla giữ DLL đã nạp đến khi đóng hẳn, nên cài khi Tekla đang chạy có thể vẫn chạy bản cũ.</p></div>
@@ -202,6 +203,7 @@
           <table class="version-history">
             <thead><tr><th>Phiên bản</th><th>Ngày</th><th>Sửa lỗi, nâng cấp</th></tr></thead>
             <tbody>
+              <tr><td><strong>1.59P</strong></td><td>14/12/2026</td><td>Chưa kích hoạt thì chèn component sẽ hiện thông báo rồi mở hộp thoại ở tab <strong>License</strong>, không còn lặng lẽ để lại liên kết rỗng; phần dựng hình không đổi.</td></tr>
               <tr><td><strong>1.58P</strong></td><td>13/12/2026</td><td>Kích hoạt license qua trang <a href="https://active.ividlab.com/" target="_blank" rel="noopener">active.ividlab.com</a> (hộp thoại và thông báo có link); phần dựng hình không đổi.</td></tr>
               <tr><td><strong>1.57P</strong></td><td>10/12/2026</td><td>Hàng lỗ bu-lông trên bụng xà gồ nằm đúng vị trí hàng (một hàng giữa nhịp: đúng trung điểm xà gồ; 1.56 lệch khoảng 19 mm). Gồm các sửa của 1.56: lỗ bu-lông thanh V cố định trên klip nên các klip giống nhau (cùng số) dù bước hay độ nghiêng xà gồ lệch vài mm; xếp xà gồ theo mặt cắt, hết lỗi giằng nối nhầm xà gồ trên mái phẳng; không chọn cấu kiện tham chiếu thì cụm giằng nằm giữa đoạn chung của các xà gồ. Liên kết cũ khi Modify sẽ dịch lỗ theo vị trí mới.</td></tr>
               <tr><td><strong>1.55P</strong></td><td>01/12/2026</td><td>Tên mới 2V Purlin Bracing (CC4), thêm tab About và License; cần license miễn phí 180 ngày; hình học không đổi. Phải gỡ gói cũ "iVidLab 2V Cross Anti-Sag Roof" trước khi cài. <a href="cap-nhat-2v-purlin-bracing-cc4-1-55.html">Bài cập nhật →</a></td></tr>
@@ -221,7 +223,7 @@
           <h1>2V Purlin Bracing (CC4) – X bracing between purlins</h1>
           <p class="lead">Pick consecutive purlins on the roof and the component builds an X brace between each pair of adjacent purlins: two angle diagonals, clips fixed to the purlin webs, and bolts. One <code>.tsep</code> package for Tekla 2016 – 2026.</p>
           <ul class="meta-row">
-            <li>Version 1.58P</li>
+            <li>Version 1.59P</li>
             <li>Updated 10 Dec 2026</li>
             <li>Tekla Structures 2016 – 2026</li>
           </ul>
@@ -274,6 +276,7 @@
           <li>Fully close Tekla Structures (including background processes), then download the <code>.tsep</code> package from <a href="#tai-ve">Download</a>.</li>
           <li>Open Tekla's <strong>Extension Manager</strong>, choose <em>Install / Import</em> and select the downloaded <code>.tsep</code>.</li>
           <li>Start Tekla and open <strong>Applications &amp; components</strong> → group <strong>iViDLab</strong> → <strong>2V Purlin Bracing (CC4)</strong> (1.52 and older: <em>2V Cross Anti-Sag Roof</em>).</li>
+          <li>From 1.59P, inserting the component before activation shows a message and opens the dialog on the <strong>License</strong> tab.</li>
           <li>From 1.55 a <strong>free 180-day</strong> license is needed: <strong>License</strong> tab → <strong>Copy</strong> the Product Key, paste it at <a href="https://active.ividlab.com/" target="_blank" rel="noopener">active.ividlab.com</a> to get the Active Key, paste that into the dialog and click <strong>Activate</strong>. Details: <a href="/tekla/component/cap-nhat-2v-purlin-bracing-cc4-1-55.html#license-en">1.55 release notes</a>.</li>
         </ol>
         <div class="callout callout--warn"><p>⚠️ Always close Tekla before installing or replacing a package. Tekla keeps loaded DLLs until it exits, so installing while it runs can leave the old version active.</p></div>
@@ -345,6 +348,7 @@
           <table class="version-history">
             <thead><tr><th>Version</th><th>Date</th><th>Fixes and upgrades</th></tr></thead>
             <tbody>
+              <tr><td><strong>1.59P</strong></td><td>14 Dec 2026</td><td>If not yet activated, inserting the component now shows a message and opens the dialog on the <strong>License</strong> tab instead of silently leaving an empty connection; modelling is unchanged.</td></tr>
               <tr><td><strong>1.58P</strong></td><td>13 Dec 2026</td><td>License activation through <a href="https://active.ividlab.com/" target="_blank" rel="noopener">active.ividlab.com</a> (the dialog and messages link to it); modelling is unchanged.</td></tr>
               <tr><td><strong>1.57P</strong></td><td>10 Dec 2026</td><td>The bolt row on the purlin web sits exactly at its set position (one mid-span row: exactly at mid-purlin; 1.56 was off by about 19 mm). Includes the 1.56 fixes: the V bolt group is fixed on the clip, so clips stay identical (same number) even when purlin spacing or slope differs by a few mm; purlins are ordered across the section, so braces no longer join the wrong purlins on flat roofs; without a reference member the brace sits at the middle of the length shared by the purlins. Existing connections move their holes to the new position on Modify.</td></tr>
               <tr><td><strong>1.55P</strong></td><td>1 Dec 2026</td><td>New name 2V Purlin Bracing (CC4), new About and License tabs; needs a free 180-day license; geometry unchanged. Uninstall the old "iVidLab 2V Cross Anti-Sag Roof" package before installing. <a href="cap-nhat-2v-purlin-bracing-cc4-1-55.html">Update article →</a></td></tr>

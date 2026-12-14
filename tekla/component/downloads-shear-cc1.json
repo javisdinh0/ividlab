@@ -1,6 +1,6 @@
 {
-  "version": "2.22P",
-  "released": "2026-12-13",
+  "version": "2.23P",
+  "released": "2026-12-14",
   "guide": "/tekla/component/shear-cc1.html",
   "baseUrl": "/fordownload/tekla-component/",
   "title": {
@@ -10,9 +10,9 @@
   "packages": {
     "shear": {
       "file": "iVidLab.FloorBeamGusset.tsep",
-      "saveAs": "iVidLab.FloorBeamGusset_2.22P.tsep",
-      "size": "302 KB",
-      "bytes": 308948,
+      "saveAs": "iVidLab.FloorBeamGusset_2.23P.tsep",
+      "size": "303 KB",
+      "bytes": 310684,
       "range": "2016+"
     }
   },
@@ -83,6 +83,7 @@
   ],
   "notes": {
     "vi": [
+      "2.23P: chưa kích hoạt thì component hiện thông báo rồi mở hộp thoại ở tab License; phần dựng hình không đổi.",
       "2.22P: kích hoạt license qua trang active.ividlab.com; phần dựng hình không đổi.",
       "Dựng bản mã, bu-lông và cắt cánh cho dầm sàn thép hình hoặc dầm tổ hợp PEB Member.",
       "Hình học theo đúng liên kết gốc JP Floor beam gusset; có dầm sàn nghiêng.",
@@ -90,6 +91,7 @@
       "Yêu cầu Tekla 2016 trở lên."
     ],
     "en": [
+      "2.23P: if not activated, the component shows a message and opens its dialog on the License tab; modelling is unchanged.",
       "2.22P: license activation through active.ividlab.com; modelling is unchanged.",
       "Builds the gusset, bolts and flange cuts for rolled-section or built-up PEB Member floor beams.",
       "Geometry follows the original JP Floor beam gusset connection; sloped floor beams supported.",

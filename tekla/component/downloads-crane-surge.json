@@ -1,6 +1,6 @@
 {
-  "version": "1.15P",
-  "released": "2026-12-13",
+  "version": "1.16P",
+  "released": "2026-12-14",
   "guide": "/tekla/component/crane-surge.html",
   "baseUrl": "/fordownload/tekla-component/",
   "title": {
@@ -9,9 +9,9 @@
   },
   "packages": {
     "cranesurge": {
-      "file": "iVidLab.CraneSurge_1.15P.tsep",
-      "size": "590 KB",
-      "bytes": 604349,
+      "file": "iVidLab.CraneSurge_1.16P.tsep",
+      "size": "592 KB",
+      "bytes": 605762,
       "range": "2016 – 2026"
     }
   },
@@ -31,6 +31,7 @@
   ],
   "notes": {
     "vi": [
+      "1.16P: chưa kích hoạt thì component hiện thông báo rồi mở hộp thoại ở tab License; phần dựng hình không đổi.",
       "1.15P: kích hoạt license qua trang active.ividlab.com; phần dựng hình không đổi.",
       "Giàn hãm dầm cầu trục: chọn dầm cầu trục và cấu kiện mép ngoài là có thanh giàn hãm thép góc, bản mã, bu-lông và hàn theo sơ đồ Warren, Warren có thanh đứng, N hoặc X.",
       "1.14: thanh giàn hãm luôn nằm ngang khi hai phía lệch cao độ, tự thêm bản đệm (ô Packing plates ở tab Parts); sửa lỗi đo bề dày cánh dầm tổ hợp, khoảng c khi khoang không đều, hộp thoại trống.",
@@ -39,6 +40,7 @@
       "Một gói cho Tekla 2016 – 2026."
     ],
     "en": [
+      "1.16P: if not activated, the component shows a message and opens its dialog on the License tab; modelling is unchanged.",
       "1.15P: license activation through active.ividlab.com; modelling is unchanged.",
       "Crane runway surge truss: select the crane girder and the outer member to get angle web bars, gusset plates, bolts and welds in a Warren, Warren with verticals, N or X layout.",
       "1.14: truss members stay level when the two sides differ in level, with packing plates added (Packing plates box on the Parts tab); fixes for built-up flange thickness, distance c with unequal panels and the empty dialog.",
