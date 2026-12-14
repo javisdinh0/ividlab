@@ -46,8 +46,8 @@
   filter: drop-shadow(0 2px 2px rgba(20, 50, 70, 0.25));
 }
 
-.noel-skyline { margin-top: 2rem; margin-bottom: -4rem; /* đứng sát chân trang */ }
-.noel-skyline svg { display: block; width: 100%; height: 170px; }
+.noel-skyline { margin-top: 2rem; margin-bottom: -4rem; /* đứng sát chân trang */ overflow: hidden; }
+.noel-skyline svg { display: block; width: 100%; height: 170px; overflow: visible; }
 .noel-steel { stroke: var(--accent-blue); fill: none; stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
 .noel-thin { stroke-width: 1.2; }
 .noel-skyline + footer { position: relative; }

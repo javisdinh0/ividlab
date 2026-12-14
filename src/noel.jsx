@@ -157,7 +157,7 @@ export function Skyline() {
 
   return (
     <div ref={ref} className="noel-skyline" aria-hidden="true">
-      <svg viewBox={narrow ? '150 10 880 160' : '0 0 1200 170'} preserveAspectRatio="xMidYMax slice">
+      <svg viewBox={narrow ? '150 6 880 164' : '0 0 1200 170'} preserveAspectRatio="xMidYMax meet">
         <path className="noel-steel" d="M300 150 L292 80 L420 42 L548 80 L540 150 M304 150 L310 86 L420 54 L530 86 L536 150" />
         <path className="noel-steel" d="M548 80 L676 42 L804 80 L796 150 M560 150 L566 86 L676 54 L786 86 L792 150 M536 150 L540 80 L566 86" />
         {[0, 1, 2, 3, 4].map((i) => (
@@ -170,8 +170,8 @@ export function Skyline() {
         <Tree x={905} height={128} width={100} />
         <Tree x={210} height={92} width={70} />
         <Tree x={985} height={70} width={54} />
-        <path fill="#fff" d="M0 152 C120 138 230 156 380 149 S640 140 800 150 S1060 160 1200 144 V170 H0 Z" />
-        <path fill="#e8f1f6" d="M0 162 C180 150 330 170 520 160 S900 152 1200 164 V170 H0 Z" />
+        <path fill="#fff" d="M-3000 152 H0 C120 138 230 156 380 149 S640 140 800 150 S1060 160 1200 144 H4200 V170 H-3000 Z" />
+        <path fill="#e8f1f6" d="M-3000 162 H0 C180 150 330 170 520 160 S900 152 1200 164 H4200 V170 H-3000 Z" />
       </svg>
     </div>
   );
