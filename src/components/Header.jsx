@@ -1,4 +1,4 @@
-import React, { useEffect, useRef } from 'react';
+import React, { Fragment, useEffect, useRef } from 'react';
 
 const NAV_LABEL = { all: 'home', tools: 'tools', guides: 'guides', 'tekla-component': 'teklacomponent', about: 'about' };
 
@@ -39,15 +39,18 @@ export default function Header({ activeTab, setActiveTab, routes, lang, setLang,
         {/* Navigation */}
         <nav className="site-nav" ref={navRef}>
           {routes.map(({ tab, path }) => (
-            <a
-              key={tab}
-              href={path}
-              className="nav-link"
-              onClick={go(tab)}
-              aria-current={activeTab === tab ? 'page' : undefined}
-            >
-              {t.nav[NAV_LABEL[tab]]}
-            </a>
+            <Fragment key={tab}>
+              <a
+                href={path}
+                className="nav-link"
+                onClick={go(tab)}
+                aria-current={activeTab === tab ? 'page' : undefined}
+              >
+                {t.nav[NAV_LABEL[tab]]}
+              </a>
+              {/* Trang tĩnh public/latest/, không phải tab của SPA. Trang tĩnh khác: site-chrome.js tự thêm. */}
+              {tab === 'tekla-component' && <a href="/latest/" className="nav-link">// LATEST VERSION</a>}
+            </Fragment>
           ))}
         </nav>
 

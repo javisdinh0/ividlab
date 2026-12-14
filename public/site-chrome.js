@@ -44,6 +44,16 @@
     document.getElementById('lang-toggle')?.addEventListener('click', () => setTimeout(() => langListeners.forEach((r) => r())));
   }
 
+  // Mục "Latest Version" thêm ở đây để khỏi sửa header của từng trang (menu trang chính: Header.jsx).
+  const tekla = document.querySelector('.site-header .site-nav a[href="/tekla-component/"]');
+  if (tekla && !tekla.parentNode.querySelector('a[href="/latest/"]')) {
+    const latest = document.createElement('a');
+    latest.className = 'nav-link';
+    latest.href = '/latest/';
+    latest.textContent = '// LATEST VERSION';
+    tekla.after(latest);
+  }
+
   // Menu cuộn ngang trên điện thoại: kéo mục đang chọn vào tầm nhìn.
   const nav = document.querySelector('.site-header .site-nav');
   const current = nav?.querySelector('[aria-current]');
