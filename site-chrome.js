@@ -52,7 +52,8 @@
   /* ---------- Giáng sinh: 14/12 đến hết 2/1 ---------- */
   const now = new Date();
   const month = now.getMonth(), day = now.getDate();
-  if (!((month === 11 && day >= 14) || (month === 0 && day <= 2))) return;
+  // Đang xem trước giao diện Tết (tet.js) thì nhường chỗ.
+  if (window.__ividlabTet || !((month === 11 && day >= 14) || (month === 0 && day <= 2))) return;
 
   const header = document.querySelector('.site-header');
   const footer = document.querySelector('footer');
