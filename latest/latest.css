@@ -1,0 +1,8 @@
+.article .latest-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+.article .latest-item { margin: 0; padding: 16px; border: 1px solid var(--border-soft); border-radius: 14px; display: flex; flex-direction: column; gap: 8px; }
+.article .latest-item__head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.article .latest-item__name { margin: 0; font-size: 1.02rem; }
+.latest-item__version { font-weight: 700; white-space: nowrap; }
+.article .latest-item__meta { margin: 0; font-size: .86rem; opacity: .8; }
+.latest-item__files { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
+.article .latest-item__btn { padding: 8px 14px; font-size: .88rem; text-decoration: none; }
