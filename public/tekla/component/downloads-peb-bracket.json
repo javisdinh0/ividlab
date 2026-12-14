@@ -1,6 +1,6 @@
 {
-  "version": "1.72P",
-  "released": "2026-12-13",
+  "version": "1.73P",
+  "released": "2026-12-14",
   "guide": "/tekla/component/peb-bracket.html",
   "baseUrl": "/fordownload/tekla-component/",
   "title": {
@@ -9,9 +9,9 @@
   },
   "packages": {
     "bracket": {
-      "file": "iVidLab.PEBBracket_1.72P.tsep",
-      "size": "538 KB",
-      "bytes": 550997,
+      "file": "iVidLab.PEBBracket_1.73P.tsep",
+      "size": "540 KB",
+      "bytes": 552503,
       "range": "2016+"
     }
   },
@@ -82,6 +82,7 @@
   ],
   "notes": {
     "vi": [
+      "1.73P: chưa kích hoạt thì component hiện thông báo rồi mở hộp thoại ở tab License; phần dựng hình không đổi.",
       "1.72P: sửa số phiên bản trên tiêu đề hộp thoại.",
       "1.71P: kích hoạt license qua trang active.ividlab.com; phần dựng hình không đổi.",
       "1.70P: Dầm vào bụng cột: offset Width nay cho phép tới mép cánh dầm (trước bị chặn ở 40% bề rộng bụng cột nên không cắt hết cánh bracket); nới 4 ô Yes/No chamfer ở Joint 1 để không bị cắt chữ.",
@@ -89,6 +90,7 @@
       "Yêu cầu Tekla 2016 trở lên."
     ],
     "en": [
+      "1.73P: if not activated, the component shows a message and opens its dialog on the License tab; modelling is unchanged.",
       "1.72P: fixes the version number in the dialog title.",
       "1.71P: license activation through active.ividlab.com; modelling is unchanged.",
       "1.70P: Beam to column web: the Width offset can now reach the edge of the beam flange (it used to be capped at 40% of the column web depth, so the bracket flange was not fully trimmed); the four Yes/No chamfer boxes on Joint 1 are wider so the text is no longer clipped.",

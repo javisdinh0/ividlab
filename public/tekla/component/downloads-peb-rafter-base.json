@@ -1,6 +1,6 @@
 {
-  "version": "2.11P",
-  "released": "2026-12-13",
+  "version": "2.12P",
+  "released": "2026-12-14",
   "guide": "/tekla/component/peb-rafter-base.html",
   "baseUrl": "/fordownload/tekla-component/",
   "title": {
@@ -9,9 +9,9 @@
   },
   "packages": {
     "rafterbase": {
-      "file": "iVidLab.PEBRafterBase_2.11P.tsep",
-      "size": "523 KB",
-      "bytes": 535397,
+      "file": "iVidLab.PEBRafterBase_2.12P.tsep",
+      "size": "524 KB",
+      "bytes": 536881,
       "range": "2016 – 2026"
     }
   },
@@ -31,6 +31,7 @@
   ],
   "notes": {
     "vi": [
+      "2.12P: chưa kích hoạt thì component hiện thông báo rồi mở hộp thoại ở tab License; phần dựng hình không đổi.",
       "2.11P: sửa số phiên bản trên tiêu đề hộp thoại.",
       "2.10P: kích hoạt license qua trang active.ividlab.com; phần dựng hình không đổi.",
       "2.9P: Sửa lỗi nhập độ dày không có tác dụng: chọn \"User defined\" cho gân 7 (chiều dày, chiều rộng) và tấm phủ 2 (chiều dày) nay được lưu vào liên kết. Liên kết đặt từ bản cũ cần chọn lại rồi Modify.",
@@ -42,6 +43,7 @@
       "Một gói cho Tekla 2016 – 2026."
     ],
     "en": [
+      "2.12P: if not activated, the component shows a message and opens its dialog on the License tab; modelling is unchanged.",
       "2.11P: fixes the version number in the dialog title.",
       "2.10P: license activation through active.ividlab.com; modelling is unchanged.",
       "2.9P: Fixes typed thickness having no effect: \"User defined\" for stiffener 7 (thickness, width) and cover plate 2 (thickness) is now saved with the connection. For connections placed with an older version, select it again and press Modify.",

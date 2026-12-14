@@ -1,6 +1,6 @@
 {
-  "version": "1.58P",
-  "released": "2026-12-13",
+  "version": "1.59P",
+  "released": "2026-12-14",
   "guide": "/tekla/component/anti-sag-2v-cross.html",
   "baseUrl": "/fordownload/tekla-component/",
   "title": {
@@ -9,9 +9,9 @@
   },
   "packages": {
     "2v-cross": {
-      "file": "iVidLab.AntiSag2VCross_1.58P.tsep",
-      "size": "164 KB",
-      "bytes": 168182,
+      "file": "iVidLab.AntiSag2VCross_1.59P.tsep",
+      "size": "166 KB",
+      "bytes": 169769,
       "range": "2016+"
     }
   },
@@ -82,6 +82,7 @@
   ],
   "notes": {
     "vi": [
+      "1.59P: chưa kích hoạt thì component hiện thông báo rồi mở hộp thoại ở tab License; phần dựng hình không đổi.",
       "1.58P: kích hoạt license qua trang active.ividlab.com; phần dựng hình không đổi.",
       "1.57P: hàng lỗ bu-lông trên bụng xà gồ nằm đúng vị trí hàng (một hàng giữa nhịp: đúng giữa xà gồ); klip giống nhau (cùng số) dù bước hay độ nghiêng xà gồ lệch vài mm; sửa lỗi giằng nối nhầm xà gồ trên mái phẳng. Liên kết cũ bấm Modify sẽ dịch lỗ theo vị trí mới.",
       "1.55P: tên mới 2V Purlin Bracing (CC4), thêm tab About và License; cần license miễn phí 180 ngày.",
@@ -90,6 +91,7 @@
       "Klip flip: lật đối xứng klip xen kẽ giữa các khoang xà gồ."
     ],
     "en": [
+      "1.59P: if not activated, the component shows a message and opens its dialog on the License tab; modelling is unchanged.",
       "1.58P: license activation through active.ividlab.com; modelling is unchanged.",
       "1.57P: the bolt row on the purlin web sits exactly at its set position (one mid-span row: exactly at mid-purlin); clips stay identical (same number) even when purlin spacing or slope differs by a few mm; fixes braces joining the wrong purlins on flat roofs. Existing connections move their holes to the new position on Modify.",
       "1.55P: new name 2V Purlin Bracing (CC4), adds About and License tabs; needs a free 180-day license.",

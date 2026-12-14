@@ -1,6 +1,6 @@
 {
-  "version": "1.27P",
-  "released": "2026-12-13",
+  "version": "1.28P",
+  "released": "2026-12-14",
   "guide": "/tekla/component/stay-hole.html",
   "baseUrl": "/fordownload/tekla-component/",
   "title": {
@@ -9,9 +9,9 @@
   },
   "packages": {
     "stay": {
-      "file": "iVidLab.StayHole_1.27P.tsep",
-      "size": "101 KB",
-      "bytes": 103254,
+      "file": "iVidLab.StayHole_1.28P.tsep",
+      "size": "103 KB",
+      "bytes": 105059,
       "range": "2016+"
     }
   },
@@ -82,12 +82,14 @@
   ],
   "notes": {
     "vi": [
+      "1.28P: chưa kích hoạt thì component hiện thông báo rồi mở hộp thoại ở tab Active Key; phần dựng hình không đổi.",
       "1.27P: kích hoạt license qua trang active.ividlab.com; phần dựng hình không đổi.",
       "Tạo lỗ module chống xà gồ nhanh, chuẩn xác, dễ kiểm soát.",
       "1.26P: chọn hàng loạt component, mỗi component một CC2 riêng; nhận diện máy ổn định hơn, cài lại Windows vẫn dùng lại Active Key cũ. Từ 1.22P: vá lỗi chống lệch, chống nằm ngoài vùng lap; bổ sung Bolt comment để kiểm soát các lỗ module đã thêm.",
       "Yêu cầu Tekla 2016 trở lên."
     ],
     "en": [
+      "1.28P: if not activated, the component shows a message and opens its dialog on the Active Key tab; modelling is unchanged.",
       "1.27P: license activation through active.ividlab.com; modelling is unchanged.",
       "Fast, accurate, easy-to-control stay-bolt holes for purlins.",
       "1.26P: batch selection with one CC2 per component; more stable machine identification, so an old Active Key survives a Windows reinstall. Since 1.22P: fixes for misplaced stays and stays outside the lap zone; adds Bolt comment to control the module holes you added.",
