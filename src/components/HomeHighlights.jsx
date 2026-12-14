@@ -15,9 +15,9 @@ const TOOLS = [
   { id: '2v', name: '2V Purlin Bracing (CC4)', icon: '/tekla/component/img/2v-cross-cover.webp', link: '/tekla/component/anti-sag-2v-cross.html', tag: 'Free' },
   { id: 'tube', name: 'Tube Round Connect', icon: '/tekla/component/img/tube-round-connect-1-12.webp', link: '/tekla/component/tube-round-connect.html', tag: 'Free' },
   { id: 'bolt', name: 'Bolt Quick Dim V2', icon: '/tekla/component/img/bolt-quick-dim-v2-drawing.webp', link: '/tekla/component/bolt-quick-dim.html', tag: 'Free' },
-  { id: 'stay', name: 'Stay Hole', icon: '/tekla/component/img/stay-hole-icon.png', link: '/tekla/component/stay-hole.html', tag: 'Free' },
+  { id: 'stay', name: 'Stay Hole (CC2)', icon: '/tekla/component/img/stay-hole-icon.png', link: '/tekla/component/stay-hole.html', tag: 'Free' },
   { id: 'shear', name: 'Shear (CC1)', icon: '/tekla/component/img/shear-cc1-icon.webp', link: '/tekla/component/shear-cc1.html', tag: 'Free trial' },
-  { id: 'bracket', name: 'PEB Bracket', icon: '/tekla/component/img/peb-bracket-icon.webp', link: '/tekla/component/peb-bracket.html', tag: 'Free trial' },
+  { id: 'bracket', name: 'PEB Bracket (CC3)', icon: '/tekla/component/img/peb-bracket-icon.webp', link: '/tekla/component/peb-bracket.html', tag: 'Free trial' },
   { id: 'xbrace', name: 'X Brace Stiff to Stiff (CC5)', icon: '/tekla/component/img/x-brace-cc5-cover.png', link: '/tekla/component/x-brace-stiff-to-stiff.html', tag: 'Free' },
   { id: 'rafterbase', name: 'PEB Rafter Base (CC7)', icon: '/tekla/component/img/peb-rafter-base-hero.png', link: '/tekla/component/peb-rafter-base.html', tag: 'Free' },
   { id: 'cranesurge', name: 'Crane Surge (CC6)', icon: '/tekla/component/img/crane-surge-cover.png', link: '/tekla/component/crane-surge.html', tag: 'Free' }
