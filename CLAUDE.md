@@ -53,8 +53,6 @@ This is **two things sharing one Vite build**, deployed together through the `gh
 
    The survey portal + grading tool that used to live at `public/dinhtieuthuong/**` (backend `backend/dinhtieuthuong/**`, docs `docs/dinhtieuthuong/**`) was split out to its own repo/domain — [github.com/javisdinh0/edupage](https://github.com/javisdinh0/edupage), `edupage.space`. Not part of this repo anymore.
 
-   `vite.config.js` adds a second Rollup entry (`public/brand-guidelines.html`) beyond `index.html`; Vite emits it to `dist/public/brand-guidelines.html`, and the `postbuild` npm script copies it to `dist/brand-guidelines.html` too — both paths existing in `dist/` is expected, not a bug.
-
 ### No tracking (read before adding or editing a page)
 
 The site collects nothing from visitors: no ads, analytics, counters, or any script/font/image/video/iframe loaded from another server (plain `<a href>` links are fine). For a new page, copy the `<head>` from `docs/peb-member/article-template.html`. `postbuild` runs `scripts/check-no-tracking.cjs`, which fails the build otherwise. Details: `docs/no-tracking.md`. `scripts/stamp-assets.cjs` (postbuild) adds a content hash to the shared files (`article.js|css`, `fonts.css`, `download-consent.js`) so a deploy is not masked by browser caching.
