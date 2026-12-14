@@ -1,0 +1,92 @@
+/* Trang trí Giáng sinh (noel.jsx). Chỉ có hiệu lực khi <html data-noel>. */
+[data-noel] { --accent-blue: #b23a48; --accent-blue-light: #f6e1e3; }
+[data-noel][data-theme="dark"] { --accent-blue: #e0707c; --accent-blue-light: #4a2a35; }
+
+/* Mũ ông già Noel đội lên chữ "Lab" (đầu trang và chân trang). */
+.brand-lab { position: relative; display: inline-block; }
+[data-noel] .brand-lab::after {
+  content: '';
+  position: absolute;
+  left: -0.42em;
+  top: -0.42em;
+  width: 1.1em;
+  height: 0.9em;
+  transform: rotate(-20deg);
+  pointer-events: none;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 52'%3E%3Cpath fill='%23d62c3b' d='M10 40C13 20 24 6 38 6c12 0 18 9 19 24l-7 1c-1-7-4-11-8-11 3 6 5 13 5 20z'/%3E%3Cpath fill='%23a81f2c' d='M42 20c4 0 7 4 8 11l7-1c-1-9-3-15-7-19-1 5-4 8-8 9z'/%3E%3Ccircle cx='54' cy='34' r='7' fill='%23fff' stroke='%238aa0b0' stroke-width='1.5'/%3E%3Crect x='4' y='36' width='47' height='13' rx='6.5' fill='%23fff' stroke='%238aa0b0' stroke-width='1.5'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.noel-lights { position: absolute; left: 0; right: 0; top: 100%; height: 30px; pointer-events: none; }
+.noel-lights svg { display: block; }
+.noel-wire { fill: none; stroke: var(--text-ink); stroke-width: 1.2; opacity: 0.7; }
+.noel-cap { fill: var(--text-ink); }
+/* !important: index.css tắt mọi hình động khi máy giảm chuyển động; đèn nhấp nháy tại chỗ nên giữ chạy
+   (trang trí đã có nút tắt riêng). */
+.noel-glow {
+  opacity: 0;
+  animation-name: noel-blink;
+  animation-timing-function: ease-in-out;
+  animation-duration: 1.8s !important;
+  animation-iteration-count: infinite !important;
+}
+@keyframes noel-blink { 0%, 100% { opacity: 0; } 50% { opacity: 1; } }
+
+.noel-snow { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 90; }
+
+/* Tuyết đọng trên mọi khung có tiêu đề: rộng hơn khung 4px mỗi bên và bo đồng tâm với góc khung. */
+[data-noel] :is(.card, .article, .related, .article-container, .related-container, .related-card, .auth-card) { position: relative; }
+[data-noel] :is(.card, .article, .related, .article-container, .related-container, .related-card, .auth-card)::after {
+  content: '';
+  position: absolute;
+  left: -5px;
+  right: -5px;
+  top: -5px;
+  height: 22px;
+  border-radius: calc(var(--snow-r, 12px) + 4px) calc(var(--snow-r, 12px) + 4px) 0 0;
+  pointer-events: none;
+  z-index: 2;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 22'%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='.25' stop-color='%23fff'/%3E%3Cstop offset='1' stop-color='%23c3dcee'/%3E%3C/linearGradient%3E%3Cpath fill='url(%23g)' d='M0 0H34V8C28 8 25 12 20 11S13 9 10 13 8 22 4 21 0 17 0 13Z'/%3E%3C/svg%3E") left top / 34px 22px no-repeat,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 22'%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='.25' stop-color='%23fff'/%3E%3Cstop offset='1' stop-color='%23c3dcee'/%3E%3C/linearGradient%3E%3Cpath fill='url(%23g)' d='M34 0H0V8C6 8 9 12 14 11S21 9 24 13 26 22 30 21 34 17 34 13Z'/%3E%3C/svg%3E") right top / 34px 22px no-repeat,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 22'%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='.25' stop-color='%23fff'/%3E%3Cstop offset='1' stop-color='%23c3dcee'/%3E%3C/linearGradient%3E%3Cpath fill='url(%23g)' d='M0 0H120V8C112 8 110 15 104 15S99 8 90 8 80 11 72 11 64 7 55 8 50 18 44 18 40 8 32 8 22 12 15 12 7 8 0 8Z'/%3E%3C/svg%3E") left top / 120px 22px repeat-x;
+  filter: drop-shadow(0 2px 1px rgba(40, 80, 115, 0.4));
+}
+/* Bán kính góc của từng loại khung */
+.article, .related, .article-container, .related-container, .auth-card { --snow-r: 16px; }
+
+.noel-skyline { margin-top: 2rem; margin-bottom: -4rem; /* đứng sát chân trang */ overflow: hidden; }
+.noel-skyline svg { display: block; width: 100%; height: 170px; overflow: visible; }
+.noel-steel { stroke: var(--accent-blue); fill: none; stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+.noel-thin { stroke-width: 1.2; }
+.noel-skyline + footer { position: relative; }
+
+.noel-greeting {
+  display: inline-block;
+  margin: 0 0 1.25rem;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-rule);
+  background: var(--bg-card);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.noel-toggle {
+  position: fixed;
+  left: 12px;
+  bottom: 12px;
+  z-index: 95;
+  cursor: pointer;
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-rule);
+  background: var(--bg-card);
+  color: var(--text-ink);
+  font: 600 0.8rem var(--font-body);
+}
+
+@media (max-width: 640px) { .noel-skyline svg { height: auto; } }
+@media print {
+  .noel-lights, .noel-snow, .noel-skyline, .noel-toggle { display: none; }
+  [data-noel] :is(.card, .article, .related, .article-container, .related-container, .related-card, .auth-card)::after { display: none; }
+}

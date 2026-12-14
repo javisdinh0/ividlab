@@ -28,8 +28,29 @@
       document.documentElement.setAttribute('data-theme', saved);
     })();
   </script>
+  <link rel="stylesheet" href="/noel.css?v=5fbbe88b4c">
+  <link rel="stylesheet" href="/site-chrome.css?v=e3fa0e8ce1">
+  <script src="/site-chrome.js?v=092c9b22e6" defer></script>
 </head>
 <body>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-brand" href="/">iViD<span class="brand-lab">Lab</span></a>
+      <nav class="site-nav" aria-label="Menu">
+        <a class="nav-link" href="/"><span lang="vi" data-lang="vi">// TRANG CHỦ</span><span lang="en" data-lang="en">// HOME</span></a>
+        <a class="nav-link" href="/tools/"><span lang="vi" data-lang="vi">// CÔNG CỤ</span><span lang="en" data-lang="en">// TOOLS</span></a>
+        <a class="nav-link" href="/guides/"><span lang="vi" data-lang="vi">// HƯỚNG DẪN &amp; CHIA SẺ</span><span lang="en" data-lang="en">// GUIDES &amp; TIPS</span></a>
+        <a class="nav-link" href="/tekla-component/">// TEKLA APP &amp; COMPONENT</a>
+        <a class="nav-link" href="/about/"><span lang="vi" data-lang="vi">// GIỚI THIỆU</span><span lang="en" data-lang="en">// ABOUT</span></a>
+      </nav>
+      <div class="site-header__toggles">
+        <button id="theme-toggle" type="button" class="theme-switch" role="switch" aria-checked="false" aria-label="Chuyển giao diện Sáng / Tối" title="Chuyển giao diện Sáng / Tối">
+          <span class="theme-switch-thumb">☀️</span>
+        </button>
+        <button id="lang-toggle" type="button" class="toggle-btn" title="Chuyển ngôn ngữ / Switch language">🌐 VI</button>
+      </div>
+    </div>
+  </header>
   <main class="center-view">
     <div class="auth-card">
       <div class="brand-mark">🔑</div>

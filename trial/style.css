@@ -1,6 +1,6 @@
 /* Trang dùng thử tự phục vụ - theme/biến CSS khớp public/rficonsole/style.css để đồng bộ site. */
 :root {
-  --bg-body: #F1F5F9;
+  --bg-body: #A2BFC7;
   --bg-card: #FFFFFF;
   --text-main: #1C2434;
   --text-muted: #64748B;
@@ -13,7 +13,7 @@
   --shadow: rgba(0,0,0,0.06);
 }
 :root[data-theme="dark"] {
-  --bg-body: #0E1521;
+  --bg-body: #182B37;
   --bg-card: #1A2332;
   --text-main: #E5E9F0;
   --text-muted: #94A3B8;
@@ -30,7 +30,7 @@ body {
   background: var(--bg-body); color: var(--text-main); min-height: 100vh;
 }
 
-.center-view { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 1.5rem; }
+.center-view { min-height: calc(100vh - 80px); display: flex; align-items: center; justify-content: center; padding: 1.5rem; }
 .auth-card {
   background: var(--bg-card); width: 100%; max-width: 440px; border-radius: 16px;
   padding: 2.4rem 2rem; box-shadow: 0 15px 40px var(--shadow); border: 1px solid var(--border); text-align: center;

@@ -91,43 +91,31 @@
     body.lang-en span[data-lang="en"], body.lang-en strong[data-lang="en"], body.lang-en em[data-lang="en"], body.lang-en a[data-lang="en"], body.lang-en figcaption[data-lang="en"] { display: inline !important; }
   </style>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"iViDLab","item":"https://ividlab.com/"},{"@type":"ListItem","position":2,"name":"Hướng dẫn & Chia sẻ","item":"https://ividlab.com/guides/"},{"@type":"ListItem","position":3,"name":"Hướng Dẫn NETLOAD Tải Plugin DLL (.NET API)","item":"https://ividlab.com/autocad/chiase/huong-dan-netload-dll-autocad.html"}]}</script>
+  <link rel="stylesheet" href="/noel.css?v=5fbbe88b4c">
+  <link rel="stylesheet" href="/site-chrome.css?v=e3fa0e8ce1">
+  <script src="/site-chrome.js?v=092c9b22e6" defer></script>
 </head>
-<body>
+<body class="has-page-wrap">
   
-  <header style="position: sticky; top: 0; z-index: 100; background-color: var(--bg-page); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border-color); padding: 15px 0; transition: background-color 0.3s ease; margin-bottom: 30px;">
-    <div style="max-width: 1200px; margin: 0 auto; padding: 0 20px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 15px;">
-      <a href="/" style="text-decoration: none; display: flex; align-items: center;">
-        <span style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.45rem; font-weight: 900; letter-spacing: -0.02em; color: var(--text-primary);">
-          iViD<span style="color: #2E6583;">Lab</span>
-        </span>
-      </a>
-      <nav style="display: flex; gap: 20px; align-items: center; flex-wrap: wrap;">
-        <a href="/" style="text-decoration: none; font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; font-weight: 700; color: var(--text-primary); transition: color 0.2s ease;">
-          <span lang="vi" data-lang="vi">// TRANG CHỦ</span><span lang="en" data-lang="en" >// HOME</span>
-        </a>
-        <a href="/tools/" style="text-decoration: none; font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; font-weight: 500; color: var(--text-muted); transition: color 0.2s ease;">
-          <span lang="vi" data-lang="vi">// CÔNG CỤ</span><span lang="en" data-lang="en" >// TOOLS</span>
-        </a>
-        <a href="/guides/" style="text-decoration: none; font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; font-weight: 500; color: var(--text-muted); transition: color 0.2s ease;">
-          <span lang="vi" data-lang="vi">// HƯỚNG DẪN & CHIA SẺ</span><span lang="en" data-lang="en" >// GUIDES</span>
-        </a>
-        <a href="/tekla-component/" style="text-decoration: none; font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; font-weight: 500; color: var(--text-muted); transition: color 0.2s ease;">
-          // TEKLA APP &amp; COMPONENT
-        </a>
-        <a href="/about/" style="text-decoration: none; font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; font-weight: 500; color: var(--text-muted); transition: color 0.2s ease;">
-          <span lang="vi" data-lang="vi">// GIỚI THIỆU</span><span lang="en" data-lang="en" >// ABOUT</span>
-        </a>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-brand" href="/">iViD<span class="brand-lab">Lab</span></a>
+      <nav class="site-nav" aria-label="Menu">
+        <a class="nav-link" href="/"><span lang="vi" data-lang="vi">// TRANG CHỦ</span><span lang="en" data-lang="en">// HOME</span></a>
+        <a class="nav-link" href="/tools/"><span lang="vi" data-lang="vi">// CÔNG CỤ</span><span lang="en" data-lang="en">// TOOLS</span></a>
+        <a class="nav-link" href="/guides/" aria-current="page"><span lang="vi" data-lang="vi">// HƯỚNG DẪN &amp; CHIA SẺ</span><span lang="en" data-lang="en">// GUIDES &amp; TIPS</span></a>
+        <a class="nav-link" href="/tekla-component/">// TEKLA APP &amp; COMPONENT</a>
+        <a class="nav-link" href="/about/"><span lang="vi" data-lang="vi">// GIỚI THIỆU</span><span lang="en" data-lang="en">// ABOUT</span></a>
       </nav>
-      <div style="display: flex; align-items: center; gap: 10px;">
-        <button id="theme-toggle" class="toggle-btn" title="Chuyển giao diện Sáng / Tối" style="background: var(--bg-card); border: 1px solid var(--border-color); color: var(--text-primary); font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 700; padding: 6px 14px; border-radius: 20px; cursor: pointer; display: inline-flex; align-items: center; box-shadow: 0 2px 4px rgba(0,0,0,0.1); transition: all 0.2s;">
-          ☀️ LIGHT
+      <div class="site-header__toggles">
+        <button id="theme-toggle" type="button" class="theme-switch" role="switch" aria-checked="false" aria-label="Chuyển giao diện Sáng / Tối" title="Chuyển giao diện Sáng / Tối">
+          <span class="theme-switch-thumb">☀️</span>
         </button>
-        <button id="lang-toggle" class="toggle-btn" title="Chuyển Ngôn Ngữ / Toggle Language" style="background: var(--bg-card); border: 1px solid var(--border-color); color: var(--text-primary); font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 700; padding: 6px 14px; border-radius: 20px; cursor: pointer; display: inline-flex; align-items: center; box-shadow: 0 2px 4px rgba(0,0,0,0.1); transition: all 0.2s;">
-          🌐 VN / EN
-        </button>
+        <button id="lang-toggle" type="button" class="toggle-btn" title="Chuyển ngôn ngữ / Switch language">🌐 VI</button>
       </div>
     </div>
   </header>
+  <div class="page-wrap" style="--wrap:860px">
   <div class="article-container">
     <span class="badge" lang="vi" data-lang="vi">Plugin .NET & API CAD</span>
     <span class="badge" lang="en" data-lang="en">.NET Plugin & CAD API</span>
@@ -258,35 +246,7 @@
     </p>
     <p style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; margin-top: 0.5rem;"><a href="/privacy/" style="color: var(--text-muted);">Chính sách bảo mật · Privacy policy</a></p>
   </footer>
+  </div>
 
-  <script>
-    (function() {
-      const savedTheme = localStorage.getItem('ividlab-theme') || 'light';
-      document.documentElement.setAttribute('data-theme', savedTheme);
-      const themeBtn = document.getElementById('theme-toggle');
-      function updateBtnText(theme) { themeBtn.textContent = theme === 'light' ? '☀️ LIGHT' : '🌙 DARK'; }
-      updateBtnText(savedTheme);
-      themeBtn.addEventListener('click', () => {
-        const currentTheme = document.documentElement.getAttribute('data-theme');
-        const nextTheme = currentTheme === 'light' ? 'dark' : 'light';
-        document.documentElement.setAttribute('data-theme', nextTheme);
-        localStorage.setItem('ividlab-theme', nextTheme);
-        updateBtnText(nextTheme);
-      });
-
-      // --- Language Logic ---
-      const savedLang = localStorage.getItem('ividlab-lang') || 'vi';
-      if (savedLang === 'en') document.body.classList.add('lang-en');
-      const langBtn = document.getElementById('lang-toggle');
-      if (langBtn) {
-        langBtn.addEventListener('click', () => {
-          document.body.classList.toggle('lang-en');
-          const isEn = document.body.classList.contains('lang-en');
-          localStorage.setItem('ividlab-lang', isEn ? 'en' : 'vi');
-        });
-      }
-
-    })();
-  </script>
 </body>
 </html>
