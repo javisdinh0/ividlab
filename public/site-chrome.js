@@ -62,6 +62,11 @@
 
   const COLORS = ['#e5484d', '#f5b731', '#2fa36b', '#4cb3e6'];
   const blink = (i) => `style="animation-delay:${(i % 4) * -0.6}s"`;
+  // Quầng sáng quanh bóng: bóng giữ nguyên màu, nhịp nhấp nháy là lúc nó lóe sáng thêm.
+  const glow = (x, y, r, color, i) => `<g class="noel-glow" ${blink(i)} fill="${color}">`
+    + `<circle cx="${x}" cy="${y}" r="${r}" opacity="0.3"/><circle cx="${x}" cy="${y}" r="${r * 0.65}" opacity="0.55"/></g>`;
+  const bulb = (x, y, color, i) => glow(x, y, 10, color, i)
+    + `<circle cx="${x}" cy="${y}" r="3.6" fill="${color}"/><circle cx="${x}" cy="${y}" r="1.8" fill="#fff" class="noel-glow" ${blink(i)}/>`;
   const div = (className) => {
     const el = document.createElement('div');
     el.className = className;
@@ -83,8 +88,10 @@
         out += `<path d="M${x} 1 Q${x + step / 2} 22 ${x + step} 1" class="noel-wire"/>`;
         [0.2, 0.4, 0.6, 0.8].forEach((t, j) => {
           const bx = x + step * t, by = 1 + 42 * t * (1 - t), n = i * 4 + j;
-          out += `<g class="noel-bulb" ${blink(n)}><rect x="${bx - 2}" y="${by}" width="4" height="3" rx="0.5" class="noel-cap"/>`
-            + `<ellipse cx="${bx}" cy="${by + 7}" rx="3.4" ry="5" fill="${COLORS[n % 4]}"/></g>`;
+          out += glow(bx, by + 7, 11, COLORS[n % 4], n)
+            + `<rect x="${bx - 2}" y="${by}" width="4" height="3" rx="0.5" class="noel-cap"/>`
+            + `<ellipse cx="${bx}" cy="${by + 7}" rx="3.4" ry="5" fill="${COLORS[n % 4]}"/>`
+            + `<ellipse cx="${bx}" cy="${by + 7}" rx="1.9" ry="3" fill="#fff" class="noel-glow" ${blink(n)}/>`;
         });
       }
       el.innerHTML = `<svg width="100%" height="30">${out}</svg>`;
@@ -101,7 +108,7 @@
       const a = level(i), b = level(i + 1);
       out += `<path class="noel-steel noel-thin" d="M${x - a.w} ${a.y} H${x + a.w} L${x - b.w} ${b.y} M${x + a.w} ${a.y} L${x} ${b.y}"/>`;
       [-1, 1].forEach((s) => {
-        out += `<circle cx="${x + s * a.w}" cy="${a.y}" r="3.4" fill="${COLORS[(i + s + 4) % 4]}" class="noel-bulb" ${blink(i)}/>`;
+        out += bulb(x + s * a.w, a.y, COLORS[(i + s + 4) % 4], i);
       });
     });
     return out + `<path fill="#f5b731" d="M${x} ${top - 13}l3.4 8.2 8.8 .7-6.7 5.7 2.1 8.6-7.6-4.6-7.6 4.6 2.1-8.6-6.7-5.7 8.8-.7z"/>`;
@@ -114,7 +121,7 @@
       + '<path class="noel-steel" d="M548 80 L676 42 L804 80 L796 150 M560 150 L566 86 L676 54 L786 86 L792 150 M536 150 L540 80 L566 86"/>';
     for (let i = 0; i < 5; i++) out += `<path class="noel-steel" d="M${318 + i * 24} ${78 - i * 7.3} v-6 M${436 + i * 24} ${52 + i * 7.3} v-6"/>`;
     out += '<path class="noel-steel noel-thin" d="M572 96 L652 148 M652 96 L572 148 M700 96 L780 148 M780 96 L700 148"/>';
-    for (let i = 0; i < 17; i++) out += `<circle cx="${292 + i * 32}" cy="${roofY(292 + i * 32) + 8}" r="3.6" fill="${COLORS[i % 4]}" class="noel-bulb" ${blink(i)}/>`;
+    for (let i = 0; i < 17; i++) out += bulb(292 + i * 32, roofY(292 + i * 32) + 8, COLORS[i % 4], i);
     out += tree(905, 128, 100) + tree(210, 92, 70) + tree(985, 70, 54);
     out += '<path fill="#fff" d="M-3000 152 H0 C120 138 230 156 380 149 S640 140 800 150 S1060 160 1200 144 H4200 V170 H-3000 Z"/>'
       + '<path fill="#e8f1f6" d="M-3000 162 H0 C180 150 330 170 520 160 S900 152 1200 164 H4200 V170 H-3000 Z"/>';

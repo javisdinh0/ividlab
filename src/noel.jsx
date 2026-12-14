@@ -49,6 +49,26 @@ function useWidth(ref) {
 
 const blink = (i) => ({ animationDelay: `${(i % 4) * -0.6}s` });
 
+// Quầng sáng quanh bóng: bóng giữ nguyên màu, nhịp nhấp nháy là lúc nó lóe sáng thêm.
+function Glow({ x, y, r, color, delay }) {
+  return (
+    <g className="noel-glow" style={blink(delay)} fill={color}>
+      <circle cx={x} cy={y} r={r} opacity="0.3" />
+      <circle cx={x} cy={y} r={r * 0.65} opacity="0.55" />
+    </g>
+  );
+}
+
+function Bulb({ x, y, color, delay }) {
+  return (
+    <g>
+      <Glow x={x} y={y} r={10} color={color} delay={delay} />
+      <circle cx={x} cy={y} r="3.6" fill={color} />
+      <circle cx={x} cy={y} r="1.8" fill="#fff" className="noel-glow" style={blink(delay)} />
+    </g>
+  );
+}
+
 /** Dây đèn treo dưới thanh đầu trang: các nhịp võng, mỗi nhịp bốn bóng. */
 export function Lights() {
   const ref = useRef(null);
@@ -67,9 +87,11 @@ export function Lights() {
               {[0.2, 0.4, 0.6, 0.8].map((t, j) => {
                 const bx = x + step * t, by = 1 + 42 * t * (1 - t), n = i * 4 + j;
                 return (
-                  <g key={t} className="noel-bulb" style={blink(n)}>
+                  <g key={t}>
+                    <Glow x={bx} y={by + 7} r={11} color={COLORS[n % 4]} delay={n} />
                     <rect x={bx - 2} y={by} width="4" height="3" rx="0.5" className="noel-cap" />
                     <ellipse cx={bx} cy={by + 7} rx="3.4" ry="5" fill={COLORS[n % 4]} />
+                    <ellipse cx={bx} cy={by + 7} rx="1.9" ry="3" fill="#fff" className="noel-glow" style={blink(n)} />
                   </g>
                 );
               })}
@@ -134,7 +156,7 @@ function Tree({ x, height, width }) {
           <g key={i}>
             <path className="noel-steel noel-thin" d={`M${x - a.w} ${a.y} H${x + a.w} L${x - b.w} ${b.y} M${x + a.w} ${a.y} L${x} ${b.y}`} />
             {[-1, 1].map((s) => (
-              <circle key={s} cx={x + s * a.w} cy={a.y} r="3.4" fill={COLORS[(i + s + 4) % 4]} className="noel-bulb" style={blink(i)} />
+              <Bulb key={s} x={x + s * a.w} y={a.y} color={COLORS[(i + s + 4) % 4]} delay={i} />
             ))}
           </g>
         );
@@ -164,7 +186,7 @@ export function Skyline() {
         ))}
         <path className="noel-steel noel-thin" d="M572 96 L652 148 M652 96 L572 148 M700 96 L780 148 M780 96 L700 148" />
         {Array.from({ length: 17 }, (_, i) => (
-          <circle key={i} cx={292 + i * 32} cy={roofY(292 + i * 32) + 8} r="3.6" fill={COLORS[i % 4]} className="noel-bulb" style={blink(i)} />
+          <Bulb key={i} x={292 + i * 32} y={roofY(292 + i * 32) + 8} color={COLORS[i % 4]} delay={i} />
         ))}
         <Tree x={905} height={128} width={100} />
         <Tree x={210} height={92} width={70} />

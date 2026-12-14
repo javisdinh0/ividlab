@@ -204,4 +204,4 @@ body.has-page-wrap { max-width: none !important; margin: 0 !important; padding: 
 .noel-skyline { margin-bottom: 0; }
 
 @media print { .site-header { position: static; } }
-@media (max-width: 640px) { .page-wrap { padding: 15px 10px; } }
+@media (max-width: 640px) { .page-wrap { padding: 30px 10px 15px; } }
