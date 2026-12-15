@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "released": "2026-12-15",
   "guide": "/tekla/component/beam-to-contour-plate.html",
   "baseUrl": "/fordownload/tekla-component/",
@@ -9,9 +9,9 @@
   },
   "packages": {
     "plate": {
-      "file": "iVidLab.BeamToContourPlate_1.0.tsep",
-      "size": "21 KB",
-      "bytes": 21684,
+      "file": "iVidLab.BeamToContourPlate_1.1.tsep",
+      "size": "23 KB",
+      "bytes": 22701,
       "range": "2017+"
     }
   },
