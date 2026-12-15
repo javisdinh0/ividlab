@@ -1,5 +1,24 @@
 [
   {
+    "id": "beam-to-contour-plate",
+    "link": "/tekla/component/beam-to-contour-plate.html",
+    "product": "Beam to Contour Plate",
+    "title": {
+      "vi": "Beam to Contour Plate — Đổi tấm mô hình bằng dầm sang Contour Plate, giữ nguyên vát góc, bu-lông, đường hàn",
+      "en": "Beam to Contour Plate — Turn beam plates into contour plates, keeping chamfers, bolts and welds"
+    },
+    "description": {
+      "vi": "Chọn tấm mô hình bằng Beam (profile PL), bấm Convert: thành Contour Plate, giữ vát góc, đường cắt, bu-lông, đường hàn và UDA. Miễn phí, Tekla 2017 trở lên.",
+      "en": "Select plates modelled as beams (PL profile) and click Convert: they become contour plates, keeping chamfers, cuts, bolts, welds and UDAs. Free, Tekla 2017 or newer."
+    },
+    "tag": {
+      "vi": "Mới",
+      "en": "New"
+    },
+    "date": "2026-12-15",
+    "cover": "/tekla/component/img/beam-to-contour-plate-1-0.png"
+  },
+  {
     "id": "crane-surge",
     "link": "/tekla/component/crane-surge.html",
     "product": "Crane Surge (CC6)",
