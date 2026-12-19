@@ -1,6 +1,6 @@
 {
-  "version": "1.73P",
-  "released": "2026-12-14",
+  "version": "1.78P",
+  "released": "2026-12-19",
   "guide": "/tekla/component/peb-bracket.html",
   "baseUrl": "/fordownload/tekla-component/",
   "title": {
@@ -9,9 +9,9 @@
   },
   "packages": {
     "bracket": {
-      "file": "iVidLab.PEBBracket_1.73P.tsep",
-      "size": "540 KB",
-      "bytes": 552503,
+      "file": "iVidLab.PEBBracket_1.78P.tsep",
+      "size": "545 KB",
+      "bytes": 558048,
       "range": "2016+"
     }
   },
@@ -82,6 +82,9 @@
   ],
   "notes": {
     "vi": [
+      "1.78P: nút nhiều dầm, cột cao hơn dầm không còn bị cắt và bịt đầu.",
+      "1.77P: cột dừng sát mặt dưới cánh trên có tấm đỉnh; dầm dốc trên cột thấp và dầm ngắn dựng được.",
+      "1.76P: nhận dầm, cột I / H định hình; nút đỉnh nhận các dầm khác chiều dày cánh.",
       "1.73P: chưa kích hoạt thì component hiện thông báo rồi mở hộp thoại ở tab License; phần dựng hình không đổi.",
       "1.72P: sửa số phiên bản trên tiêu đề hộp thoại.",
       "1.71P: kích hoạt license qua trang active.ividlab.com; phần dựng hình không đổi.",
@@ -90,6 +93,9 @@
       "Yêu cầu Tekla 2016 trở lên."
     ],
     "en": [
+      "1.78P: at multi-beam joints a column taller than the beams is no longer cut and capped.",
+      "1.77P: a column stopping under the top flange gets its cap plate; sloped beams on a low column and short beams are built.",
+      "1.76P: rolled I / H beams and columns; top joints accept beams with different flange thickness.",
       "1.73P: if not activated, the component shows a message and opens its dialog on the License tab; modelling is unchanged.",
       "1.72P: fixes the version number in the dialog title.",
       "1.71P: license activation through active.ividlab.com; modelling is unchanged.",
