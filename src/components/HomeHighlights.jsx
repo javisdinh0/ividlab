@@ -21,7 +21,8 @@ const TOOLS = [
   { id: 'xbrace', name: 'X Brace Stiff to Stiff (CC5)', icon: '/tekla/component/img/x-brace-cc5-cover.png', link: '/tekla/component/x-brace-stiff-to-stiff.html', tag: 'Free' },
   { id: 'rafterbase', name: 'PEB Rafter Base (CC7)', icon: '/tekla/component/img/peb-rafter-base-hero.png', link: '/tekla/component/peb-rafter-base.html', tag: 'Free' },
   { id: 'cranesurge', name: 'Crane Surge (CC6)', icon: '/tekla/component/img/crane-surge-cover.png', link: '/tekla/component/crane-surge.html', tag: 'Free' },
-  { id: 'splice', name: 'Splice Bracket (CC10)', icon: '/tekla/component/img/splice-bracket/tekla-moi-noi.png', link: '/tekla/component/splice-bracket.html', tag: 'Free trial' }
+  { id: 'splice', name: 'Splice Bracket (CC10)', icon: '/tekla/component/img/splice-bracket/tekla-moi-noi.png', link: '/tekla/component/splice-bracket.html', tag: 'Free trial' },
+  { id: 'xsplice', name: 'X Bracing Splice (CC8)', product: 'X Bracing Splice', icon: '/tekla/component/img/x-bracing-splice-cover.png', link: '/tekla/component/x-bracing-splice.html' }
 ];
 
 const MONTHS = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'];

@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <!-- Hộp miễn trừ trước khi tải file: giữ dòng này ở mọi trang công khai -->
+  <script src="/download-consent.js" defer></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-en="X Bracing Splice (CC8) – Splice at the crossing of angle X-bracing: split, plate and bolts in one selection - iViDLab">X Bracing Splice (CC8) — Mối nối giao giằng chéo thép góc: tách thanh, bản nối, bu-lông trong một lần chọn - iViDLab</title>
+  <meta name="description" content="X Bracing Splice (CC8) cho Tekla Structures: chọn các thanh giằng chéo thép góc (V đơn hoặc 2V), thanh gián đoạn được tách thành hai part và nối bằng bản mã, bu-lông; tuỳ chọn hàn vào thanh chạy liền. Miễn phí 180 ngày." />
+  <link rel="canonical" href="https://ividlab.com/tekla/component/x-bracing-splice.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="iViDLab" />
+  <meta property="og:title" content="X Bracing Splice (CC8) — Mối nối giao giằng chéo thép góc: tách thanh, bản nối, bu-lông trong một lần chọn" />
+  <meta property="og:description" content="Chọn các thanh giằng chéo thép góc là có mối nối tại giao: thanh gián đoạn được tách, bản nối, bu-lông lỗ ô-van hoặc hàn. Miễn phí 180 ngày, kích hoạt tại active.ividlab.com." />
+  <meta property="og:url" content="https://ividlab.com/tekla/component/x-bracing-splice.html" />
+  <meta property="og:image" content="https://ividlab.com/tekla/component/img/x-bracing-splice-cover.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link href="/fonts/fonts.css" rel="stylesheet">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      try {
+        root.setAttribute('data-theme', localStorage.getItem('ividlab-theme') || 'light');
+        // ?lang=en|vi (link trong thư MailBot): ghi nhớ như nút chuyển ngôn ngữ rồi bỏ khỏi URL.
+        var q = /[?&]lang=(en|vi)(?:&|$)/.exec(location.search);
+        if (q) {
+          if (q[1] === 'en') root.classList.add('lang-en');
+          var u = new URL(location.href); u.searchParams.delete('lang');
+          history.replaceState(history.state, '', u.pathname + u.search + u.hash);
+          localStorage.setItem('ividlab-lang', q[1]);
+        } else if (localStorage.getItem('ividlab-lang') === 'en') root.classList.add('lang-en');
+      } catch (e) {
+        root.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="/tekla/peb-member/assets/article.css" />
+  <script src="/tekla/peb-member/assets/article.js" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"X Bracing Splice (CC8) — Mối nối giao giằng chéo thép góc: tách thanh, bản nối, bu-lông trong một lần chọn","url":"https://ividlab.com/tekla/component/x-bracing-splice.html","description":"X Bracing Splice (CC8) cho Tekla Structures: chọn các thanh giằng chéo thép góc (V đơn hoặc 2V), thanh gián đoạn được tách thành hai part và nối bằng bản mã, bu-lông; tuỳ chọn hàn vào thanh chạy liền. Miễn phí 180 ngày.","image":"https://ividlab.com/tekla/component/img/x-bracing-splice-cover.png","inLanguage":"vi","datePublished":"2026-12-19","dateModified":"2026-12-19","author":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com"},"publisher":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com","logo":{"@type":"ImageObject","url":"https://ividlab.com/logo.svg"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"iViDLab","item":"https://ividlab.com/"},{"@type":"ListItem","position":2,"name":"Tekla App & Component","item":"https://ividlab.com/tekla-component/"},{"@type":"ListItem","position":3,"name":"X Bracing Splice (CC8) — Mối nối giao giằng chéo thép góc: tách thanh, bản nối, bu-lông trong một lần chọn","item":"https://ividlab.com/tekla/component/x-bracing-splice.html"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"X Bracing Splice (CC8)","softwareVersion":"1.04","applicationCategory":"DesignApplication","applicationSubCategory":"Tekla Structures plugin","operatingSystem":"Windows","url":"https://ividlab.com/tekla/component/x-bracing-splice.html","description":"Chọn các thanh giằng chéo thép góc là có mối nối tại giao: thanh gián đoạn được tách, bản nối, bu-lông lỗ ô-van hoặc hàn. Miễn phí 180 ngày, kích hoạt tại active.ividlab.com.","image":"https://ividlab.com/tekla/component/img/x-bracing-splice-cover.png","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com"}}</script>
+  <link rel="stylesheet" href="/noel.css">
+  <script src="/tet.js"></script>
+  <link rel="stylesheet" href="/site-chrome.css">
+  <script src="/site-chrome.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-brand" href="/">iViD<span class="brand-lab">Lab</span></a>
+      <nav class="site-nav" aria-label="Menu">
+        <a class="nav-link" href="/"><span lang="vi" data-lang="vi">// TRANG CHỦ</span><span lang="en" data-lang="en">// HOME</span></a>
+        <a class="nav-link" href="/tools/"><span lang="vi" data-lang="vi">// CÔNG CỤ</span><span lang="en" data-lang="en">// TOOLS</span></a>
+        <a class="nav-link" href="/guides/"><span lang="vi" data-lang="vi">// HƯỚNG DẪN &amp; CHIA SẺ</span><span lang="en" data-lang="en">// GUIDES &amp; TIPS</span></a>
+        <a class="nav-link" href="/tekla-component/" aria-current="page">// TEKLA APP &amp; COMPONENT</a>
+        <a class="nav-link" href="/about/"><span lang="vi" data-lang="vi">// GIỚI THIỆU</span><span lang="en" data-lang="en">// ABOUT</span></a>
+      </nav>
+      <div class="site-header__toggles">
+        <button id="theme-toggle" type="button" class="theme-switch" role="switch" aria-checked="false" aria-label="Chuyển giao diện Sáng / Tối" title="Chuyển giao diện Sáng / Tối">
+          <span class="theme-switch-thumb">☀️</span>
+        </button>
+        <button id="lang-toggle" type="button" class="toggle-btn" title="Chuyển ngôn ngữ / Switch language">🌐 VI</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">iViDLab</a><span aria-hidden="true">›</span><a href="/tekla-component/">Tekla App &amp; Component</a><span aria-hidden="true">›</span><span>X Bracing Splice (CC8)</span>
+    </nav>
+
+    <article class="article">
+      <div lang="vi" data-lang="vi">
+        <header class="article-hero">
+          <div class="eyebrow">Tekla Component // Giằng chéo · Mối nối giao</div>
+          <h1>X Bracing Splice (CC8) — Mối nối giao giằng chéo thép góc: tách thanh, bản nối, bu-lông trong một lần chọn</h1>
+          <p class="lead">Chọn các thanh giằng chéo thép góc: thanh gián đoạn được tách thành hai part, bản nối và bu-lông được dựng ngay trong Tekla Structures, tự tính lại khi dời thanh.</p>
+          <ul class="meta-row"><li>Phiên bản 1.04P</li><li>Tekla 2016 trở lên</li><li>Miễn phí</li></ul>
+          <div class="cta-row"><a class="btn btn--primary" href="#tai-ve">⬇ Tải X Bracing Splice (CC8)</a><a class="btn btn--ghost" href="#lich-su">Lịch sử phiên bản</a></div>
+        </header>
+
+        <div class="callout">
+          <p><strong>Tóm tắt nhanh</strong></p>
+          <ul>
+            <li><strong>Chọn một thanh chạy liền, rồi các thanh còn lại</strong>: mối nối tại giao của giằng chéo thép góc (V đơn hoặc 2V) được dựng ngay.</li>
+            <li><strong>Thanh gián đoạn được tách thật thành 2 part</strong> ngay lúc chọn; xoá liên kết thì thanh <strong>không tự nối lại</strong>.</li>
+            <li><strong>Bản nối + bu-lông</strong>: mặc định 3 bu-lông mỗi đầu thanh và 1 bu-lông giữa trong lỗ ô-van trên bản; hoặc hàn bản vào thanh chạy liền.</li>
+            <li><strong>Dời hay kéo thanh</strong>, liên kết tính lại; kéo đầu một nửa thì hai nửa tự xoay cho thẳng hàng.</li>
+            <li><strong>Miễn phí:</strong> kích hoạt tại active.ividlab.com, mỗi lần dùng 180 ngày. Đã thử trên Tekla 2017.</li>
+          </ul>
+        </div>
+        <figure class="media">
+          <img src="img/x-bracing-splice/tekla-bu-long.png" width="480" height="360" alt="Nút giằng chéo 2V dựng trong Tekla 2017" loading="lazy">
+          <figcaption>Tekla 2017: nút giằng 2V với thiết lập mặc định, 6 bu-lông ở hai đầu thanh gián đoạn và 1 bu-lông giữa trong lỗ ô-van (nhìn thẳng thấy vài chấm chồng nhau).</figcaption>
+        </figure>
+
+        <h2 id="bai-toan">1. Bài toán</h2>
+        <p>Hai giằng chéo thép góc cắt nhau thì một phương phải ngắt ra và nối lại bằng bản mã. Làm tay phải tách thanh, cắt khe, vẽ bản nối, đặt bu-lông, rồi làm lại khi giằng bị dời.</p>
+
+        <h2 id="lam-duoc-gi">2. Làm được gì</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Tính năng</th><th>Mô tả</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Tiết diện</strong></td><td>Thép góc, một thanh (V đơn) hoặc hai thanh lưng-lưng (2V)</td></tr>
+              <tr><td><strong>Tách thanh</strong></td><td>Phương gián đoạn được tách thành 2 part độc lập khi chọn; có thể đổi sang chỉ cắt khe hoặc để nguyên</td></tr>
+              <tr><td><strong>Bản nối</strong></td><td>Bản 6 cạnh; dày tự lấy theo khe giữa hai thanh V (V đơn: 8), hoặc nhập tay</td></tr>
+              <tr><td><strong>Bu-lông</strong></td><td>Hàng bu-lông hai đầu thanh theo bước nhập (mặc định 70 70, 3 bu-lông); khung bu-lông kiểu Tekla</td></tr>
+              <tr><td><strong>Tại thanh chạy liền</strong></td><td>Bu-lông giữa lỗ ô-van trên bản, không bu-lông, hoặc hàn xưởng</td></tr>
+              <tr><td><strong>Theo mô hình</strong></td><td>Dời thanh thì liên kết đi theo; hai nửa lệch phương được tự nắn thẳng</td></tr>
+              <tr><td><strong>Đánh số</strong></td><td>Nửa mới được vẽ ngược chiều để Tekla có thể gộp mark với nửa đối diện</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="cach-dung">3. Cách dùng</h2>
+        <ol class="steps">
+          <li>Mở <strong>Applications &amp; components</strong>, gõ <code>cc8</code>, chọn <strong>X Bracing Splice (CC8)</strong>.</li>
+          <li>Chọn <strong>một thanh V thuộc phương chạy liền</strong> (phần chính). Trong view mặt đứng nên bấm vào cạnh thanh.</li>
+          <li>Chọn <strong>các thanh V còn lại</strong> của nút giao (quét chọn được), rồi bấm <strong>chuột giữa</strong>.</li>
+          <li>Chỉnh thông số trong hộp thoại rồi bấm <strong>Modify</strong>. Riêng ô <strong>Other braces</strong> phải chọn <em>trước khi</em> chèn.</li>
+        </ol>
+        <p>Thanh cùng phương với thanh chọn đầu tiên (lệch tối đa 3°) được coi là chạy liền, còn lại là phương gián đoạn. Chi tiết không phải thép góc bị bỏ qua và có cảnh báo.</p>
+
+        <h2 id="hop-thoai">4. Hộp thoại: từng tab, từng thông số</h2>
+        <p>Hộp thoại có 7 tab: <strong>Picture</strong>, <strong>Plates</strong>, <strong>Bolts</strong>, <strong>Crossing</strong>, <strong>General</strong>, <strong>About</strong>, <strong>License</strong>. Số đỏ trên ảnh ứng với số trong bảng của tab đó.</p>
+
+        <h3 id="tab-picture">4.1. Tab Picture</h3>
+        <figure class="media">
+          <img src="img/x-bracing-splice/dlg-picture.png?v=102" width="784" height="478" alt="Picture" loading="lazy">
+          <figcaption>Hình tổng quát mối nối; tab này không có ô nhập.</figcaption>
+        </figure>
+
+        <h3 id="tab-plates">4.2. Tab Plates: bản nối</h3>
+        <figure class="media">
+          <img src="img/x-bracing-splice/dlg-plates.png" width="784" height="160" alt="Plates" loading="lazy">
+          <figcaption>Tab Plates.</figcaption>
+        </figure>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Ô</th><th>Mặc định</th><th>Ý nghĩa</th></tr></thead>
+            <tbody>
+              <tr><td><span class="dlg-num">1</span><strong>Thickness</strong><br><code>cbXT</code></td><td>0</td><td>Chiều dày bản nối. 0 = lấy theo khe thật giữa hai thanh V (làm tròn 0,5 mm); V đơn hoặc không đo được khe thì 8. Nhập khác khe thật quá 0,6 mm sẽ có cảnh báo.</td></tr>
+              <tr><td><span class="dlg-num">2</span><strong>Name</strong><br><code>cbXName</code></td><td>SPLICE</td><td>Tên bản nối.</td></tr>
+              <tr><td><span class="dlg-num">3</span><strong>Prefix, Start no.</strong><br><code>cbXPfx</code><br><code>cbXNo</code></td><td>G / 1</td><td>Tiền tố và số bắt đầu, dùng cho cả part và assembly của bản nối.</td></tr>
+              <tr><td><span class="dlg-num">4</span><strong>Material</strong><br><code>cbMat</code></td><td>SS400</td><td>Vật liệu bản nối.</td></tr>
+              <tr><td><span class="dlg-num">5</span><strong>Plate edge past the angle</strong><br><code>cbMargin</code></td><td>10</td><td>Phần bản nối rộng hơn thanh góc ở mỗi bên, tại hai đầu bản.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 id="tab-bolts">4.3. Tab Bolts: bu-lông, khoảng cách, cách tách thanh</h3>
+        <figure class="media">
+          <img src="img/x-bracing-splice/dlg-bolts.png" width="784" height="506" alt="Bolts" loading="lazy">
+          <figcaption>Tab Bolts: khung bu-lông ở trên, kích thước mối nối đặt ngay trên hình ở dưới.</figcaption>
+        </figure>
+        <p><strong>Khung bu-lông (phần trên)</strong></p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Ô</th><th>Mặc định</th><th>Ý nghĩa</th></tr></thead>
+            <tbody>
+              <tr><td><span class="dlg-num">1</span><strong>Bolt size, Bolt standard</strong><br><code>cbBoltSize</code><br><code>cbBoltStd</code></td><td>20 · 933 - GR8.8</td><td>Cỡ và tiêu chuẩn bu-lông trong danh mục Tekla.</td></tr>
+              <tr><td><span class="dlg-num">2</span><strong>Tolerance</strong><br><code>cbBoltTol</code></td><td>2</td><td>Đường kính lỗ = cỡ bu-lông + giá trị này (M20: 2 ra lỗ 22).</td></tr>
+              <tr><td><span class="dlg-num">3</span><strong>Thread in mat</strong><br><code>cbThread</code></td><td>Default</td><td>Ren trong vật liệu: <em>Default</em> (như Yes), <em>No</em>, <em>Yes</em>.</td></tr>
+              <tr><td><span class="dlg-num">4</span><strong>Site / Workshop</strong><br><code>cbSite</code></td><td>Site</td><td>Bu-lông công trường hay xưởng.</td></tr>
+              <tr><td><span class="dlg-num">5</span><strong>Slot X, Slot Y</strong><br><code>cbSlotX</code><br><code>cbSlotY</code></td><td>0 · 0</td><td>Phần dài thêm của lỗ cho bu-lông hai đầu: X dọc thanh, Y ngang thanh. Chỉ có tác dụng khi Hole type khác Default.</td></tr>
+              <tr><td><span class="dlg-num">6</span><strong>Hole type</strong><br><code>cbHole</code></td><td>Default</td><td><em>Default</em> (lỗ tròn), <em>Slotted</em>, <em>Oversized</em>, cho bu-lông hai đầu.</td></tr>
+              <tr><td><span class="dlg-num">7</span><strong>Rotate Slots</strong><br><code>cbSlotRot</code></td><td>Default</td><td><em>Default</em>, <em>Odd</em>, <em>Even</em>, <em>Parallel</em>.</td></tr>
+              <tr><td><span class="dlg-num">8</span><strong>Slots in</strong><br><code>cbSlotIn</code></td><td>All parts</td><td>Chi tiết có lỗ ô-van: <em>All parts</em>, <em>Plate</em>, <em>Braces</em>.</td></tr>
+              <tr><td><span class="dlg-num">9</span><strong>Bolt / Washer / Nut, Effect in modify</strong><br><code>cbBolt</code><br><code>cbWasher1</code><br><code>cbNut1</code></td><td>Bolt, Washer 3, Nut 1</td><td>Bật tắt thân bu-lông, long đen, đai ốc; <em>Effect in modify</em> quyết định các ô này có áp khi Modify.</td></tr>
+              <tr><td><span class="dlg-num">10</span><strong>Extra length</strong><br><code>cbExtraLen</code></td><td>0</td><td>Chiều dài bu-lông cộng thêm.</td></tr>
+              <tr><td><span class="dlg-num">11</span><strong>Bolt head</strong><br><code>cbHead</code></td><td>Front side</td><td>Đầu bu-lông ở mặt trước (<em>Front side</em>) hay mặt sau (<em>Back side</em>).</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>Mối nối (phần dưới)</strong></p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Ô</th><th>Mặc định</th><th>Ý nghĩa</th></tr></thead>
+            <tbody>
+              <tr><td><span class="dlg-num">12</span><strong>At through brace</strong><br><code>cbMid</code></td><td>Bolt in slot</td><td>Bản nối liên kết với thanh chạy liền thế nào.<ul><li><em>Bolt in slot</em>: một bu-lông giữa, lỗ ô-van dọc thanh gián đoạn, chỉ khoét trên bản.</li><li><em>No bolt</em>: không bu-lông, không hàn.</li><li><em>Weld, no bolt</em>: hàn xưởng; bản nối và thanh chạy liền vào chung assembly của thanh chọn đầu tiên. Bu-lông hai đầu thanh vẫn giữ.</li></ul></td></tr>
+              <tr><td><span class="dlg-num">13</span><strong>Slot (+)</strong><br><code>cbSlot</code></td><td>22</td><td>Phần dài thêm của lỗ giữa (M20, tolerance 2: lỗ 22 × 44).</td></tr>
+              <tr><td><span class="dlg-num">14</span><strong>Weld size</strong><br><code>cbWeld</code></td><td>6</td><td>Cạnh mối hàn góc, dùng khi chọn <em>Weld, no bolt</em>.</td></tr>
+              <tr><td><span class="dlg-num">15</span><strong>Other braces</strong><br><code>cbCut</code></td><td>Split into 2 parts</td><td>Xử lý thanh gián đoạn. <strong>Chỉ có tác dụng lúc chọn thanh.</strong><ul><li><em>Split into 2 parts</em>: tách thành hai part độc lập; xoá liên kết thanh không tự liền (muốn liền thì dùng Combine).</li><li><em>Cut the gap only</em>: thanh vẫn là một part, chỉ cắt khe tại giao.</li><li><em>Keep whole</em>: không đụng tới thanh, chỉ tạo bản nối và bu-lông.</li></ul></td></tr>
+              <tr><td><span class="dlg-num">16</span><strong>gap</strong><br><code>cbXClear</code></td><td>15</td><td>Khe từ đầu thanh gián đoạn tới thanh chạy liền.</td></tr>
+              <tr><td><span class="dlg-num">17</span><strong>Đầu thanh → bu-lông đầu</strong><br><code>cbEndEdge</code></td><td>45</td><td>Từ đầu thanh tới bu-lông đầu tiên.</td></tr>
+              <tr><td><span class="dlg-num">18</span><strong>Bước bu-lông</strong><br><code>cbPitch</code></td><td>70 70</td><td>Các bước dọc thanh, ví dụ <code>70 70</code> (3 bu-lông) hoặc <code>3*70</code>.</td></tr>
+              <tr><td><span class="dlg-num">19</span><strong>Mép bản sau bu-lông cuối</strong><br><code>cbPlEdge</code></td><td>45</td><td>Phần bản nối vượt quá bu-lông cuối.</td></tr>
+              <tr><td><span class="dlg-num">20</span><strong>Gauge</strong><br><code>cbGauge</code></td><td>0</td><td>Đường bu-lông tính từ gót thép góc; 0 = giữa cánh.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <figure class="media">
+          <img src="img/x-bracing-splice/tekla-han.png" width="480" height="360" alt="Tekla 2017" loading="lazy">
+          <figcaption>Tekla 2017: At through brace = Weld, no bolt. Còn 6 bu-lông đầu thanh, bản nối hàn vào thanh chạy liền (ký hiệu hàn màu xanh nhạt ở giữa).</figcaption>
+        </figure>
+
+        <h3 id="tab-crossing">4.4. Tab Crossing</h3>
+        <figure class="media">
+          <img src="img/x-bracing-splice/dlg-crossing.png" width="784" height="140" alt="Crossing" loading="lazy">
+          <figcaption>Tab Crossing.</figcaption>
+        </figure>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Ô</th><th>Mặc định</th><th>Ý nghĩa</th></tr></thead>
+            <tbody>
+              <tr><td><span class="dlg-num">1</span><strong>Half width at centre (0 = auto)</strong><br><code>cbXHalf</code></td><td>0</td><td>Nửa bề rộng bản nối tại giao. 0 = tự tính theo bề rộng hai phương giằng.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 id="tab-general">4.5. Tab General</h3>
+        <figure class="media">
+          <img src="img/x-bracing-splice/dlg-general.png" width="784" height="70" alt="General" loading="lazy">
+          <figcaption>Tab General.</figcaption>
+        </figure>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Ô</th><th>Mặc định</th><th>Ý nghĩa</th></tr></thead>
+            <tbody>
+              <tr><td><span class="dlg-num">1</span><strong>Class of the splice plate</strong><br><code>cbClass</code></td><td>99</td><td>Class của bản nối. Hai nửa thanh giữ Class của thanh gốc.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 id="tab-about">4.6. Tab About và License</h3>
+        <figure class="media">
+          <img src="img/x-bracing-splice/dlg-about.png?v=104" width="784" height="320" alt="About" loading="lazy">
+          <figcaption>Tab About: phiên bản đang cài, liên hệ và đường dẫn tệp nhật ký.</figcaption>
+        </figure>
+        <figure class="media">
+          <img src="img/x-bracing-splice/dlg-license.png?v=104" width="784" height="390" alt="License" loading="lazy">
+          <figcaption>Tab License (Product Key và ngày đã che). Xem mục Kích hoạt.</figcaption>
+        </figure>
+
+        <h2 id="luu-y">5. Lưu ý</h2>
+        <ul>
+          <li>Component dựng hình theo thông số bạn nhập, <strong>không tính toán kết cấu</strong>.</li>
+          <li>Làm liên kết đầu thanh (bu-lông, cắt, fitting) <strong>sau</strong> CC8: những gì đã có ở đầu bên nửa mới không chuyển sang nửa mới.</li>
+          <li>Kéo đầu một nửa thì hai nửa tự xoay cho thẳng (lệch tới 20°). Muốn hoàn tác, bấm <strong>Ctrl+Z hai lần</strong> (lần đầu chỉ bỏ bước nắn). Chưa thử trên model nhiều người dùng.</li>
+          <li>Với V75 và V90 để lỗ giữa ô-van mặc định, Tekla có thể gắn cảnh báo cho liên kết (kiểm mép bu-lông đo từ đầu lỗ ô-van). Lỗ trên thanh V vẫn là lỗ tròn.</li>
+          <li>Đánh số: bốn thanh cùng tên cho hai mark ở bốn nửa và một mark cho hai thanh chạy liền. Thép góc không đều cạnh: nửa mới có mark riêng.</li>
+          <li>Bản 1.04P; gói cài cho Tekla 2016 trở lên, <strong>mới thử trên Tekla 2017</strong>.</li>
+        </ul>
+
+        <h2 id="cai-dat">6. Cài đặt</h2>
+        <ol class="steps">
+          <li>Chọn phiên bản Tekla ở mục <a href="#tai-ve">Tải về</a>, đóng Tekla Structures.</li>
+          <li>Nhấp đúp tệp <code>.tsep</code>, tick phiên bản Tekla, bấm <strong>Import</strong>; gói được cài khi Tekla khởi động lần sau.</li>
+        </ol>
+        <ul>
+          <li>Component nằm trong nhóm <strong>iViDLab</strong> của danh mục Applications &amp; components.</li>
+        </ul>
+
+        <h2 id="kich-hoat">7. Kích hoạt miễn phí, 180 ngày</h2>
+        <p>X Bracing Splice (CC8) <strong>miễn phí</strong>, mỗi lần kích hoạt dùng được 180 ngày.</p>
+        <ol class="steps">
+          <li>Mở hộp thoại của component, tab <strong>License</strong>, bấm <strong>Copy</strong> để chép nguyên Product Key (dạng <code>CC8-…</code>).</li>
+          <li>Mở <a href="https://active.ividlab.com/" target="_blank" rel="noopener">active.ividlab.com</a>, dán Product Key vào ô <strong>Product Key</strong> rồi bấm <strong>Lấy Active Key</strong>.</li>
+          <li>Bấm <strong>Chép Active Key</strong> để chép toàn bộ Active Key vừa hiện.</li>
+          <li>Dán vào ô <strong>Active Key</strong> của hộp thoại License rồi bấm <strong>Activate</strong>.</li>
+        </ol>
+        <ul>
+          <li><strong>Kích hoạt lại:</strong> từ 7 ngày trước hạn (hoặc khi đã hết hạn), dán lại Product Key trên trang để nhận Active Key mới 180 ngày. Làm sớm hơn, trang báo hạn hiện tại và hiện lại Active Key đang dùng.</li>
+          <li>Mỗi máy dùng Product Key của chính máy đó.</li>
+          <li>Trang không yêu cầu tên hay email. Mỗi mạng nhận tối đa 20 key mới một ngày.</li>
+        </ul>
+
+        <p><strong>Chưa kích hoạt:</strong> từ bản 1.04P, chèn component sẽ hiện thông báo rồi mở sẵn hộp thoại ở tab <strong>License</strong>. Chưa có Active Key thì component không tách thanh và không dựng chi tiết nào.</p>
+        <p>Xem <a href="/tekla/component/kich-hoat.html">hướng dẫn kích hoạt tại active.ividlab.com có hình từng bước</a>.</p>
+
+        <h2 id="hoi-dap">8. Hỏi đáp về license</h2>
+        <h3>Cài lại Windows thì có mất license không?</h3>
+        <p>Nếu vẫn là máy cũ, dán lại Active Key cũ là chạy. Nếu bạn mất key và key còn hạn, dán lại Product Key tại <a href="https://active.ividlab.com/" target="_blank" rel="noopener">active.ividlab.com</a> để xem lại. Nếu key đã hết hạn thì kích hoạt lại trên trang.</p>
+        <h3>Thay bo mạch chủ hoặc CPU khác đời thì sao?</h3>
+        <p>Key không chuyển sang máy khác được. Máy mới có Product Key mới và cần kích hoạt một key riêng.</p>
+        <h3>Dán lại Product Key nhưng không có key mới?</h3>
+        <p>Có thể key hiện tại của bạn còn hơn 7 ngày. Trang báo máy đã được kích hoạt kèm ngày hết hạn; hãy tiếp tục dùng key đang có.</p>
+        <h2 id="lich-su">9. Lịch sử phiên bản</h2>
+        <div class="table-wrap">
+          <table class="version-history">
+            <thead><tr><th>Phiên bản</th><th>Ngày</th><th>Sửa lỗi, nâng cấp</th></tr></thead>
+            <tbody>
+              <tr><td><strong>1.04P</strong></td><td>14/12/2026</td><td>Chèn component khi chưa kích hoạt: hiện thông báo rồi mở hộp thoại ở tab License. Phần dựng hình không đổi.</td></tr>
+              <tr><td><strong>1.03P</strong></td><td>13/12/2026</td><td>Kích hoạt trên trang web thay cho email. Phần dựng hình không đổi.</td></tr>
+              <tr><td><strong>1.02P</strong></td><td>09/12/2026</td><td>Vẽ lại ảnh tab Picture trong hộp thoại.</td></tr>
+              <tr><td><strong>1.01P</strong></td><td>09/12/2026</td><td>Bản đầu tiên: mối nối giao giằng chéo thép góc (V đơn, 2V), tách thanh gián đoạn khi chọn, bản nối, bu-lông, bu-lông giữa lỗ ô-van hoặc hàn, tự nắn thẳng hai nửa; tìm bằng <code>cc8</code> trong nhóm iViDLab.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      </div>
+
+      <div lang="en" data-lang="en">
+        <header class="article-hero">
+          <div class="eyebrow">Tekla Component // X-bracing · Crossing splice</div>
+          <h1>X Bracing Splice (CC8) — Splice at the crossing of angle X-bracing: split, plate and bolts in one selection</h1>
+          <p class="lead">Pick the angle diagonals: the interrupted one is split into two parts, the splice plate and bolts are modelled in Tekla Structures and recalculated when the braces move.</p>
+          <ul class="meta-row"><li>Version 1.04P</li><li>Tekla 2016 and later</li><li>Free</li></ul>
+          <div class="cta-row"><a class="btn btn--primary" href="#tai-ve">⬇ Download X Bracing Splice (CC8)</a><a class="btn btn--ghost" href="#version-history">Version history</a></div>
+        </header>
+
+        <div class="callout">
+          <p><strong>In short</strong></p>
+          <ul>
+            <li><strong>Pick one through brace, then the others</strong>: the splice at the crossing of angle X-bracing (single or double angle) is modelled at once.</li>
+            <li><strong>The interrupted braces are really split into 2 parts</strong> as you pick them; deleting the component does <strong>not</strong> rejoin them.</li>
+            <li><strong>Splice plate and bolts</strong>: by default 3 bolts at each brace end and 1 middle bolt in a slotted hole in the plate; or weld the plate to the through brace.</li>
+            <li><strong>Move or drag a brace</strong> and the connection is recalculated; drag the end of one half and the two halves turn back into line.</li>
+            <li><strong>Free:</strong> activation at active.ividlab.com, 180 days each time. Tested on Tekla 2017.</li>
+          </ul>
+        </div>
+        <figure class="media">
+          <img src="img/x-bracing-splice/tekla-bu-long.png" width="480" height="360" alt="A double-angle crossing built in Tekla 2017" loading="lazy">
+          <figcaption>Tekla 2017: double-angle crossing with the default settings, 6 bolts at the two interrupted ends and 1 middle bolt in the slotted hole (seen head-on as overlapping dots).</figcaption>
+        </figure>
+
+        <h2 id="problem">1. The problem</h2>
+        <p>Where two angle diagonals cross, one of them has to be interrupted and spliced with a plate. By hand that means splitting the bar, trimming the gap, drawing the plate and placing the bolts, then doing it again when the bracing moves.</p>
+
+        <h2 id="what-it-does">2. What it does</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Feature</th><th>Description</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Section</strong></td><td>Angles, single or double back to back</td></tr>
+              <tr><td><strong>Splitting</strong></td><td>The interrupted diagonal is split into 2 separate parts as you pick; can be changed to cut the gap only or keep whole</td></tr>
+              <tr><td><strong>Splice plate</strong></td><td>Six-sided plate; thickness taken from the gap between the two angles (single angle: 8) or typed in</td></tr>
+              <tr><td><strong>Bolts</strong></td><td>A row at each brace end from the typed pitches (default 70 70, 3 bolts); Tekla-style bolt block</td></tr>
+              <tr><td><strong>At the through brace</strong></td><td>Middle bolt in a slotted hole in the plate, no bolt, or shop weld</td></tr>
+              <tr><td><strong>Follows the model</strong></td><td>Move a brace and the connection follows; halves pulled out of line are straightened</td></tr>
+              <tr><td><strong>Numbering</strong></td><td>The new half is modelled in the opposite direction so Tekla can give it the same mark as the opposite half</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="how-to-use">3. How to use it</h2>
+        <ol class="steps">
+          <li>Open <strong>Applications &amp; components</strong>, type <code>cc8</code>, choose <strong>X Bracing Splice (CC8)</strong>.</li>
+          <li>Pick <strong>one angle of the diagonal that stays continuous</strong> (main part). In an elevation view click on an edge of the bar.</li>
+          <li>Pick <strong>the other angles</strong> of the crossing (window selection works), then press the <strong>middle button</strong>.</li>
+          <li>Adjust the dialog and press <strong>Modify</strong>. <strong>Other braces</strong> must be set <em>before</em> inserting.</li>
+        </ol>
+        <p>Angles within 3° of the first one picked stay continuous; the others are the interrupted diagonal. Parts that are not angles are ignored with a warning.</p>
+
+        <h2 id="dialog">4. The dialog: every tab, every setting</h2>
+        <p>The dialog has 7 tabs: <strong>Picture</strong>, <strong>Plates</strong>, <strong>Bolts</strong>, <strong>Crossing</strong>, <strong>General</strong>, <strong>About</strong>, <strong>License</strong>. Red numbers on each picture match the table of that tab.</p>
+
+        <h3 id="tab-en-picture">4.1. Picture tab</h3>
+        <figure class="media">
+          <img src="img/x-bracing-splice/dlg-picture.png?v=102" width="784" height="478" alt="Picture" loading="lazy">
+          <figcaption>Overview of the splice; this tab has no input.</figcaption>
+        </figure>
+
+        <h3 id="tab-en-plates">4.2. Plates tab: the splice plate</h3>
+        <figure class="media">
+          <img src="img/x-bracing-splice/dlg-plates.png" width="784" height="160" alt="Plates" loading="lazy">
+          <figcaption>Tab Plates.</figcaption>
+        </figure>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Box</th><th>Default</th><th>Meaning</th></tr></thead>
+            <tbody>
+              <tr><td><span class="dlg-num">1</span><strong>Thickness</strong><br><code>cbXT</code></td><td>0</td><td>Plate thickness. 0 = the real gap between the two angles (rounded to 0.5 mm); 8 for a single angle or when no gap can be measured. A value that differs from the gap by more than 0.6 mm gives a warning.</td></tr>
+              <tr><td><span class="dlg-num">2</span><strong>Name</strong><br><code>cbXName</code></td><td>SPLICE</td><td>Plate name.</td></tr>
+              <tr><td><span class="dlg-num">3</span><strong>Prefix, Start no.</strong><br><code>cbXPfx</code><br><code>cbXNo</code></td><td>G / 1</td><td>Prefix and start number, used for both the part and the assembly of the plate.</td></tr>
+              <tr><td><span class="dlg-num">4</span><strong>Material</strong><br><code>cbMat</code></td><td>SS400</td><td>Plate material.</td></tr>
+              <tr><td><span class="dlg-num">5</span><strong>Plate edge past the angle</strong><br><code>cbMargin</code></td><td>10</td><td>How far the plate ends are wider than the angle on each side.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 id="tab-en-bolts">4.3. Bolts tab: bolts, spacing, how braces are split</h3>
+        <figure class="media">
+          <img src="img/x-bracing-splice/dlg-bolts.png" width="784" height="506" alt="Bolts" loading="lazy">
+          <figcaption>Bolts tab: the bolt block on top, the splice dimensions on the picture below.</figcaption>
+        </figure>
+        <p><strong>Bolt block (upper part)</strong></p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Box</th><th>Default</th><th>Meaning</th></tr></thead>
+            <tbody>
+              <tr><td><span class="dlg-num">1</span><strong>Bolt size, Bolt standard</strong><br><code>cbBoltSize</code><br><code>cbBoltStd</code></td><td>20 · 933 - GR8.8</td><td>Bolt size and standard from the Tekla catalog.</td></tr>
+              <tr><td><span class="dlg-num">2</span><strong>Tolerance</strong><br><code>cbBoltTol</code></td><td>2</td><td>Hole diameter = bolt size + this value (M20: 2 gives 22).</td></tr>
+              <tr><td><span class="dlg-num">3</span><strong>Thread in mat</strong><br><code>cbThread</code></td><td>Default</td><td><em>Default</em> (same as Yes), <em>No</em>, <em>Yes</em>.</td></tr>
+              <tr><td><span class="dlg-num">4</span><strong>Site / Workshop</strong><br><code>cbSite</code></td><td>Site</td><td>Site or workshop bolts.</td></tr>
+              <tr><td><span class="dlg-num">5</span><strong>Slot X, Slot Y</strong><br><code>cbSlotX</code><br><code>cbSlotY</code></td><td>0 · 0</td><td>Extra hole length for the end bolts: X along the brace, Y across it. Only used when Hole type is not Default.</td></tr>
+              <tr><td><span class="dlg-num">6</span><strong>Hole type</strong><br><code>cbHole</code></td><td>Default</td><td><em>Default</em> (round), <em>Slotted</em>, <em>Oversized</em>, for the end bolts.</td></tr>
+              <tr><td><span class="dlg-num">7</span><strong>Rotate Slots</strong><br><code>cbSlotRot</code></td><td>Default</td><td><em>Default</em>, <em>Odd</em>, <em>Even</em>, <em>Parallel</em>.</td></tr>
+              <tr><td><span class="dlg-num">8</span><strong>Slots in</strong><br><code>cbSlotIn</code></td><td>All parts</td><td>Parts with slotted holes: <em>All parts</em>, <em>Plate</em>, <em>Braces</em>.</td></tr>
+              <tr><td><span class="dlg-num">9</span><strong>Bolt / Washer / Nut, Effect in modify</strong><br><code>cbBolt</code><br><code>cbWasher1</code><br><code>cbNut1</code></td><td>Bolt, Washer 3, Nut 1</td><td>Bolt shank, washers and nuts on or off; <em>Effect in modify</em> says whether these boxes apply on Modify.</td></tr>
+              <tr><td><span class="dlg-num">10</span><strong>Extra length</strong><br><code>cbExtraLen</code></td><td>0</td><td>Extra bolt length.</td></tr>
+              <tr><td><span class="dlg-num">11</span><strong>Bolt head</strong><br><code>cbHead</code></td><td>Front side</td><td>Bolt head on the <em>Front side</em> or <em>Back side</em>.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>The splice (lower part)</strong></p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Box</th><th>Default</th><th>Meaning</th></tr></thead>
+            <tbody>
+              <tr><td><span class="dlg-num">12</span><strong>At through brace</strong><br><code>cbMid</code></td><td>Bolt in slot</td><td>How the plate meets the through brace.<ul><li><em>Bolt in slot</em>: one middle bolt, slot along the interrupted diagonal, in the plate only.</li><li><em>No bolt</em>: neither bolt nor weld.</li><li><em>Weld, no bolt</em>: shop weld; the plate and the through braces join the assembly of the first brace picked. The end bolts stay.</li></ul></td></tr>
+              <tr><td><span class="dlg-num">13</span><strong>Slot (+)</strong><br><code>cbSlot</code></td><td>22</td><td>Extra length of the middle hole (M20, tolerance 2: 22 × 44).</td></tr>
+              <tr><td><span class="dlg-num">14</span><strong>Weld size</strong><br><code>cbWeld</code></td><td>6</td><td>Fillet size, used with <em>Weld, no bolt</em>.</td></tr>
+              <tr><td><span class="dlg-num">15</span><strong>Other braces</strong><br><code>cbCut</code></td><td>Split into 2 parts</td><td>What happens to the interrupted braces. <strong>Applied only while picking.</strong><ul><li><em>Split into 2 parts</em>: two separate parts; deleting the component does not rejoin them (use Combine).</li><li><em>Cut the gap only</em>: the bar stays one part, only the gap is cut.</li><li><em>Keep whole</em>: the bar is not touched, only plate and bolts are created.</li></ul></td></tr>
+              <tr><td><span class="dlg-num">16</span><strong>gap</strong><br><code>cbXClear</code></td><td>15</td><td>Gap between the interrupted brace ends and the through brace.</td></tr>
+              <tr><td><span class="dlg-num">17</span><strong>End to first bolt</strong><br><code>cbEndEdge</code></td><td>45</td><td>Brace end to the first bolt.</td></tr>
+              <tr><td><span class="dlg-num">18</span><strong>Bolt pitches</strong><br><code>cbPitch</code></td><td>70 70</td><td>Pitches along the brace, e.g. <code>70 70</code> (3 bolts) or <code>3*70</code>.</td></tr>
+              <tr><td><span class="dlg-num">19</span><strong>Plate past last bolt</strong><br><code>cbPlEdge</code></td><td>45</td><td>Plate edge past the last bolt.</td></tr>
+              <tr><td><span class="dlg-num">20</span><strong>Gauge</strong><br><code>cbGauge</code></td><td>0</td><td>Bolt line from the heel of the angle; 0 = middle of the leg.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <figure class="media">
+          <img src="img/x-bracing-splice/tekla-han.png" width="480" height="360" alt="Tekla 2017" loading="lazy">
+          <figcaption>Tekla 2017: At through brace = Weld, no bolt. The 6 end bolts remain and the plate is welded to the through brace (pale blue weld symbol at the centre).</figcaption>
+        </figure>
+
+        <h3 id="tab-en-crossing">4.4. Crossing tab</h3>
+        <figure class="media">
+          <img src="img/x-bracing-splice/dlg-crossing.png" width="784" height="140" alt="Crossing" loading="lazy">
+          <figcaption>Tab Crossing.</figcaption>
+        </figure>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Box</th><th>Default</th><th>Meaning</th></tr></thead>
+            <tbody>
+              <tr><td><span class="dlg-num">1</span><strong>Half width at centre (0 = auto)</strong><br><code>cbXHalf</code></td><td>0</td><td>Half width of the plate at the crossing. 0 = worked out from the widths of both diagonals.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 id="tab-en-general">4.5. General tab</h3>
+        <figure class="media">
+          <img src="img/x-bracing-splice/dlg-general.png" width="784" height="70" alt="General" loading="lazy">
+          <figcaption>Tab General.</figcaption>
+        </figure>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Box</th><th>Default</th><th>Meaning</th></tr></thead>
+            <tbody>
+              <tr><td><span class="dlg-num">1</span><strong>Class of the splice plate</strong><br><code>cbClass</code></td><td>99</td><td>Class of the splice plate. The brace halves keep the class of the original bar.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 id="tab-en-about">4.6. About and License tabs</h3>
+        <figure class="media">
+          <img src="img/x-bracing-splice/dlg-about.png?v=104" width="784" height="320" alt="About" loading="lazy">
+          <figcaption>About tab: installed version, contact and log file path.</figcaption>
+        </figure>
+        <figure class="media">
+          <img src="img/x-bracing-splice/dlg-license.png?v=104" width="784" height="390" alt="License" loading="lazy">
+          <figcaption>License tab (Product Key and date masked). See Activation.</figcaption>
+        </figure>
+
+        <h2 id="notes">5. Notes</h2>
+        <ul>
+          <li>The component models what you enter and <strong>does no structural design</strong>.</li>
+          <li>Make the brace end connections (bolts, cuts, fittings) <strong>after</strong> CC8: anything already at the end on the new half's side is not moved to it.</li>
+          <li>Drag the end of one half and both halves turn back into line (up to 20°). To undo press <strong>Ctrl+Z twice</strong> (the first only removes the straightening). Not tried on multi-user models.</li>
+          <li>With L75 and L90 and the default middle slot, Tekla may flag the connection with a warning (bolt edge check measured from the end of the slot). The holes in the angles stay round.</li>
+          <li>Numbering: four braces of the same name give two marks for the four halves and one for the two through braces. Unequal angles: the new half gets its own mark.</li>
+          <li>Version 1.04P; the package installs on Tekla 2016 and later, <strong>tested on Tekla 2017 only</strong>.</li>
+        </ul>
+
+        <h2 id="install">6. Installing</h2>
+        <ol class="steps">
+          <li>Choose your Tekla version under <a href="#tai-ve">Download</a> and close Tekla Structures.</li>
+          <li>Double-click the <code>.tsep</code> file, tick your Tekla version and click <strong>Import</strong>; it is installed at the next Tekla start.</li>
+        </ol>
+        <ul>
+          <li>The component is in the <strong>iViDLab</strong> group of Applications &amp; components.</li>
+        </ul>
+
+        <h2 id="activate-en">7. Free activation, 180 days</h2>
+        <p>X Bracing Splice (CC8) is <strong>free</strong>, and each activation lasts 180 days.</p>
+        <ol class="steps">
+          <li>Open the component dialog, <strong>License</strong> tab, and click <strong>Copy</strong> to copy the whole Product Key (it looks like <code>CC8-…</code>).</li>
+          <li>Open <a href="https://active.ividlab.com/" target="_blank" rel="noopener">active.ividlab.com</a>, paste the Product Key into the <strong>Product Key</strong> box and click <strong>Get Active Key</strong>.</li>
+          <li>Click <strong>Copy Active Key</strong> to copy the whole Active Key shown.</li>
+          <li>Paste it into the <strong>Active Key</strong> box of the License dialog and click <strong>Activate</strong>.</li>
+        </ol>
+        <ul>
+          <li><strong>Re-activation:</strong> from 7 days before expiry (or after it), paste the Product Key on the page again to get a new 180-day Active Key. If you do it earlier, the page shows your expiry date and the current Active Key again.</li>
+          <li>Each machine uses its own Product Key.</li>
+          <li>The page does not ask for your name or email. One network can get at most 20 new keys a day.</li>
+        </ul>
+
+        <p><strong>Not activated yet:</strong> from 1.04P, inserting the component shows a message and opens the dialog on the <strong>License</strong> tab. Without an Active Key the component neither splits the braces nor builds anything.</p>
+        <p>See the <a href="/tekla/component/kich-hoat.html">step-by-step activation guide for active.ividlab.com</a>.</p>
+
+        <h2 id="faq-en">8. License FAQ</h2>
+        <h3>Do I lose the license if I reinstall Windows?</h3>
+        <p>If it is still the same machine, paste your old Active Key again and it works. If you lost the key and it has not expired, paste the Product Key again at <a href="https://active.ividlab.com/" target="_blank" rel="noopener">active.ividlab.com</a> to see it. If the key has expired, activate again on that page.</p>
+        <h3>What if I change the motherboard or switch to a different CPU generation?</h3>
+        <p>A key cannot be moved to another computer. A new computer has a new Product Key and needs its own activation.</p>
+        <h3>I pasted the Product Key again but did not get a new key?</h3>
+        <p>Your current key may still have more than 7 days left. The reply tells you until when it is valid and from when you can send again; keep using the key you were issued.</p>
+        <h2 id="version-history">9. Version history</h2>
+        <div class="table-wrap">
+          <table class="version-history">
+            <thead><tr><th>Version</th><th>Date</th><th>Fixes and upgrades</th></tr></thead>
+            <tbody>
+              <tr><td><strong>1.04P</strong></td><td>14 Dec 2026</td><td>Inserting the component before activation shows a message and opens the dialog on the License tab. Modelling is unchanged.</td></tr>
+              <tr><td><strong>1.03P</strong></td><td>13 Dec 2026</td><td>Activation on the web page instead of email. Modelling is unchanged.</td></tr>
+              <tr><td><strong>1.02P</strong></td><td>9 Dec 2026</td><td>Redrawn picture on the Picture tab.</td></tr>
+              <tr><td><strong>1.01P</strong></td><td>9 Dec 2026</td><td>First release: splice at the crossing of angle X-bracing (single or double angle), splits the interrupted braces on selection, splice plate, bolts, slotted middle bolt or weld, straightens the two halves; type <code>cc8</code>, iViDLab group.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      </div>
+
+      <section aria-labelledby="tai-ve">
+        <h2 id="tai-ve"><span lang="vi" data-lang="vi">Tải về</span><span lang="en" data-lang="en">Download</span></h2>
+        <div data-peb-download="/tekla/component/downloads-x-bracing-splice.json"></div>
+
+        <div class="key-card">
+          <img class="key-card__qr" src="/tekla/peb-member/img/zalo-group-qr.png" width="516" height="516" alt="Mã QR nhóm Zalo người dùng iViDLab" loading="lazy">
+          <div class="key-card__body">
+            <p class="key-card__title"><span lang="vi" data-lang="vi">Nhóm Zalo người dùng iViDLab</span><span lang="en" data-lang="en">iViDLab user group on Zalo</span></p>
+            <p lang="vi" data-lang="vi">Quét mã QR hoặc bấm nút bên cạnh để vào nhóm: hỏi đáp khi sử dụng, báo lỗi và nhận thông báo bản cập nhật mới.</p>
+            <p lang="en" data-lang="en">Scan the QR code or use the button to join the group: usage questions, bug reports and new release announcements.</p>
+          </div>
+          <div class="key-card__actions">
+            <a class="btn btn--zalo" href="https://zalo.me/g/jqsxa7ptubdcqxf5inwz" target="_blank" rel="noopener"><span lang="vi" data-lang="vi">Vào nhóm Zalo</span><span lang="en" data-lang="en">Join the Zalo group</span></a>
+            <button type="button" class="btn btn--ghost" data-copy="https://zalo.me/g/jqsxa7ptubdcqxf5inwz"><span lang="vi" data-lang="vi">Chép link nhóm</span><span lang="en" data-lang="en">Copy group link</span></button>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-card__body">
+            <p class="key-card__title"><span lang="vi" data-lang="vi">Liên hệ iViDLab</span><span lang="en" data-lang="en">Contact iViDLab</span></p>
+            <p lang="vi" data-lang="vi">Theo dõi fanpage Facebook hoặc gửi email để được hỗ trợ và góp ý.</p>
+            <p lang="en" data-lang="en">Follow the Facebook page or send an email for support and feedback.</p>
+          </div>
+          <div class="key-card__actions">
+            <a class="btn btn--facebook" href="https://www.facebook.com/people/IVidLab/61594900149481/" target="_blank" rel="noopener"><span lang="vi" data-lang="vi">Fanpage Facebook</span><span lang="en" data-lang="en">Facebook page</span></a>
+            <a class="btn btn--ghost" href="mailto:ividlab.com@gmail.com">ividlab.com@gmail.com</a>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <section class="related" hidden>
+      <div class="related__head">
+        <h2><span lang="vi" data-lang="vi">Bài viết khác trong chuyên mục</span><span lang="en" data-lang="en">More in this category</span></h2>
+        <a class="related__all" href="/tekla-component/"><span lang="vi" data-lang="vi">Xem tất cả →</span><span lang="en" data-lang="en">View all →</span></a>
+      </div>
+      <div class="related-grid" data-peb-posts="/tekla/component/posts.json"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="/">iViD<span>Lab</span></a>
+    <p>© 2026 iViDLab. All rights reserved.</p>
+    <p><a href="/privacy/"><span lang="vi" data-lang="vi">Chính sách bảo mật</span><span lang="en" data-lang="en">Privacy policy</span></a></p>
+  </footer>
+
+</body>
+</html>
