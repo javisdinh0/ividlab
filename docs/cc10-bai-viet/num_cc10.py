@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw, ImageFont
 TOP = [(14, 129), (14, 155), (14, 181), (14, 208), (14, 234), (323, 128), (222, 237), (347, 128), (410, 189),
        (506, 124), (489, 225), (697, 124), (663, 225)]
 POINTS = {
-    'picture': [(192, 130), (552, 437), (139, 534), (276, 534), (412, 534)],
+    'picture': [(192, 130), (552, 437), (139, 534), (276, 534), (412, 534), (532, 127), (729, 137)],
     'plates': [(214, 156), (704, 207), (700, 279), (648, 353), (665, 417), (16, 548)],
     'web-bolts': TOP + [(424, 342), (490, 376), (192, 497), (352, 497), (192, 522), (518, 556)],
     'flange-bolts': TOP + [(26, 338), (324, 338), (150, 451), (318, 451), (150, 476), (578, 389), (544, 446)],
@@ -21,6 +21,17 @@ MODEL = {'model-canh-cot.png': ('model-dam-vao-canh-cot.png', (480, 170, 1100, 6
          'model-dam-phu.png': ('model-dam-vao-dam-gusset.png', (520, 210, 1100, 590)),
          'model-2-dam.png': ('model-2-dam-vao-cot.png', (440, 220, 1140, 640)),
          'model-dinh-cot.png': ('model-dinh-cot-2-dam.png', (440, 240, 1140, 640))}
+
+
+def rolled_grid(src, dst):
+    """Ghep lai 4 o cua anh tong hop, bo chu tieng Viet in san (chu thich nam trong bai, 2 ngon ngu)."""
+    im = Image.open(src).convert('RGB')
+    cw, ch, gap = 480, 340, 10
+    out = Image.new('RGB', (2 * cw + gap, 2 * ch + gap), 'white')
+    for i, box in enumerate([(10, 36, 490, 356), (500, 36, 980, 376), (10, 406, 490, 746), (550, 406, 930, 676)]):
+        cell = im.crop(box)
+        out.paste(cell, ((i % 2) * (cw + gap) + (cw - cell.width) // 2, (i // 2) * (ch + gap) + (ch - cell.height) // 2))
+    out.save(dst, optimize=True)
 
 
 def mark(src, dst, pts):
@@ -41,8 +52,10 @@ def mark(src, dst, pts):
 if __name__ == '__main__':
     src, out = sys.argv[1], sys.argv[2]
     for tab, pts in POINTS.items():
-        mark(os.path.join(src, 'dlg-%s.png' % tab), os.path.join(out, 'dlg-%s.png' % tab), pts)
+        shot = 'dlg-picture-1.08.png' if tab == 'picture' else 'dlg-%s.png' % tab
+        mark(os.path.join(src, shot), os.path.join(out, 'dlg-%s.png' % tab), pts)
     Image.open(os.path.join(src, 'dlg-license.png')).convert('RGB').save(os.path.join(out, 'dlg-license.png'), optimize=True)
     for name, (file, box) in MODEL.items():
         Image.open(os.path.join(src, file)).convert('RGB').crop(box).save(os.path.join(out, name), optimize=True)
-    print('ok', len(POINTS) + 1 + len(MODEL))
+    rolled_grid(os.path.join(src, 'CC10_1.08_bracket-thep-hinh.png'), os.path.join(out, 'model-thep-hinh.png'))
+    print('ok', len(POINTS) + 2 + len(MODEL))
