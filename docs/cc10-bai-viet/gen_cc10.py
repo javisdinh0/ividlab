@@ -19,7 +19,7 @@ TITLE_EN = 'iVidLab Splice Bracket (CC10) – Shop-welded bracket with a bolted 
 DESC = 'Splice Bracket (CC10): đoạn dầm chờ hàn vào cột hoặc dầm chính, nối với dầm bằng bản ốp cánh ngoài và trong, hai bản ốp bụng, tấm đệm và bu-lông trong Tekla Structures. Tekla 2016 trở lên, dùng thử 15 ngày.'
 OG_DESC = 'Dầm vào cánh hoặc bụng cột, dầm vào dầm, đỉnh cột 1–4 dầm; bản ốp và bu-lông tự tính theo tiết diện. Dùng thử 15 ngày.'
 URL = 'https://ividlab.com/tekla/component/splice-bracket.html'
-COVER = 'https://ividlab.com/tekla/component/img/splice-bracket-icon.png'
+COVER = 'https://ividlab.com/tekla/component/img/splice-bracket/tekla-moi-noi.png'
 
 start = head.index('  <title')
 end = head.index('  <link rel="icon"')
