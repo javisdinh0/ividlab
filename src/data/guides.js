@@ -238,6 +238,21 @@ const baseGuides = [
     },
     date: 'October 2026',
     link: '/tekla/chiase/phim-tat-ctrl-shift-c-tekla-structures.html'
+  },
+  {
+    id: 'loc-cau-kien-chua-danh-so-tekla-structures',
+    title: {
+      vi: 'Lọc Chỉ Hiển Thị Cấu Kiện Chưa Đánh Số Trong Tekla Structures',
+      en: 'Show Only Unnumbered Parts in Tekla Structures with a View Filter'
+    },
+    category: { vi: 'Kiến Thức CAD', en: 'CAD Knowledge' },
+    tag: { vi: 'Hướng Dẫn Tekla', en: 'Tekla Guide' },
+    description: {
+      vi: 'Một dòng bộ lọc view (ASSEMBLY_POS / PART_POS, Ends with, (?)) để chỉ hiện cấu kiện chưa đánh số hoặc sửa sau khi đánh số.',
+      en: 'One view filter rule (ASSEMBLY_POS / PART_POS, Ends with, (?)) to show only unnumbered or modified parts.'
+    },
+    date: 'December 2026',
+    link: '/tekla/chiase/loc-cau-kien-chua-danh-so-tekla-structures.html'
   }
 ];
 
@@ -260,6 +275,7 @@ const guideMeta = {
   'huong-dan-lenh-laycur-autocad': { group: 'cad', tags: ['cad', 'layer'] },
   'huong-dan-lenh-laymch-autocad': { group: 'cad', tags: ['cad', 'layer'] },
   'phim-tat-ctrl-shift-c-tekla-structures': { group: 'tekla', tags: ['tekla', 'phim-tat'] },
+  'loc-cau-kien-chua-danh-so-tekla-structures': { group: 'tekla', tags: ['tekla'] },
 };
 
 export const guidesData = baseGuides.map((g) => ({ group: 'cad', tags: [], ...guideMeta[g.id], ...g }));
