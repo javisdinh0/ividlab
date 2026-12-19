@@ -1,5 +1,24 @@
 [
   {
+    "id": "cap-nhat-peb-bracket-cc3-1-78",
+    "link": "/tekla/component/cap-nhat-peb-bracket-cc3-1-78.html",
+    "product": "PEB Bracket (CC3)",
+    "title": {
+      "vi": "PEB Bracket (CC3) 1.78P — cột cao hơn dầm không còn bị bịt đầu, nhận dầm và cột I định hình",
+      "en": "PEB Bracket (CC3) 1.78P — a column taller than the beams is no longer capped; rolled I beams and columns accepted"
+    },
+    "description": {
+      "vi": "Nút nhiều dầm không còn cắt cột cao hơn dầm; nhận dầm, cột I định hình; sửa lỗi ở đỉnh cột thấp, dầm dốc, dầm ngắn.",
+      "en": "Multi-beam joints no longer cut a column taller than the beams; rolled I beams and columns; column-top, sloped and short beam fixes."
+    },
+    "tag": {
+      "vi": "Cập nhật",
+      "en": "Release"
+    },
+    "date": "2026-12-19",
+    "cover": "/tekla/component/img/peb-bracket-icon.webp"
+  },
+  {
     "id": "splice-bracket",
     "link": "/tekla/component/splice-bracket.html",
     "product": "Splice Bracket (CC10)",
