@@ -25,7 +25,8 @@ const PRODUCTS = [
   { key: 'bracket', label: 'PEB Bracket', cover: '/tekla/component/img/peb-bracket-icon.webp', intro: '/tekla/component/peb-bracket.html', license: 'trial' },
   { key: 'xbrace', label: 'X Brace Stiff to Stiff (CC5)', cover: '/tekla/component/img/x-brace-cc5-cover.png', intro: '/tekla/component/x-brace-stiff-to-stiff.html', license: 'free' },
   { key: 'rafterbase', label: 'PEB Rafter Base (CC7)', cover: '/tekla/component/img/peb-rafter-base-hero.png', intro: '/tekla/component/peb-rafter-base.html', license: 'free' },
-  { key: 'cranesurge', label: 'Crane Surge (CC6)', cover: '/tekla/component/img/crane-surge-cover.png', intro: '/tekla/component/crane-surge.html', license: 'free' }
+  { key: 'cranesurge', label: 'Crane Surge (CC6)', cover: '/tekla/component/img/crane-surge-cover.png', intro: '/tekla/component/crane-surge.html', license: 'free' },
+  { key: 'splice', label: 'Splice Bracket (CC10)', cover: '/tekla/component/img/splice-bracket-icon.png', intro: '/tekla/component/splice-bracket.html', license: 'trial' }
 ];
 const NS = 'teklacomponent';
 

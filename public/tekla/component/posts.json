@@ -1,5 +1,24 @@
 [
   {
+    "id": "splice-bracket",
+    "link": "/tekla/component/splice-bracket.html",
+    "product": "Splice Bracket (CC10)",
+    "title": {
+      "vi": "iVidLab Splice Bracket (CC10) — Nối dầm qua đoạn chờ bằng bản ốp cánh, ốp bụng và bu-lông",
+      "en": "iVidLab Splice Bracket (CC10) — Bracket splice with flange and web cover plates"
+    },
+    "description": {
+      "vi": "Dầm vào cánh hoặc bụng cột, dầm vào dầm, đỉnh cột 1 đến 4 dầm; bản ốp và bu-lông tự tính theo tiết diện.",
+      "en": "Beam to column flange or web, beam to beam, column top with 1 to 4 beams; plates and bolts sized from the section."
+    },
+    "tag": {
+      "vi": "Hướng dẫn",
+      "en": "Guide"
+    },
+    "date": "2026-12-19",
+    "cover": "/tekla/component/img/splice-bracket-icon.png"
+  },
+  {
     "id": "beam-to-contour-plate",
     "link": "/tekla/component/beam-to-contour-plate.html",
     "product": "Beam to Contour Plate",
