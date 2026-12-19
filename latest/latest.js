@@ -14,6 +14,7 @@
     ['X Brace Stiff to Stiff (CC5)', C + 'x-brace-stiff.json', FREE],
     ['Crane Surge (CC6)', C + 'crane-surge.json', FREE],
     ['PEB Rafter Base (CC7)', C + 'peb-rafter-base.json', FREE],
+    ['Splice Bracket (CC10)', C + 'splice-bracket.json', TRIAL],
     ['PEB Member', '/tekla/peb-member/downloads.json', FREE],
     ['Bolt Quick Dim V2', C + 'bolt-quick-dim.json', NONE],
     ['Tube Round Connect', C + 'tube-round-connect.json', NONE],
