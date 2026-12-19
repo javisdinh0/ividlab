@@ -94,7 +94,7 @@
           <div class="eyebrow">Tekla Component // Liên kết dầm PEB vào cột</div>
           <h1>iVidLab PEB Bracket (CC3) — Nối dầm PEB vào cột bằng đoạn dầm chờ và hai bản mã bu-lông</h1>
           <p class="lead">Nối dầm PEB vào cột PEB (hoặc dầm vào dầm) bằng một đoạn dầm chờ (bracket) hàn xưởng tại cột, rồi bắt bu-lông hai bản mã giữa bracket và dầm. Bản mã, bu-lông và gân dùng cùng bộ tuỳ chọn như PEB Splice.</p>
-          <ul class="meta-row"><li>Phiên bản 1.78P</li><li>Tekla 2016 trở lên</li></ul>
+          <ul class="meta-row"><li>Phiên bản 1.79P</li><li>Tekla 2016 trở lên</li></ul>
           <div class="cta-row"><a class="btn btn--primary" href="#tai-ve">⬇ Tải PEB Bracket (CC3)</a><a class="btn btn--ghost" href="#lich-su">Lịch sử phiên bản</a></div>
         </header>
 
@@ -191,6 +191,7 @@
         <ul>
           <li><strong>Bản mã, bu-lông, gân bản mã</strong> như PEB Splice: chiều dày, phần nhô, gage, hàng bu-lông, danh sách khoảng cách, xoá bu-lông, gân tam giác trên dưới, gân bụng.</li>
           <li><strong>Hình dạng cánh bracket</strong> khi dầm vào bụng cột: vát, cắt bậc, cắt chéo; góc lõm No / Line / Cope / Arc; vát hai góc bụng.</li>
+          <li><strong>Bracket bằng thép hình</strong> (từ 1.79P) khi dầm nối là thép hình; mặc định vẫn tổ hợp từ tấm. <a href="#bracket-thep-hinh">Cách dùng →</a></li>
           <li><strong>Gân phía gối</strong> chọn tam giác hoặc chữ nhật có hai chamfer; gân phía dầm luôn tam giác.</li>
           <li><strong>Gân cột:</strong> bật tắt từng gân trên dưới và chamfer ngay trên hình tab Picture; dày, Pos No, vật liệu, tên, class ở tab Parts; Offset gân cho cả gân cột và gân dầm chính.</li>
           <li><strong>Chi tiết bracket tách riêng:</strong> cánh trên, cánh dưới, bụng, mỗi cái có chiều dày, Pos No, Material, Name, Class. Để 0 là theo dầm.</li>
@@ -317,6 +318,19 @@
         <div class="feature"><img src="img/peb-bracket/opt_MainDeep_2.png" width="280" height="152" alt="Straight down" loading="lazy"><p><strong>Straight down</strong></p><p>Bản mã, bụng và cánh dưới kéo thẳng xuống cao độ cánh dưới dầm chính, thêm gân bụng.</p></div>
         <div class="feature"><img src="img/peb-bracket/opt_MainDeep_3.png" width="280" height="152" alt="None" loading="lazy"><p><strong>None</strong></p><p>Không thêm gì.</p></div>
         </div>
+        <h3 id="bracket-thep-hinh">Bracket bằng thép hình (từ 1.79P)</h3>
+        <p>Khi dầm nối là thép hình (part I / H), đoạn dầm chờ có thể là một cây thép hình thay cho ba tấm hàn. Mặc định vẫn là tấm tổ hợp.</p>
+        <figure class="media"><img src="img/peb-bracket/dlg-bracket-rolled.png" width="702" height="167" alt="Ô Bracket type và Rolled profile trong nhóm 1 Bracket" loading="lazy"><figcaption>Tab Joint 1, nhóm 1 Bracket: Bracket type = Rolled section</figcaption></figure>
+        <div class="table-wrap"><table><thead><tr><th>Ô</th><th>Mặc định</th><th>Ý nghĩa</th></tr></thead><tbody>
+        <tr><td><strong>Bracket type</strong><br><code>BrRolled</code></td><td>Built-up plates</td><td>Built-up plates: cánh và bụng bracket hàn từ tấm. Rolled section: bracket là một part I / H.</td></tr>
+        <tr><td><strong>Rolled profile</strong><br><code>BrRolledProf</code></td><td>trống</td><td>Trống = cùng tiết diện với dầm. Gõ tên tiết diện khác thì chiều cao và bề rộng cánh phải khớp dầm (lệch tối đa 3 mm), nếu không liên kết không dựng.</td></tr>
+        </tbody></table></div>
+        <ul>
+          <li>Dầm PEB Member: hai ô bị mờ, bracket vẫn tổ hợp từ tấm. Trạng thái mờ / sáng cập nhật khi mở hộp thoại hoặc bấm <strong>Get</strong>.</li>
+          <li>Nút đỉnh cột (cột ngang hoặc thấp hơn mặt trên dầm) và kiểu Haunch / Straight luôn dùng tấm tổ hợp, có cảnh báo.</li>
+          <li>Vát bụng, Flange shape, Flange width / height offset và chiều dày cánh, bụng ở tab Parts không áp cho thép hình. Pos No, Material, Name, Class của thép hình lấy theo dòng <strong>Web</strong>.</li>
+          <li>Tuỳ chọn dùng chung cho mọi nút của liên kết.</li>
+        </ul>
         <h3 id="tab-joints">Tab Joint 2, 3, 4</h3>
         <figure class="media"><img src="img/peb-bracket/dlg-joints.png" width="420" height="56" alt="Tab Joint 2, 3, 4" loading="lazy"><figcaption>Tab Joint 2, 3, 4 — PEB Bracket (CC3)</figcaption></figure>
         <p>Chỉ dùng khi nút đỉnh cột có nhiều dầm: mỗi dầm một tab, cùng các ô như Joint 1. Để nguyên thì lấy theo Joint 1; nút <strong>Get from Joint 1</strong> (2, 3) chép nhanh giá trị. Gân (tab Stiffeners) và đường hàn dùng chung.</p>
@@ -387,6 +401,7 @@
           <table class="version-history">
             <thead><tr><th>Phiên bản</th><th>Ngày</th><th>Sửa lỗi, nâng cấp</th></tr></thead>
             <tbody>
+              <tr><td><strong>1.79P</strong></td><td>19/12/2026</td><td>Thêm bracket bằng thép hình khi dầm nối là thép hình (Bracket type = Rolled section); mặc định vẫn tấm tổ hợp. <a href="#bracket-thep-hinh">Cách dùng →</a></td></tr>
               <tr><td><strong>1.78P</strong></td><td>19/12/2026</td><td>Nút nhiều dầm: cột cao hơn dầm không còn bị cắt và bịt đầu; mỗi dầm giữ cánh trên riêng, cột có gân. <a href="cap-nhat-peb-bracket-cc3-1-78.html">Bài cập nhật →</a></td></tr>
               <tr><td><strong>1.77P</strong></td><td>18/12/2026</td><td>Cột dừng sát mặt dưới cánh trên có tấm đỉnh; dầm dốc trên cột thấp và dầm ngắn dựng được. <a href="cap-nhat-peb-bracket-cc3-1-78.html">Bài cập nhật →</a></td></tr>
               <tr><td><strong>1.76P</strong></td><td>18/12/2026</td><td>Gồm 1.74–1.76: nhận dầm, cột I / H định hình; các dầm khác chiều dày cánh dùng chung tấm đỉnh theo cánh dày nhất; tấm đỉnh trên mái dốc không còn va chạm. <a href="cap-nhat-peb-bracket-cc3-1-78.html">Bài cập nhật →</a></td></tr>
@@ -411,7 +426,7 @@
           <div class="eyebrow">Tekla Component // PEB beam to column connection</div>
           <h1>iVidLab PEB Bracket (CC3) — Connect PEB beams to columns with a bracket stub and two bolted plates</h1>
           <p class="lead">Connects a PEB beam to a PEB column (or beam to beam) with a bracket stub welded in the shop at the column, then bolts two plates between the bracket and the beam. Plates, bolts and stiffeners use the same options as PEB Splice.</p>
-          <ul class="meta-row"><li>Version 1.78P</li><li>Tekla 2016 or newer</li></ul>
+          <ul class="meta-row"><li>Version 1.79P</li><li>Tekla 2016 or newer</li></ul>
           <div class="cta-row"><a class="btn btn--primary" href="#tai-ve">⬇ Download PEB Bracket (CC3)</a><a class="btn btn--ghost" href="#version-history">Version history</a></div>
         </header>
 
@@ -513,6 +528,7 @@
           <li><strong>Separate bracket parts:</strong> top flange, bottom flange and web, each with thickness, Pos No, Material, Name and Class. Leave 0 to follow the beam.</li>
           <li><strong>JOINT 1/2/3/4 labels</strong> on the model: bold on white, light, or off.</li>
           <li>The filter checkbox ticks itself when you edit a value; the <strong>Get</strong> button takes values from another connection; <strong>Save / Load</strong> property sets.</li>
+          <li><strong>Rolled-section bracket</strong> (from 1.79P) for I / H profile beams; built-up plates remain the default. <a href="#rolled-bracket-en">How to use →</a></li>
         </ul>
 
         <h2 id="dialog">4. The dialog</h2>
@@ -634,6 +650,19 @@
         <div class="feature"><img src="img/peb-bracket/opt_MainDeep_2.png" width="280" height="152" alt="Straight down" loading="lazy"><p><strong>Straight down</strong></p><p>End plate, web and bottom flange go straight down to the main bottom flange level, with extra web stiffeners.</p></div>
         <div class="feature"><img src="img/peb-bracket/opt_MainDeep_3.png" width="280" height="152" alt="None" loading="lazy"><p><strong>None</strong></p><p>Nothing added.</p></div>
         </div>
+        <h3 id="rolled-bracket-en">Rolled-section bracket (from 1.79P)</h3>
+        <p>When the connected beam is an I / H profile part, the bracket stub can be one rolled section instead of three welded plates. Built-up plates remain the default.</p>
+        <figure class="media"><img src="img/peb-bracket/dlg-bracket-rolled.png" width="702" height="167" alt="Bracket type and Rolled profile fields in group 1 Bracket" loading="lazy"><figcaption>Tab Joint 1, group 1 Bracket: Bracket type = Rolled section</figcaption></figure>
+        <div class="table-wrap"><table><thead><tr><th>Field</th><th>Default</th><th>Meaning</th></tr></thead><tbody>
+        <tr><td><strong>Bracket type</strong><br><code>BrRolled</code></td><td>Built-up plates</td><td>Built-up plates: bracket flanges and web are welded from plates. Rolled section: the bracket is one I / H part.</td></tr>
+        <tr><td><strong>Rolled profile</strong><br><code>BrRolledProf</code></td><td>empty</td><td>Empty = same profile as the beam. A typed profile must match the beam depth and flange width (within 3 mm), otherwise the connection is not built.</td></tr>
+        </tbody></table></div>
+        <ul>
+          <li>PEB member beams: both fields are greyed out and the bracket stays built from plates. The greying updates when the dialog opens or after <strong>Get</strong>.</li>
+          <li>Column-top joints (column level with or below the top of the beam) and the Haunch / Straight types always use built-up plates, with a warning.</li>
+          <li>Web chamfer, Flange shape, Flange width / height offset and the flange and web thickness on the Parts tab do not apply to a rolled section. Pos No, Material, Name and Class come from the <strong>Web</strong> row.</li>
+          <li>The option is shared by all joints of the connection.</li>
+        </ul>
         <h3 id="tab-joints-en">Tab Joint 2, 3, 4</h3>
         <figure class="media"><img src="img/peb-bracket/dlg-joints.png" width="420" height="56" alt="Tab Joint 2, 3, 4" loading="lazy"><figcaption>Tab Joint 2, 3, 4 — PEB Bracket (CC3)</figcaption></figure>
         <p>Used only when several beams meet at a column top: one tab per beam, with the same boxes as Joint 1. Unchanged boxes follow Joint 1; <strong>Get from Joint 1</strong> (2, 3) copies values. Stiffeners and welds are shared.</p>
@@ -704,6 +733,7 @@
           <table class="version-history">
             <thead><tr><th>Version</th><th>Date</th><th>Fixes and upgrades</th></tr></thead>
             <tbody>
+              <tr><td><strong>1.79P</strong></td><td>19 Dec 2026</td><td>Optional rolled-section bracket when the connected beam is an I / H profile (Bracket type = Rolled section); built-up plates remain the default. <a href="#rolled-bracket-en">How to use →</a></td></tr>
               <tr><td><strong>1.78P</strong></td><td>19 Dec 2026</td><td>Multi-beam joints: a column taller than the beams is no longer cut and capped; each beam keeps its own top flange and the column gets stiffeners. <a href="cap-nhat-peb-bracket-cc3-1-78.html">Update article →</a></td></tr>
               <tr><td><strong>1.77P</strong></td><td>18 Dec 2026</td><td>A column stopping at the underside of the top flange gets its cap plate; sloped beams on a low column and short beams are built. <a href="cap-nhat-peb-bracket-cc3-1-78.html">Update article →</a></td></tr>
               <tr><td><strong>1.76P</strong></td><td>18 Dec 2026</td><td>Covers 1.74–1.76: rolled I / H beams and columns; beams with different flange thickness share a cap plate using the thickest; no more clash of the cap plate under a sloping roof. <a href="cap-nhat-peb-bracket-cc3-1-78.html">Update article →</a></td></tr>

@@ -1,5 +1,5 @@
 {
-  "version": "1.78P",
+  "version": "1.79P",
   "released": "2026-12-19",
   "guide": "/tekla/component/peb-bracket.html",
   "baseUrl": "/fordownload/tekla-component/",
@@ -9,9 +9,9 @@
   },
   "packages": {
     "bracket": {
-      "file": "iVidLab.PEBBracket_1.78P.tsep",
-      "size": "545 KB",
-      "bytes": 558048,
+      "file": "iVidLab.PEBBracket_1.79P.tsep",
+      "size": "551 KB",
+      "bytes": 564029,
       "range": "2016+"
     }
   },
@@ -82,6 +82,7 @@
   ],
   "notes": {
     "vi": [
+      "1.79P: thêm bracket bằng thép hình cho dầm thép hình; mặc định vẫn tấm tổ hợp.",
       "1.78P: nút nhiều dầm, cột cao hơn dầm không còn bị cắt và bịt đầu.",
       "1.77P: cột dừng sát mặt dưới cánh trên có tấm đỉnh; dầm dốc trên cột thấp và dầm ngắn dựng được.",
       "1.76P: nhận dầm, cột I / H định hình; nút đỉnh nhận các dầm khác chiều dày cánh.",
@@ -93,6 +94,7 @@
       "Yêu cầu Tekla 2016 trở lên."
     ],
     "en": [
+      "1.79P: optional rolled-section bracket for I / H profile beams; built-up plates remain the default.",
       "1.78P: at multi-beam joints a column taller than the beams is no longer cut and capped.",
       "1.77P: a column stopping under the top flange gets its cap plate; sloped beams on a low column and short beams are built.",
       "1.76P: rolled I / H beams and columns; top joints accept beams with different flange thickness.",
