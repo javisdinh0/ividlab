@@ -34,6 +34,16 @@ def rolled_grid(src, dst):
     out.save(dst, optimize=True)
 
 
+def lock_states(src, dst):
+    """Hai o khi khoa (tren) va khi mo (duoi), bo tieu de tieng Viet khong dau in san."""
+    im = Image.open(src).convert('RGB')
+    a, b = im.crop((10, 50, 361, 120)), im.crop((395, 50, 746, 120))
+    out = Image.new('RGB', (a.width, a.height + b.height + 12), 'white')
+    out.paste(a, (0, 0))
+    out.paste(b, (0, a.height + 12))
+    out.save(dst, optimize=True)
+
+
 def mark(src, dst, pts):
     im = Image.open(src).convert('RGB')
     s = 4
@@ -58,4 +68,5 @@ if __name__ == '__main__':
     for name, (file, box) in MODEL.items():
         Image.open(os.path.join(src, file)).convert('RGB').crop(box).save(os.path.join(out, name), optimize=True)
     rolled_grid(os.path.join(src, 'CC10_1.08_bracket-thep-hinh.png'), os.path.join(out, 'model-thep-hinh.png'))
-    print('ok', len(POINTS) + 2 + len(MODEL))
+    lock_states(os.path.join(src, 'CC10_1.09_khoa-bracket-type.png'), os.path.join(out, 'khoa-bracket-type.png'))
+    print('ok', len(POINTS) + 3 + len(MODEL))
