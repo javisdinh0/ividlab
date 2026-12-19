@@ -1,0 +1,94 @@
+{
+  "version": "1.04P",
+  "released": "2026-12-14",
+  "guide": "/tekla/component/x-bracing-splice.html",
+  "baseUrl": "/fordownload/tekla-component/",
+  "title": {
+    "vi": "Tải X Bracing Splice (CC8)",
+    "en": "Download X Bracing Splice (CC8)"
+  },
+  "packages": {
+    "xbracingsplice": {
+      "file": "iVidLab.XBracingSplice_1.04P.tsep",
+      "size": "276 KB",
+      "bytes": 282449,
+      "range": "2016 – 2026"
+    }
+  },
+  "activation": {
+    "tag": "CC8",
+    "days": 180,
+    "free": true
+  },
+  "tekla": [
+    {
+      "value": "2026",
+      "label": "Tekla Structures 2026",
+      "package": "xbracingsplice"
+    },
+    {
+      "value": "2025",
+      "label": "Tekla Structures 2025",
+      "package": "xbracingsplice"
+    },
+    {
+      "value": "2024",
+      "label": "Tekla Structures 2024",
+      "package": "xbracingsplice"
+    },
+    {
+      "value": "2023",
+      "label": "Tekla Structures 2023",
+      "package": "xbracingsplice"
+    },
+    {
+      "value": "2022",
+      "label": "Tekla Structures 2022",
+      "package": "xbracingsplice"
+    },
+    {
+      "value": "2021",
+      "label": "Tekla Structures 2021",
+      "package": "xbracingsplice"
+    },
+    {
+      "value": "2020",
+      "label": "Tekla Structures 2020",
+      "package": "xbracingsplice"
+    },
+    {
+      "value": "2019",
+      "label": "Tekla Structures 2019 / 2019i",
+      "package": "xbracingsplice"
+    },
+    {
+      "value": "2018",
+      "label": "Tekla Structures 2018 / 2018i",
+      "package": "xbracingsplice"
+    },
+    {
+      "value": "2017",
+      "label": "Tekla Structures 2017 / 2017i",
+      "package": "xbracingsplice"
+    },
+    {
+      "value": "2016",
+      "label": "Tekla Structures 2016 / 2016i",
+      "package": "xbracingsplice"
+    }
+  ],
+  "notes": {
+    "vi": [
+      "1.04P: chưa kích hoạt thì hiện thông báo rồi mở hộp thoại ở tab License.",
+      "Mối nối giao giằng chéo thép góc (V đơn hoặc 2V): tách thanh gián đoạn, bản nối, bu-lông, tuỳ chọn hàn vào thanh chạy liền.",
+      "Miễn phí, kích hoạt tại active.ividlab.com mỗi lần 180 ngày (tìm bằng 'cc8', nhóm iViDLab).",
+      "Gói cài cho Tekla 2016 trở lên; mới thử trên Tekla 2017."
+    ],
+    "en": [
+      "1.04P: before activation it shows a message and opens the dialog on the License tab.",
+      "Splice at the crossing of angle X-bracing (single or double angle): splits the interrupted braces, splice plate, bolts, optional weld to the through brace.",
+      "Free; activate at active.ividlab.com, 180 days each time (search 'cc8', iViDLab group).",
+      "Installs on Tekla 2016 and later; tested on Tekla 2017 only."
+    ]
+  }
+}

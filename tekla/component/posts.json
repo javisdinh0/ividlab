@@ -1,5 +1,24 @@
 [
   {
+    "id": "x-bracing-splice",
+    "link": "/tekla/component/x-bracing-splice.html",
+    "product": "X Bracing Splice (CC8)",
+    "title": {
+      "vi": "X Bracing Splice (CC8) — Mối nối giao giằng chéo thép góc: tách thanh, bản nối, bu-lông trong một lần chọn",
+      "en": "X Bracing Splice (CC8) — Splice at the crossing of angle X-bracing: split, plate and bolts in one selection"
+    },
+    "description": {
+      "vi": "Chọn các thanh giằng chéo thép góc là có mối nối tại giao: thanh gián đoạn được tách, bản nối, bu-lông lỗ ô-van hoặc hàn. Miễn phí 180 ngày.",
+      "en": "Pick the angle diagonals to get the splice at the crossing: split interrupted brace, splice plate, slotted middle bolt or weld. Free 180-day activation."
+    },
+    "tag": {
+      "vi": "Giới thiệu",
+      "en": "Introduction"
+    },
+    "date": "2026-12-19",
+    "cover": "/tekla/component/img/x-bracing-splice-cover.png"
+  },
+  {
     "id": "cap-nhat-peb-bracket-cc3-1-78",
     "link": "/tekla/component/cap-nhat-peb-bracket-cc3-1-78.html",
     "product": "PEB Bracket (CC3)",
