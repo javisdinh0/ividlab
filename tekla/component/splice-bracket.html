@@ -94,7 +94,7 @@
           <div class="eyebrow">Tekla Component // Mối nối dầm qua đoạn chờ</div>
           <h1>iVidLab Splice Bracket (CC10) — Nối dầm qua đoạn chờ bằng bản ốp cánh, ốp bụng và bu-lông</h1>
           <p class="lead">Một đoạn dầm chờ (bracket) hàn xưởng vào cột hoặc dầm chính, nối với dầm bằng bản ốp cánh ngoài và trong, hai bản ốp bụng, tấm đệm và bu-lông. Chọn cấu kiện chính và 1 đến 4 dầm là có cả mối nối.</p>
-          <ul class="meta-row"><li>Phiên bản 1.07P</li><li>Tekla 2016 trở lên</li><li>Dùng thử 15 ngày</li></ul>
+          <ul class="meta-row"><li>Phiên bản 1.08P</li><li>Tekla 2016 trở lên</li><li>Dùng thử 15 ngày</li></ul>
           <div class="cta-row"><a class="btn btn--primary" href="#tai-ve">⬇ Tải Splice Bracket (CC10)</a><a class="btn btn--ghost" href="#lich-su">Lịch sử phiên bản</a></div>
         </header>
 
@@ -102,6 +102,7 @@
           <p><strong>Tóm tắt nhanh</strong></p>
           <ul>
             <li><strong>Dầm vào cánh hoặc bụng cột</strong>, <strong>dầm phụ vào dầm chính</strong>, <strong>đỉnh cột 1 đến 4 dầm</strong>.</li>
+            <li>Đoạn chờ bằng <strong>tấm tổ hợp hàn</strong> hoặc <strong>thép hình I/H</strong>.</li>
             <li>Dầm, cột là <strong>PEB Member</strong> hoặc part tiết diện <strong>I / H</strong> thẳng, đối xứng.</li>
             <li><strong>Bản ốp và bu-lông tự tính theo tiết diện</strong>: ô để 0 là tự động.</li>
             <li>Bu-lông cánh và bu-lông bụng cài riêng; tự thêm tấm đệm khi đoạn chờ và dầm lệch chiều dày.</li>
@@ -157,6 +158,19 @@
           <figcaption>Hai dầm trên đỉnh cột (Tekla 2017)</figcaption>
         </figure>
 
+        <h3 id="thep-hinh">Đoạn chờ bằng thép hình</h3>
+        <p>Ở tab Picture chọn <strong>Bracket type = Rolled section</strong> thì đoạn chờ là một thanh I/H thay cho tấm tổ hợp. Vào cánh cột thì thanh được cắt tại mặt cột; vào dầm chính thì tự khoét quanh cánh dầm chính; vào bụng cột thì cắt phần cánh vướng cánh cột và khoét quanh gân cột có sẵn.</p>
+        <figure class="media">
+          <img src="img/splice-bracket/model-thep-hinh.png" width="970" height="690" alt="Đoạn chờ thép hình ở bốn kiểu liên kết" loading="lazy">
+          <figcaption>Đoạn chờ thép hình: vào cánh cột (trên trái), bụng cột (trên phải), dầm chính cao hơn (dưới trái), dầm chính cùng chiều cao (dưới phải). Tekla 2017</figcaption>
+        </figure>
+
+        <ul>
+          <li>Profile phải là I/H đối xứng, cao và rộng lệch dầm tối đa 3 mm.</li>
+          <li>Dầm là PEB Member (tổ hợp hoặc vát) thì phải tự gõ profile.</li>
+          <li>Cột thấp hơn mặt trên dầm (dầm đè đầu cột) thì không dựng được, hãy dùng tấm tổ hợp.</li>
+        </ul>
+
         <h2 id="tu-dong">4. Phần tự động</h2>
         <ul>
           <li>Bản ốp cánh rộng bằng cánh; chiều dày là tấm tiêu chuẩn nhỏ nhất không mỏng hơn cánh.</li>
@@ -169,7 +183,7 @@
         <h2 id="hop-thoai">5. Hộp thoại</h2>
         <p>Số đỏ trên ảnh trùng số trong bảng của tab đó.</p>
         <h3 id="tab-picture">Tab Picture</h3>
-        <p>Chiều dài đoạn chờ và khe hở. Đây là hai số quyết định vị trí mối nối.</p>
+        <p>Chiều dài đoạn chờ, khe hở và kiểu đoạn chờ. Trong ảnh đang chọn Rolled section; mặc định là Built-up plates.</p>
         <figure class="media">
           <img src="img/splice-bracket/dlg-picture.png" width="800" height="640" alt="Splice Bracket (CC10), tab Picture" loading="lazy">
           <figcaption>Tab Picture, Tekla 2017</figcaption>
@@ -183,6 +197,8 @@
               <tr><td><span class="dlg-num">3</span><strong>Joint 2</strong><br><code>sbLenJ2</code></td><td>0</td><td>Chiều dài đoạn chờ của dầm thứ hai. 0 = như Joint 1.</td></tr>
               <tr><td><span class="dlg-num">4</span><strong>Joint 3</strong><br><code>sbLenJ3</code></td><td>0</td><td>Như trên, cho dầm thứ ba.</td></tr>
               <tr><td><span class="dlg-num">5</span><strong>Joint 4</strong><br><code>sbLenJ4</code></td><td>0</td><td>Như trên, cho dầm thứ tư.</td></tr>
+              <tr><td><span class="dlg-num">6</span><strong>Bracket type</strong><br><code>sbBrType</code></td><td>Built-up plates</td><td>Built-up plates: đoạn chờ bằng tấm tổ hợp hàn. Rolled section: đoạn chờ là một thanh thép hình I/H.</td></tr>
+              <tr><td><span class="dlg-num">7</span><strong>Rolled profile</strong><br><code>sbBrProf</code></td><td>—</td><td>Profile của đoạn chờ thép hình. Để trống = cùng profile với dầm.</td></tr>
             </tbody>
           </table>
         </div>
@@ -271,7 +287,7 @@
           </table>
         </div>
         <h3 id="tab-bracket">Tab Bracket</h3>
-        <p>Chiều dày ba tấm của đoạn chờ và các góc vát.</p>
+        <p>Chiều dày ba tấm của đoạn chờ và các góc vát. Không áp dụng khi đoạn chờ là thép hình.</p>
         <figure class="media">
           <img src="img/splice-bracket/dlg-bracket.png" width="800" height="640" alt="Splice Bracket (CC10), tab Bracket" loading="lazy">
           <figcaption>Tab Bracket, Tekla 2017</figcaption>
@@ -294,7 +310,7 @@
           </table>
         </div>
         <h3 id="tab-column-web">Tab Column web</h3>
-        <p>Chỉ dùng khi dầm nối vào bụng cột: cánh đoạn chờ tránh hai cánh cột.</p>
+        <p>Chỉ dùng khi dầm nối vào bụng cột: cánh đoạn chờ tránh hai cánh cột. Không áp dụng khi đoạn chờ là thép hình.</p>
         <figure class="media">
           <img src="img/splice-bracket/dlg-column-web.png" width="800" height="640" alt="Splice Bracket (CC10), tab Column web" loading="lazy">
           <figcaption>Tab Column web, Tekla 2017</figcaption>
@@ -337,7 +353,7 @@
           </table>
         </div>
         <h3 id="tab-parts">Tab Parts</h3>
-        <p>Vật liệu, tên, tiền tố, số bắt đầu và class của từng nhóm tấm. Vật liệu mặc định SS400, tiền tố S, số bắt đầu 1.</p>
+        <p>Vật liệu, tên, tiền tố, số bắt đầu và class của từng nhóm tấm. Vật liệu mặc định SS400, tiền tố S, số bắt đầu 1. Đoạn chờ thép hình lấy theo dòng Bracket web.</p>
         <figure class="media">
           <img src="img/splice-bracket/dlg-parts.png" width="800" height="640" alt="Splice Bracket (CC10), tab Parts" loading="lazy">
           <figcaption>Tab Parts, Tekla 2017</figcaption>
@@ -407,6 +423,7 @@
           <table class="version-history">
             <thead><tr><th>Phiên bản</th><th>Ngày</th><th>Sửa lỗi, nâng cấp</th></tr></thead>
             <tbody>
+              <tr><td><strong>1.08P</strong></td><td>19/12/2026</td><td>Thêm <strong>đoạn chờ bằng thép hình</strong> (tab Picture, Bracket type = Rolled section). Sửa lỗi có từ 1.07: nút có cả dầm vào cánh cột và dầm vào bụng cột thì cánh đoạn chờ phía bụng bị hở khoảng 95 mm so với bụng cột.</td></tr>
               <tr><td><strong>1.07P</strong></td><td>19/12/2026</td><td>Hai tab <strong>Web bolts</strong>, <strong>Flange bolts</strong> dựng lại theo kiểu tab bu-lông của Tekla: lỗ ô-van riêng cho phía đoạn chờ và phía dầm, Rotate Slots, khoảng mép riêng cho bản ốp bụng; Hole type Default có chiều dài ô-van thì tạo lỗ slotted. Sửa: Get rồi Modify ghi đè bu-lông bằng mặc định (có ở 1.05P, 1.06P); nút 2 dầm trở lên giữa thân cột làm cột bị cắt; dầm vào dầm chính chọn Along beam ra gân sai hướng; chỉ nhập khoảng cách đường bu-lông cánh ngoài thì bị bỏ qua.</td></tr>
               <tr><td><strong>1.06P</strong></td><td>19/12/2026</td><td>Ba tab bu-lông và bản ốp kiểu Tekla: <strong>Plates</strong>, <strong>Web bolts</strong>, <strong>Flange bolts</strong>. Bu-lông cánh cài riêng với bu-lông bụng; mối nối tạo bằng bản trước giữ nguyên (cánh theo bụng).</td></tr>
               <tr><td><strong>1.05P</strong></td><td>18/12/2026</td><td>Sửa lỗi bu-lông 933 không có đầu. Hộp thoại mới có hình; thêm tab <strong>Column web</strong>.</td></tr>
@@ -422,7 +439,7 @@
           <div class="eyebrow">Tekla Component // Bracket splice</div>
           <h1>iVidLab Splice Bracket (CC10) – Shop-welded bracket with a bolted flange and web cover plate splice</h1>
           <p class="lead">A shop-welded bracket stub on a column or main beam, spliced to the beam with outer and inner flange plates, two web plates, filler plates and bolts. Pick the main member and 1 to 4 beams to get the whole joint.</p>
-          <ul class="meta-row"><li>Version 1.07P</li><li>Tekla 2016 or newer</li><li>15-day trial</li></ul>
+          <ul class="meta-row"><li>Version 1.08P</li><li>Tekla 2016 or newer</li><li>15-day trial</li></ul>
           <div class="cta-row"><a class="btn btn--primary" href="#tai-ve">⬇ Download Splice Bracket (CC10)</a><a class="btn btn--ghost" href="#version-history">Version history</a></div>
         </header>
 
@@ -430,6 +447,7 @@
           <p><strong>At a glance</strong></p>
           <ul>
             <li><strong>Beam to column flange or web</strong>, <strong>secondary to main beam</strong>, <strong>column top with 1 to 4 beams</strong>.</li>
+            <li>The bracket is <strong>welded plates</strong> or a <strong>rolled I/H section</strong>.</li>
             <li>Members are <strong>PEB Members</strong> or straight, symmetric <strong>I / H</strong> parts.</li>
             <li><strong>Splice plates and bolts sized from the section</strong>: 0 means automatic.</li>
             <li>Flange and web bolts are set separately; filler plates are added where bracket and beam differ.</li>
@@ -485,6 +503,19 @@
           <figcaption>Two beams on a column top (Tekla 2017)</figcaption>
         </figure>
 
+        <h3 id="rolled">Rolled section bracket</h3>
+        <p>On the Picture tab, <strong>Bracket type = Rolled section</strong> makes the bracket one I/H member instead of welded plates. On a column flange it is cut at the column face; on a main beam it is coped around the main beam flanges; on a column web the flange parts that hit the column flanges are cut and it is notched around existing column stiffeners.</p>
+        <figure class="media">
+          <img src="img/splice-bracket/model-thep-hinh.png" width="970" height="690" alt="Rolled section bracket in four cases" loading="lazy">
+          <figcaption>Rolled bracket: column flange (top left), column web (top right), deeper main beam (bottom left), main beam of equal depth (bottom right). Tekla 2017</figcaption>
+        </figure>
+
+        <ul>
+          <li>The profile must be a symmetric I/H whose depth and width differ from the beam by 3 mm at most.</li>
+          <li>For a PEB Member beam (built-up or tapered) type the profile yourself.</li>
+          <li>A column lower than the beam top (beam over the column end) cannot be built this way; use welded plates.</li>
+        </ul>
+
         <h2 id="automatic">4. What is automatic</h2>
         <ul>
           <li>Flange plates are as wide as the flange, in the smallest standard thickness not thinner than the flange.</li>
@@ -497,7 +528,7 @@
         <h2 id="dialog">5. The dialog</h2>
         <p>The red numbers on a picture match the table of that tab.</p>
         <h3 id="tab-picture-en">Tab Picture</h3>
-        <p>Bracket length and gap: they set where the splice sits.</p>
+        <p>Bracket length, gap and bracket type. The picture shows Rolled section selected; the default is Built-up plates.</p>
         <figure class="media">
           <img src="img/splice-bracket/dlg-picture.png" width="800" height="640" alt="Splice Bracket (CC10), tab Picture" loading="lazy">
           <figcaption>Tab Picture, Tekla 2017</figcaption>
@@ -511,6 +542,8 @@
               <tr><td><span class="dlg-num">3</span><strong>Joint 2</strong><br><code>sbLenJ2</code></td><td>0</td><td>Bracket length for the second beam. 0 = same as joint 1.</td></tr>
               <tr><td><span class="dlg-num">4</span><strong>Joint 3</strong><br><code>sbLenJ3</code></td><td>0</td><td>Same, for the third beam.</td></tr>
               <tr><td><span class="dlg-num">5</span><strong>Joint 4</strong><br><code>sbLenJ4</code></td><td>0</td><td>Same, for the fourth beam.</td></tr>
+              <tr><td><span class="dlg-num">6</span><strong>Bracket type</strong><br><code>sbBrType</code></td><td>Built-up plates</td><td>Built-up plates: a welded plate bracket. Rolled section: the bracket is one rolled I/H member.</td></tr>
+              <tr><td><span class="dlg-num">7</span><strong>Rolled profile</strong><br><code>sbBrProf</code></td><td>—</td><td>Profile of the rolled bracket. Empty = the same profile as the beam.</td></tr>
             </tbody>
           </table>
         </div>
@@ -599,7 +632,7 @@
           </table>
         </div>
         <h3 id="tab-bracket-en">Tab Bracket</h3>
-        <p>Thickness of the three bracket plates and the corner chamfers.</p>
+        <p>Thickness of the three bracket plates and the corner chamfers. Not used with a rolled section bracket.</p>
         <figure class="media">
           <img src="img/splice-bracket/dlg-bracket.png" width="800" height="640" alt="Splice Bracket (CC10), tab Bracket" loading="lazy">
           <figcaption>Tab Bracket, Tekla 2017</figcaption>
@@ -622,7 +655,7 @@
           </table>
         </div>
         <h3 id="tab-column-web-en">Tab Column web</h3>
-        <p>Used only for a beam into the column web: how the bracket flanges clear the column flanges.</p>
+        <p>Used only for a beam into the column web: how the bracket flanges clear the column flanges. Not used with a rolled section bracket.</p>
         <figure class="media">
           <img src="img/splice-bracket/dlg-column-web.png" width="800" height="640" alt="Splice Bracket (CC10), tab Column web" loading="lazy">
           <figcaption>Tab Column web, Tekla 2017</figcaption>
@@ -665,7 +698,7 @@
           </table>
         </div>
         <h3 id="tab-parts-en">Tab Parts</h3>
-        <p>Material, name, prefix, start number and class of each plate group. Default material SS400, prefix S, start number 1.</p>
+        <p>Material, name, prefix, start number and class of each plate group. Default material SS400, prefix S, start number 1. A rolled bracket takes the Bracket web row.</p>
         <figure class="media">
           <img src="img/splice-bracket/dlg-parts.png" width="800" height="640" alt="Splice Bracket (CC10), tab Parts" loading="lazy">
           <figcaption>Tab Parts, Tekla 2017</figcaption>
@@ -735,6 +768,7 @@
           <table class="version-history">
             <thead><tr><th>Version</th><th>Date</th><th>Fixes and improvements</th></tr></thead>
             <tbody>
+              <tr><td><strong>1.08P</strong></td><td>Dec 19, 2026</td><td>Adds a <strong>rolled section bracket</strong> (Picture tab, Bracket type = Rolled section). Fixes a bug present since 1.07: at a node with beams into both the column flange and the column web, the web-side bracket flange stopped about 95 mm short of the web.</td></tr>
               <tr><td><strong>1.07P</strong></td><td>Dec 19, 2026</td><td>The <strong>Web bolts</strong> and <strong>Flange bolts</strong> tabs rebuilt like Tekla bolt tabs: separate slots for the bracket and beam sides, Rotate Slots, own edge distances for the web plates; Hole type Default now makes slotted holes when a slot length is given. Fixes: Get then Modify overwrote bolts with defaults (in 1.05P and 1.06P); a node with 2 or more beams at mid-column cut the column; Along beam on a main beam gave wrongly oriented stiffeners; an outer flange bolt gauge entered on its own was ignored.</td></tr>
               <tr><td><strong>1.06P</strong></td><td>Dec 19, 2026</td><td>Three Tekla-style tabs: <strong>Plates</strong>, <strong>Web bolts</strong>, <strong>Flange bolts</strong>. Flange bolts are set separately from web bolts; splices made with earlier versions are unchanged (flange bolts follow the web bolts).</td></tr>
               <tr><td><strong>1.05P</strong></td><td>Dec 18, 2026</td><td>Fixes 933 bolts drawn without heads. New illustrated dialog; adds the <strong>Column web</strong> tab.</td></tr>

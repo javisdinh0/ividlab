@@ -1,5 +1,5 @@
 {
-  "version": "1.07P",
+  "version": "1.08P",
   "released": "2026-12-19",
   "guide": "/tekla/component/splice-bracket.html",
   "baseUrl": "/fordownload/tekla-component/",
@@ -9,9 +9,9 @@
   },
   "packages": {
     "splice": {
-      "file": "iVidLab.SpliceBracket_1.07P.tsep",
-      "size": "210 KB",
-      "bytes": 215287,
+      "file": "iVidLab.SpliceBracket_1.08P.tsep",
+      "size": "215 KB",
+      "bytes": 220498,
       "range": "2016+"
     }
   },
@@ -82,14 +82,14 @@
   ],
   "notes": {
     "vi": [
+      "1.08P: thêm đoạn chờ bằng thép hình; sửa cánh đoạn chờ phía bụng cột bị hở ở nút nhiều dầm.",
       "1.07P: sửa lỗi Get rồi Modify ghi đè bu-lông về mặc định; tab Web bolts, Flange bolts dựng lại theo kiểu Tekla.",
-      "1.06P: ba tab mới Plates, Web bolts, Flange bolts; bu-lông cánh cài riêng với bu-lông bụng.",
       "Nối dầm qua đoạn chờ bằng bản ốp cánh, bản ốp bụng và bu-lông.",
       "Dùng thử 15 ngày. Yêu cầu Tekla 2016 trở lên (mới chạy thử trên Tekla 2017)."
     ],
     "en": [
+      "1.08P: adds a rolled section bracket; fixes a short web-side bracket flange at multi-beam nodes.",
       "1.07P: fixes Get then Modify overwriting bolts with defaults; Web bolts and Flange bolts tabs rebuilt Tekla style.",
-      "1.06P: new Plates, Web bolts and Flange bolts tabs; flange bolts are set separately from web bolts.",
       "Splices a beam through a bracket with flange and web cover plates and bolts.",
       "15-day trial. Requires Tekla 2016 or newer (tested on Tekla 2017 only so far)."
     ]
