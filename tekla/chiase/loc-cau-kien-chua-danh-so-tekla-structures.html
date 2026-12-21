@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <!-- Hộp miễn trừ trước khi tải file: giữ dòng này ở mọi trang công khai -->
+  <script src="/download-consent.js?v=7b300c8877" defer></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lọc Chỉ Hiển Thị Cấu Kiện Chưa Đánh Số Trong Tekla Structures - iViDLab</title>
+  <meta name="description" content="Một dòng bộ lọc view (ASSEMBLY_POS hoặc PART_POS, Ends with, (?)) để chỉ hiện cấu kiện chưa đánh số hoặc bị sửa sau khi đánh số trong Tekla Structures, kèm ảnh chụp thật." />
+  <link rel="canonical" href="https://ividlab.com/tekla/chiase/loc-cau-kien-chua-danh-so-tekla-structures.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="iViDLab" />
+  <meta property="og:locale" content="vi_VN" />
+  <meta property="og:title" content="Lọc Chỉ Hiển Thị Cấu Kiện Chưa Đánh Số Trong Tekla Structures" />
+  <meta property="og:description" content="Một dòng bộ lọc view (ASSEMBLY_POS hoặc PART_POS, Ends with, (?)) để chỉ hiện cấu kiện chưa đánh số hoặc bị sửa sau khi đánh số trong Tekla Structures, kèm ảnh chụp thật." />
+  <meta property="og:url" content="https://ividlab.com/tekla/chiase/loc-cau-kien-chua-danh-so-tekla-structures.html" />
+  <meta property="og:image" content="https://ividlab.com/tekla/chiase/img/loc-chua-danh-so-og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Lọc Chỉ Hiển Thị Cấu Kiện Chưa Đánh Số Trong Tekla Structures","url":"https://ividlab.com/tekla/chiase/loc-cau-kien-chua-danh-so-tekla-structures.html","description":"Một dòng bộ lọc view (ASSEMBLY_POS hoặc PART_POS, Ends with, (?)) để chỉ hiện cấu kiện chưa đánh số hoặc bị sửa sau khi đánh số trong Tekla Structures, kèm ảnh chụp thật.","image":"https://ividlab.com/tekla/chiase/img/loc-chua-danh-so-og.png","inLanguage":"vi","datePublished":"2026-12-19","author":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com"},"publisher":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com"}}</script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link href="/fonts/fonts.css?v=5462d837e4" rel="stylesheet">
+  <style>
+    :root {
+      --bg-page: #A2BFC7; --bg-card: #FFFFFF; --text-primary: #2B4E64; --text-body: #334155; --text-muted: #4F7C91; --border-color: #6F9AAB;
+      --link-color: #2563eb; --link-hover: #1d4ed8; --code-bg: #f3f4f6; --code-text: #dc2626;
+      --tip-bg: #f0fdf4; --tip-border: #22c55e; --tip-text: #166534;
+      --table-header: #2B4E64; --table-header-text: #FFFFFF; --table-row-alt: #f8fafc;
+      --btn-bg: #FFFFFF; --btn-text: #2B4E64; --badge-bg: #e0e7ff; --badge-text: #4338ca;
+    }
+    [data-theme="dark"] {
+      --bg-page: #182B37; --bg-card: #223B4B; --text-primary: #F0F6F8; --text-body: #E2E8F0; --text-muted: #A2BFC7; --border-color: #365B6F;
+      --link-color: #60A5FA; --link-hover: #93C5FD; --code-bg: #1e293b; --code-text: #f87171;
+      --tip-bg: #14532d; --tip-border: #4ade80; --tip-text: #dcfce7;
+      --table-header: #182B37; --table-header-text: #F0F6F8; --table-row-alt: #1e293b;
+      --btn-bg: #223B4B; --btn-text: #F0F6F8; --badge-bg: #312e81; --badge-text: #c7d2fe;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Be Vietnam Pro', sans-serif; line-height: 1.7; color: var(--text-body);
+      background-color: var(--bg-page); max-width: 940px; margin: 0 auto; padding: 30px 20px;
+      transition: background-color 0.3s, color 0.3s;
+    }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 25px; flex-wrap: wrap; gap: 12px; }
+    .nav-links { display: flex; align-items: center; gap: 12px; }
+    .back-link { color: var(--text-primary); text-decoration: none; font-weight: 600; font-size: 0.95rem; transition: color 0.2s; }
+    .back-link:hover { text-decoration: underline; color: var(--link-color); }
+    .toggle-btn {
+      background: var(--btn-bg); border: 1px solid var(--border-color); color: var(--btn-text);
+      font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; font-weight: 700;
+      padding: 6px 14px; border-radius: 20px; cursor: pointer; display: inline-flex;
+      align-items: center; gap: 6px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); transition: all 0.2s;
+    }
+    .toggle-btn:hover { border-color: var(--link-color); transform: translateY(-1px); }
+    .article-container {
+      background: var(--bg-card); padding: 45px; border-radius: 16px;
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.15); border: 1px solid var(--border-color);
+      transition: background-color 0.3s, border-color 0.3s;
+    }
+    h1, h2, h3 { font-family: 'Plus Jakarta Sans', sans-serif; color: var(--text-primary); margin-top: 1.6em; margin-bottom: 0.6em; }
+    h1 { font-size: 2.2rem; line-height: 1.25; margin-top: 0; color: var(--link-color); }
+    h2 { font-size: 1.55rem; border-bottom: 2px solid var(--border-color); padding-bottom: 10px; }
+    h3 { font-size: 1.25rem; }
+    p { margin-bottom: 1.3em; }
+    ul, ol { margin-bottom: 1.5em; padding-left: 1.6em; }
+    li { margin-bottom: 0.7em; }
+    a { color: var(--link-color); text-decoration: none; font-weight: 600; }
+    a:hover { color: var(--link-hover); text-decoration: underline; }
+    code { background-color: var(--code-bg); padding: 3px 7px; border-radius: 6px; font-family: 'JetBrains Mono', monospace; color: var(--code-text); font-size: 0.88em; font-weight: 600; }
+    
+    table { width: 100%; border-collapse: collapse; margin: 30px 0; font-size: 0.95rem; }
+    th, td { padding: 14px 18px; text-align: left; border: 1px solid var(--border-color); }
+    th { background-color: var(--table-header); color: var(--table-header-text); font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 1rem; }
+    tr:nth-child(even) { background-color: var(--table-row-alt); }
+    
+    .tip-box { background-color: var(--tip-bg); border-left: 4px solid var(--tip-border); padding: 18px 22px; border-radius: 0 12px 12px 0; margin: 25px 0; color: var(--tip-text); }
+    .tip-box strong { display: block; margin-bottom: 6px; font-size: 1.05em; }
+    .badge { display: inline-block; background-color: var(--badge-bg); color: var(--badge-text); font-size: 0.78rem; font-weight: 700; padding: 4px 10px; border-radius: 9999px; text-transform: uppercase; margin-bottom: 12px; }
+    
+    @media (max-width: 600px) { .article-container { padding: 25px 15px; } h1 { font-size: 1.75rem; } table { font-size: 0.82rem; } th, td { padding: 8px 10px; } }
+  
+    .related-container { margin-top: 45px; background: var(--bg-card); padding: 40px; border-radius: 16px; border: 1px solid var(--border-color); box-shadow: 0 10px 25px -5px rgba(0,0,0,0.15); transition: background-color 0.3s ease, border-color 0.3s ease; }
+    .related-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; margin-top: 25px; }
+    .related-card { display: flex; flex-direction: column; text-decoration: none; background: var(--bg-page); border: 1px solid var(--border-color); padding: 20px; border-radius: 12px; transition: transform 0.2s, border-color 0.2s; }
+    .related-card:hover { transform: translateY(-3px); border-color: var(--link-color); }
+    .related-card .badge { align-self: flex-start; background: var(--badge-bg); color: var(--badge-text); font-size: 0.7rem; font-weight: 700; padding: 4px 10px; border-radius: 20px; text-transform: uppercase; margin-bottom: 12px; font-family: 'JetBrains Mono', monospace; }
+    .related-card h3 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.1rem; margin: 0; color: var(--text-primary); line-height: 1.4; transition: color 0.2s; }
+    .related-card:hover h3 { color: var(--link-color); }
+  
+    /* Language Toggle Styles */
+    [data-lang="vi"] { display: block !important; }
+    [data-lang="en"] { display: none !important; }
+    body.lang-en [data-lang="vi"] { display: none !important; }
+    body.lang-en [data-lang="en"] { display: block !important; }
+    
+    /* Fix inline elements */
+    span[data-lang="vi"], strong[data-lang="vi"], em[data-lang="vi"], a[data-lang="vi"], figcaption[data-lang="vi"] { display: inline !important; }
+    span[data-lang="en"], strong[data-lang="en"], em[data-lang="en"], a[data-lang="en"], figcaption[data-lang="en"] { display: none !important; }
+    body.lang-en span[data-lang="vi"], body.lang-en strong[data-lang="vi"], body.lang-en em[data-lang="vi"], body.lang-en a[data-lang="vi"], body.lang-en figcaption[data-lang="vi"] { display: none !important; }
+    body.lang-en span[data-lang="en"], body.lang-en strong[data-lang="en"], body.lang-en em[data-lang="en"], body.lang-en a[data-lang="en"], body.lang-en figcaption[data-lang="en"] { display: inline !important; }
+    figure { margin: 24px 0; text-align: center; }
+    figure img { max-width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--border-color); }
+    figcaption { font-size: 0.9em; color: var(--text-muted); margin-top: 8px; }
+    .table-wrap { overflow-x: auto; margin: 24px 0; }
+    .table-wrap table { margin: 0; }
+    td.c { text-align: center; }
+    body figure[data-lang="vi"] { display: block !important; }
+    body figure[data-lang="en"] { display: none !important; }
+    body.lang-en figure[data-lang="vi"] { display: none !important; }
+    body.lang-en figure[data-lang="en"] { display: block !important; }
+    @media (max-width: 600px) { .table-wrap th, .table-wrap td { padding: 7px 6px; font-size: 0.76rem; } .table-wrap code { padding: 0 1px; font-size: 0.66rem; } }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"iViDLab","item":"https://ividlab.com/"},{"@type":"ListItem","position":2,"name":"Hướng dẫn & Chia sẻ","item":"https://ividlab.com/guides/"},{"@type":"ListItem","position":3,"name":"Lọc Chỉ Hiển Thị Cấu Kiện Chưa Đánh Số Trong Tekla Structures","item":"https://ividlab.com/tekla/chiase/loc-cau-kien-chua-danh-so-tekla-structures.html"}]}</script>
+  <link rel="stylesheet" href="/noel.css?v=5fbbe88b4c">
+  <script src="/tet.js?v=0d038a7ea8"></script>
+  <link rel="stylesheet" href="/site-chrome.css?v=e3fa0e8ce1">
+  <script src="/site-chrome.js?v=4d24c1d878" defer></script>
+</head>
+<body class="has-page-wrap">
+  
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-brand" href="/">iViD<span class="brand-lab">Lab</span></a>
+      <nav class="site-nav" aria-label="Menu">
+        <a class="nav-link" href="/"><span lang="vi" data-lang="vi">// TRANG CHỦ</span><span lang="en" data-lang="en">// HOME</span></a>
+        <a class="nav-link" href="/tools/"><span lang="vi" data-lang="vi">// CÔNG CỤ</span><span lang="en" data-lang="en">// TOOLS</span></a>
+        <a class="nav-link" href="/guides/" aria-current="page"><span lang="vi" data-lang="vi">// HƯỚNG DẪN &amp; CHIA SẺ</span><span lang="en" data-lang="en">// GUIDES &amp; TIPS</span></a>
+        <a class="nav-link" href="/tekla-component/">// TEKLA APP &amp; COMPONENT</a>
+        <a class="nav-link" href="/about/"><span lang="vi" data-lang="vi">// GIỚI THIỆU</span><span lang="en" data-lang="en">// ABOUT</span></a>
+      </nav>
+      <div class="site-header__toggles">
+        <button id="theme-toggle" type="button" class="theme-switch" role="switch" aria-checked="false" aria-label="Chuyển giao diện Sáng / Tối" title="Chuyển giao diện Sáng / Tối">
+          <span class="theme-switch-thumb">☀️</span>
+        </button>
+        <button id="lang-toggle" type="button" class="toggle-btn" title="Chuyển ngôn ngữ / Switch language">🌐 VI</button>
+      </div>
+    </div>
+  </header>
+  <div class="page-wrap" style="--wrap:940px">
+  <div class="article-container">
+    <span class="badge" lang="vi" data-lang="vi">Hướng Dẫn Tekla</span>
+    <span class="badge" lang="en" data-lang="en">Tekla Guide</span>
+
+    <h1 lang="vi" data-lang="vi">Lọc Chỉ Hiển Thị Cấu Kiện Chưa Đánh Số Trong Tekla Structures</h1>
+    <h1 lang="en" data-lang="en">Show Only Unnumbered Parts in Tekla Structures with a View Filter</h1>
+    <p lang="vi" data-lang="vi">Sửa model xong, trước khi xuất bản vẽ hay thống kê, bạn cần biết <strong>còn cấu kiện nào chưa đánh số</strong> hoặc số đã cũ. Trong Tekla Structures, những đối tượng đó có số vị trí kết thúc bằng <code>(?)</code>, ví dụ <code>A0(?)</code> (mới tạo) hay <code>A4(?)</code> (đã đánh số rồi bị sửa). Một dòng bộ lọc view là đủ để chỉ giữ lại chúng trên màn hình.</p>
+    <p lang="en" data-lang="en">After editing a model, and before you create drawings or reports, you need to know <strong>what is still unnumbered</strong> or carries an outdated number. In Tekla Structures those objects have a position number ending in <code>(?)</code>, for example <code>A0(?)</code> (newly created) or <code>A4(?)</code> (numbered, then modified). A single view filter rule keeps only them on screen.</p>
+    <div class="tip-box">
+      <strong lang="vi" data-lang="vi">Thông số bộ lọc</strong>
+    <strong lang="en" data-lang="en">Filter settings</strong>
+      <p lang="vi" data-lang="vi">Category: <code>Template</code> · Property: <code>ASSEMBLY_POS</code> · Condition: <code>Ends with</code> · Value: <code>(?)</code></p>
+    <p lang="en" data-lang="en">Category: <code>Template</code> · Property: <code>ASSEMBLY_POS</code> · Condition: <code>Ends with</code> · Value: <code>(?)</code></p>
+    </div>
+    <h2 lang="vi" data-lang="vi">Các bước tạo bộ lọc</h2>
+    <h2 lang="en" data-lang="en">Creating the filter</h2>
+    <ol>
+      <li><span lang="vi" data-lang="vi">Nháy đúp vào <strong>nền trống</strong> của view để mở <strong>View Properties</strong>.</span><span lang="en" data-lang="en">Double-click an <strong>empty area</strong> of the view to open <strong>View Properties</strong>.</span></li>
+      <li><span lang="vi" data-lang="vi">Ở dòng <strong>Visible object group</strong>, bấm <strong>Object group...</strong></span><span lang="en" data-lang="en">On the <strong>Visible object group</strong> line, click <strong>Object group...</strong></span></li>
+    </ol>
+<figure lang="vi" data-lang="vi"><img src="/tekla/chiase/img/loc-chua-danh-so-view.webp" alt="View Properties: nút Object group... ở dòng Visible object group." width="576" height="406" loading="lazy"><figcaption>View Properties: nút <strong>Object group...</strong> ở dòng Visible object group.</figcaption></figure>
+<figure lang="en" data-lang="en"><img src="/tekla/chiase/img/loc-chua-danh-so-view.webp" alt="View Properties: the Object group... button on the Visible object group line." width="576" height="406" loading="lazy"><figcaption>View Properties: the <strong>Object group...</strong> button on the Visible object group line.</figcaption></figure>
+    <ol start="3">
+      <li><span lang="vi" data-lang="vi">Trong hộp <strong>Object Group - View Filter</strong>, bấm <strong>Add row</strong> (dòng cũ nếu có thì bỏ tích hoặc <strong>Delete row</strong>).</span><span lang="en" data-lang="en">In the <strong>Object Group - View Filter</strong> dialog, click <strong>Add row</strong> (untick or <strong>Delete row</strong> any old lines).</span></li>
+      <li><span lang="vi" data-lang="vi">Chọn Category <code>Template</code>, Property <code>ASSEMBLY_POS</code>, Condition <code>Ends with</code>, Value <code>(?)</code>.</span><span lang="en" data-lang="en">Set Category <code>Template</code>, Property <code>ASSEMBLY_POS</code>, Condition <code>Ends with</code>, Value <code>(?)</code>.</span></li>
+      <li><span lang="vi" data-lang="vi">Gõ tên (ví dụ <code>CHUA_DANH_SO</code>) vào ô bên cạnh nút <strong>Save as</strong>, bấm <strong>Save as</strong> để lần sau chỉ việc chọn lại.</span><span lang="en" data-lang="en">Type a name (for example <code>UNNUMBERED</code>) next to <strong>Save as</strong> and click it, so you can simply pick the filter next time.</span></li>
+      <li><span lang="vi" data-lang="vi">Bấm <strong>Modify</strong>. View chỉ còn các cấu kiện chưa đánh số.</span><span lang="en" data-lang="en">Click <strong>Modify</strong>. The view now shows only unnumbered assemblies.</span></li>
+    </ol>
+<figure lang="vi" data-lang="vi"><img src="/tekla/chiase/img/loc-chua-danh-so-filter.webp" alt="Một dòng duy nhất: Template / ASSEMBLY_POS / Ends with / (?)." width="770" height="338" loading="lazy"><figcaption>Một dòng duy nhất: Template / ASSEMBLY_POS / Ends with / (?).</figcaption></figure>
+<figure lang="en" data-lang="en"><img src="/tekla/chiase/img/loc-chua-danh-so-filter.webp" alt="A single rule: Template / ASSEMBLY_POS / Ends with / (?)." width="770" height="338" loading="lazy"><figcaption>A single rule: Template / ASSEMBLY_POS / Ends with / (?).</figcaption></figure>
+    <h2 lang="vi" data-lang="vi">Kết quả</h2>
+    <h2 lang="en" data-lang="en">The result</h2>
+    <p lang="vi" data-lang="vi">Ví dụ thử: một khung nhỏ đã đánh số xong, sau đó kéo dài đoạn dầm chìa hàn vào cột góc và thêm một dầm mới.</p>
+    <p lang="en" data-lang="en">Test case: a small frame is fully numbered, then the stub beam welded to a corner column is lengthened and one new beam is added.</p>
+<figure lang="vi" data-lang="vi"><img src="/tekla/chiase/img/loc-chua-danh-so-all.webp" alt="Trước khi lọc: toàn bộ khung." width="1140" height="814" loading="lazy"><figcaption>Trước khi lọc: toàn bộ khung.</figcaption></figure>
+<figure lang="en" data-lang="en"><img src="/tekla/chiase/img/loc-chua-danh-so-all.webp" alt="Before filtering: the whole frame." width="1140" height="814" loading="lazy"><figcaption>Before filtering: the whole frame.</figcaption></figure>
+<figure lang="vi" data-lang="vi"><img src="/tekla/chiase/img/loc-chua-danh-so-assembly.webp" alt="Lọc theo ASSEMBLY_POS: dầm mới và cả cụm cột + dầm chìa (cột không sửa vẫn hiện vì cụm của nó đã đổi)." width="1140" height="814" loading="lazy"><figcaption>Lọc theo <strong>ASSEMBLY_POS</strong>: dầm mới và cả cụm cột + dầm chìa (cột không sửa vẫn hiện vì cụm của nó đã đổi).</figcaption></figure>
+<figure lang="en" data-lang="en"><img src="/tekla/chiase/img/loc-chua-danh-so-assembly.webp" alt="Filtered by ASSEMBLY_POS: the new beam and the whole column + stub assembly (the untouched column appears because its assembly changed)." width="1140" height="814" loading="lazy"><figcaption>Filtered by <strong>ASSEMBLY_POS</strong>: the new beam and the whole column + stub assembly (the untouched column appears because its assembly changed).</figcaption></figure>
+    <h2 lang="vi" data-lang="vi">Lọc theo chi tiết thay vì theo cụm</h2>
+    <h2 lang="en" data-lang="en">Filtering by part instead of assembly</h2>
+    <p lang="vi" data-lang="vi">Đổi Property thành <code>PART_POS</code> nếu bạn chỉ muốn thấy đúng <strong>chi tiết đơn</strong> chưa đánh số. Cột trong ví dụ biến mất vì bản thân nó không đổi.</p>
+    <p lang="en" data-lang="en">Change Property to <code>PART_POS</code> to see only the unnumbered <strong>single parts</strong>. The column in the example disappears because the part itself did not change.</p>
+<figure lang="vi" data-lang="vi"><img src="/tekla/chiase/img/loc-chua-danh-so-part.webp" alt="Lọc theo PART_POS: dầm mới và đoạn dầm chìa vừa sửa." width="1140" height="814" loading="lazy"><figcaption>Lọc theo <strong>PART_POS</strong>: dầm mới và đoạn dầm chìa vừa sửa.</figcaption></figure>
+<figure lang="en" data-lang="en"><img src="/tekla/chiase/img/loc-chua-danh-so-part.webp" alt="Filtered by PART_POS: the new beam and the modified stub." width="1140" height="814" loading="lazy"><figcaption>Filtered by <strong>PART_POS</strong>: the new beam and the modified stub.</figcaption></figure>
+    <h2 lang="vi" data-lang="vi">Đừng thay bằng PART_SERIAL_NUMBER = 0</h2>
+    <h2 lang="en" data-lang="en">Do not replace it with PART_SERIAL_NUMBER = 0</h2>
+    <p lang="vi" data-lang="vi">Có cách lọc khác là <code>PART_SERIAL_NUMBER</code> <code>Equals</code> <code>0</code>. Cách này <strong>chỉ bắt được chi tiết chưa từng được đánh số</strong>. Chi tiết đã có số rồi bị sửa vẫn giữ số thứ tự cũ nên bị bỏ sót.</p>
+    <p lang="en" data-lang="en">Another rule you may see is <code>PART_SERIAL_NUMBER</code> <code>Equals</code> <code>0</code>. It <strong>only catches parts that have never been numbered</strong>. A numbered part that was modified keeps its old serial number, so it is missed.</p>
+<figure lang="vi" data-lang="vi"><img src="/tekla/chiase/img/loc-chua-danh-so-new.webp" alt="Lọc PART_SERIAL_NUMBER = 0: chỉ còn dầm mới, đoạn dầm chìa đã sửa không hiện." width="1140" height="814" loading="lazy"><figcaption>Lọc <strong>PART_SERIAL_NUMBER = 0</strong>: chỉ còn dầm mới, đoạn dầm chìa đã sửa không hiện.</figcaption></figure>
+<figure lang="en" data-lang="en"><img src="/tekla/chiase/img/loc-chua-danh-so-new.webp" alt="Filtered by PART_SERIAL_NUMBER = 0: only the new beam; the modified stub is missing." width="1140" height="814" loading="lazy"><figcaption>Filtered by <strong>PART_SERIAL_NUMBER = 0</strong>: only the new beam; the modified stub is missing.</figcaption></figure>
+    <div class="table-wrap" lang="vi" data-lang="vi"><table>
+      <tr><th>Đối tượng</th><th><code>ASSEMBLY_<wbr>POS</code></th><th><code>PART_<wbr>POS</code></th><th><code>PART_<wbr>SERIAL_<wbr>NUMBER</code> = 0</th></tr>
+      <tr><td>Dầm mới thêm</td><td class="c">✅</td><td class="c">✅</td><td class="c">✅</td></tr>
+      <tr><td>Chi tiết đã đánh số rồi bị sửa</td><td class="c">✅</td><td class="c">✅</td><td class="c">—</td></tr>
+      <tr><td>Chi tiết không sửa, nằm trong cụm đã đổi</td><td class="c">✅</td><td class="c">—</td><td class="c">—</td></tr>
+      <tr><td>Cấu kiện không đổi</td><td class="c">—</td><td class="c">—</td><td class="c">—</td></tr>
+    </table></div>
+    <div class="table-wrap" lang="en" data-lang="en"><table>
+      <tr><th>Object</th><th><code>ASSEMBLY_<wbr>POS</code></th><th><code>PART_<wbr>POS</code></th><th><code>PART_<wbr>SERIAL_<wbr>NUMBER</code> = 0</th></tr>
+      <tr><td>Newly added beam</td><td class="c">✅</td><td class="c">✅</td><td class="c">✅</td></tr>
+      <tr><td>Numbered part that was modified</td><td class="c">✅</td><td class="c">✅</td><td class="c">—</td></tr>
+      <tr><td>Unchanged part in a changed assembly</td><td class="c">✅</td><td class="c">—</td><td class="c">—</td></tr>
+      <tr><td>Unchanged objects</td><td class="c">—</td><td class="c">—</td><td class="c">—</td></tr>
+    </table></div>
+    <h2 lang="vi" data-lang="vi">Đánh số lại rồi nhớ bấm Modify</h2>
+    <h2 lang="en" data-lang="en">After numbering, click Modify again</h2>
+    <p lang="vi" data-lang="vi">View <strong>không tự cập nhật</strong> sau khi bạn đánh số: các cấu kiện vừa được đánh số vẫn còn trên màn hình. Mở lại hộp bộ lọc và bấm <strong>Modify</strong>. View trống nghĩa là không còn gì chưa đánh số.</p>
+    <p lang="en" data-lang="en">The view <strong>does not refresh by itself</strong> after numbering: the parts you have just numbered stay on screen. Open the filter dialog and click <strong>Modify</strong> again. An empty view means nothing is left to number.</p>
+    <p lang="vi" data-lang="vi">Muốn thấy lại toàn bộ model, chọn lại bộ lọc <code>standard</code> ở ô <strong>Visible object group</strong> trong View Properties rồi bấm <strong>Modify</strong>.</p>
+    <p lang="en" data-lang="en">To see the whole model again, pick the <code>standard</code> filter in <strong>Visible object group</strong> in View Properties and click <strong>Modify</strong>.</p>
+    <div class="tip-box">
+      <strong lang="vi" data-lang="vi">Phiên bản đã kiểm</strong>
+    <strong lang="en" data-lang="en">Tested version</strong>
+      <p lang="vi" data-lang="vi">Các bước và ảnh trong bài được làm trên Tekla Structures 2017. Bản mới hơn làm tương tự, tên hộp thoại hoặc nút có thể khác đôi chút.</p>
+    <p lang="en" data-lang="en">The steps and screenshots were made in Tekla Structures 2017. Newer versions work the same way; dialog or button names may differ slightly.</p>
+    </div>
+
+    <hr style="margin: 40px 0; border: none; border-top: 1px solid var(--border-color);">
+    <p style="text-align: center; font-style: italic; color: var(--text-muted); margin-bottom: 0;">
+      <span lang="vi" data-lang="vi">Tài liệu được nghiên cứu và tổng hợp bởi đội ngũ kỹ thuật <a href="https://ividlab.com/">iViDLab.com</a>.</span>
+      <span lang="en" data-lang="en">Document researched and compiled by the <a href="https://ividlab.com/">iViDLab.com</a> technical team.</span>
+    </p>
+  </div>
+
+  <footer style="border-top: 1px solid var(--border-color); padding: 3rem 0; background-color: var(--bg-page); margin-top: 4rem; text-align: center;">
+    <div style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.2rem; font-weight: 800; color: var(--text-primary);">
+      iViD<span style="color: #2E6583;">Lab</span>
+    </div>
+    <p style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; color: var(--text-muted); margin-top: 0.5rem;">
+      © 2026 iViDLab. All rights reserved.
+    </p>
+    <p style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; margin-top: 0.5rem;"><a href="/privacy/" style="color: var(--text-muted);">Chính sách bảo mật · Privacy policy</a></p>
+  </footer>
+  </div>
+
+</body>
+</html>
