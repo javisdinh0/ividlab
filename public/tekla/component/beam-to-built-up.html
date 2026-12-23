@@ -79,7 +79,7 @@
           <h1>Beam to Built-up (CC11) — Đổi thép hình I/H sang thép tổ hợp, giữ bu-lông, đường hàn và assembly</h1>
           <p class="lead">Dầm, cột thép hình I/H được thay bằng bản bụng và 2 bản cánh hàn với nhau. Bu-lông, đường hàn, vết cắt và thông tin assembly đi theo tấm mới.</p>
           <ul class="meta-row">
-            <li>Phiên bản 1.0</li>
+            <li>Phiên bản 1.1</li>
             <li>Tekla 2017 trở lên</li>
             <li>Miễn phí, không cần kích hoạt</li>
           </ul>
@@ -128,9 +128,9 @@
         <h2 id="gioi-han">3. Giới hạn</h2>
         <ul>
           <li>Chỉ nhận dầm, cột thẳng tạo bằng lệnh Beam/Column, tiết diện I hoặc H. Chưa hỗ trợ U, T, hộp, thép góc, dầm cong.</li>
-          <li>Bỏ qua thanh thuộc component hoặc làm đầu vào của component (explode trước), thanh có vát cạnh (edge chamfer), cốt thép hoặc surface treatment. Phần chặn component chưa được thử với component thật: hãy explode trước khi đổi.</li>
+          <li>Bỏ qua thanh thuộc component hoặc làm đầu vào của component (explode trước), thanh có vát cạnh (edge chamfer), cốt thép hoặc surface treatment. Hãy explode component trước khi đổi.</li>
           <li>Không dựng lại góc lượn của thép cán, nên khối lượng thép cán giảm khoảng 5–6 %.</li>
-          <li>Đã thử trên model thử ở Tekla 2017 SP4; phần đổi thép (không qua cửa sổ) thử thêm ở 2022 SP5. Chưa thử trên model dự án thật, thanh nghiêng hoặc xoay.</li>
+          <li>Đã thử trên model thử ở Tekla 2017 SP4 và 2022 SP5, gồm thanh dốc, xoay, xiên và cột đứng. Chưa thử trên model dự án thật.</li>
         </ul>
 
         <h2 id="cai-dat">4. Cài đặt</h2>
@@ -144,6 +144,7 @@
           <table class="version-history">
             <thead><tr><th>Phiên bản</th><th>Ngày</th><th>Sửa lỗi, nâng cấp</th></tr></thead>
             <tbody>
+              <tr><td><strong>1.1</strong></td><td>23/12/2026</td><td>Sửa lỗi: đổi thanh là phần phụ của assembly khác làm assembly mẹ mất tên, số và UDA.</td></tr>
               <tr><td><strong>1.0</strong></td><td>23/12/2026</td><td>Bản đầu tiên: đổi thép hình I/H sang bản bụng và bản cánh có hàn, giữ bu-lông, đường hàn, vết cắt, UDA và assembly.</td></tr>
             </tbody>
           </table>
@@ -156,7 +157,7 @@
           <h1>Beam to Built-up (CC11) — Turn rolled I/H members into built-up plates, keeping bolts, welds and assembly data</h1>
           <p class="lead">A rolled I/H beam or column is replaced by a web plate and two flange plates welded together. Bolts, welds, cuts and assembly data follow the new plates.</p>
           <ul class="meta-row">
-            <li>Version 1.0</li>
+            <li>Version 1.1</li>
             <li>Tekla 2017 or newer</li>
             <li>Free, no activation</li>
           </ul>
@@ -205,9 +206,9 @@
         <h2 id="limits">3. Limitations</h2>
         <ul>
           <li>Only straight members made with the beam/column command with an I or H section. U, T, box, angle and curved members are not supported.</li>
-          <li>Members that belong to or are input of a component (explode it first), have edge chamfers, reinforcement or surface treatment are skipped. The component check has not been tried with a real component: explode before converting.</li>
+          <li>Members that belong to or are input of a component (explode it first), have edge chamfers, reinforcement or surface treatment are skipped. Explode the component before converting.</li>
           <li>Root fillets of rolled sections are not modelled, so the weight of a rolled section drops by about 5–6 %.</li>
-          <li>Tested on test models in Tekla 2017 SP4; the conversion itself (without the window) also in 2022 SP5. Not yet tested on real project models or on sloped or rotated members.</li>
+          <li>Tested on test models in Tekla 2017 SP4 and 2022 SP5, including sloped, rotated, skewed and vertical members. Not yet tested on real project models.</li>
         </ul>
 
         <h2 id="install">4. Installing</h2>
@@ -221,6 +222,7 @@
           <table class="version-history">
             <thead><tr><th>Version</th><th>Date</th><th>Fixes and upgrades</th></tr></thead>
             <tbody>
+              <tr><td><strong>1.1</strong></td><td>23 Dec 2026</td><td>Fix: converting a member that was a secondary part of another assembly lost that assembly's name, number and UDAs.</td></tr>
               <tr><td><strong>1.0</strong></td><td>23 Dec 2026</td><td>First release: converts rolled I/H members into welded web and flange plates, keeping bolts, welds, cuts, UDAs and assembly.</td></tr>
             </tbody>
           </table>
