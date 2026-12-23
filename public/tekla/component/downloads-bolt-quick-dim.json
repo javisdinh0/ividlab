@@ -1,6 +1,6 @@
 {
-  "version": "2.0",
-  "released": "2026-12-07",
+  "version": "2.1",
+  "released": "2026-12-23",
   "guide": "/tekla/component/bolt-quick-dim.html",
   "baseUrl": "/fordownload/tekla-component/",
   "title": {
@@ -9,9 +9,9 @@
   },
   "packages": {
     "bolt": {
-      "file": "iVidLab.BoltQuickDimV2_2.0P.tsep",
+      "file": "iVidLab.BoltQuickDimV2_2.1P.tsep",
       "size": "77 KB",
-      "bytes": 78691,
+      "bytes": 78701,
       "range": "2016+"
     }
   },
