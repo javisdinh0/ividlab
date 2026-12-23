@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <!-- Hộp miễn trừ trước khi tải file: giữ dòng này ở mọi trang công khai -->
+  <script src="/download-consent.js?v=7b300c8877" defer></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-en="Beam to Built-up (CC11) — Turn rolled I/H members into built-up plates, keeping bolts, welds and assembly data - iViDLab">Beam to Built-up (CC11) — Đổi thép hình I/H sang thép tổ hợp, giữ bu-lông, đường hàn và assembly - iViDLab</title>
+  <meta name="description" content="Chọn dầm, cột thép hình I/H, bấm Convert: thành bản bụng và 2 bản cánh có hàn, giữ bu-lông, đường hàn, vết cắt và thông tin assembly. Miễn phí, Tekla 2017 trở lên." />
+  <link rel="canonical" href="https://ividlab.com/tekla/component/beam-to-built-up.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="iViDLab" />
+  <meta property="og:title" content="Beam to Built-up (CC11) — Đổi thép hình I/H sang thép tổ hợp, giữ bu-lông, đường hàn và assembly" />
+  <meta property="og:description" content="Chọn dầm, cột thép hình I/H, bấm Convert: thành bản bụng và 2 bản cánh có hàn, giữ bu-lông, đường hàn, vết cắt và thông tin assembly. Miễn phí, Tekla 2017 trở lên." />
+  <meta property="og:url" content="https://ividlab.com/tekla/component/beam-to-built-up.html" />
+  <meta property="og:image" content="https://ividlab.com/tekla/component/img/beam-to-built-up-1-0.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link href="/fonts/fonts.css?v=5462d837e4" rel="stylesheet">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      try {
+        root.setAttribute('data-theme', localStorage.getItem('ividlab-theme') || 'light');
+        // ?lang=en|vi (link trong thư MailBot): ghi nhớ như nút chuyển ngôn ngữ rồi bỏ khỏi URL.
+        var q = /[?&]lang=(en|vi)(?:&|$)/.exec(location.search);
+        if (q) {
+          if (q[1] === 'en') root.classList.add('lang-en');
+          var u = new URL(location.href); u.searchParams.delete('lang');
+          history.replaceState(history.state, '', u.pathname + u.search + u.hash);
+          localStorage.setItem('ividlab-lang', q[1]);
+        } else if (localStorage.getItem('ividlab-lang') === 'en') root.classList.add('lang-en');
+      } catch (e) {
+        root.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="/tekla/peb-member/assets/article.css?v=5e23a95ce4" />
+  <script src="/tekla/peb-member/assets/article.js?v=d0117792df" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Beam to Built-up (CC11) — Đổi thép hình I/H sang thép tổ hợp, giữ bu-lông, đường hàn và assembly","url":"https://ividlab.com/tekla/component/beam-to-built-up.html","description":"Chọn dầm, cột thép hình I/H, bấm Convert: thành bản bụng và 2 bản cánh có hàn, giữ bu-lông, đường hàn, vết cắt và thông tin assembly. Miễn phí, Tekla 2017 trở lên.","image":"https://ividlab.com/tekla/component/img/beam-to-built-up-1-0.png","inLanguage":"vi","datePublished":"2026-12-23","dateModified":"2026-12-23","author":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com"},"publisher":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com","logo":{"@type":"ImageObject","url":"https://ividlab.com/logo.svg"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"iViDLab","item":"https://ividlab.com/"},{"@type":"ListItem","position":2,"name":"Tekla App & Component","item":"https://ividlab.com/tekla-component/"},{"@type":"ListItem","position":3,"name":"Beam to Built-up (CC11) — Đổi thép hình I/H sang thép tổ hợp, giữ bu-lông, đường hàn và assembly","item":"https://ividlab.com/tekla/component/beam-to-built-up.html"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"iViDLab Beam to Built-up (CC11)","applicationCategory":"DesignApplication","applicationSubCategory":"Tekla Structures extension","operatingSystem":"Windows","url":"https://ividlab.com/tekla/component/beam-to-built-up.html","description":"Chọn dầm, cột thép hình I/H, bấm Convert: thành bản bụng và 2 bản cánh có hàn, giữ bu-lông, đường hàn, vết cắt và thông tin assembly. Miễn phí, Tekla 2017 trở lên.","image":"https://ividlab.com/tekla/component/img/beam-to-built-up-1-0.png","publisher":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com"}}</script>
+  <link rel="stylesheet" href="/noel.css?v=5fbbe88b4c">
+  <script src="/tet.js?v=0d038a7ea8"></script>
+  <link rel="stylesheet" href="/site-chrome.css?v=e3fa0e8ce1">
+  <script src="/site-chrome.js?v=4d24c1d878" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-brand" href="/">iViD<span class="brand-lab">Lab</span></a>
+      <nav class="site-nav" aria-label="Menu">
+        <a class="nav-link" href="/"><span lang="vi" data-lang="vi">// TRANG CHỦ</span><span lang="en" data-lang="en">// HOME</span></a>
+        <a class="nav-link" href="/tools/"><span lang="vi" data-lang="vi">// CÔNG CỤ</span><span lang="en" data-lang="en">// TOOLS</span></a>
+        <a class="nav-link" href="/guides/"><span lang="vi" data-lang="vi">// HƯỚNG DẪN &amp; CHIA SẺ</span><span lang="en" data-lang="en">// GUIDES &amp; TIPS</span></a>
+        <a class="nav-link" href="/tekla-component/" aria-current="page">// TEKLA APP &amp; COMPONENT</a>
+        <a class="nav-link" href="/about/"><span lang="vi" data-lang="vi">// GIỚI THIỆU</span><span lang="en" data-lang="en">// ABOUT</span></a>
+      </nav>
+      <div class="site-header__toggles">
+        <button id="theme-toggle" type="button" class="theme-switch" role="switch" aria-checked="false" aria-label="Chuyển giao diện Sáng / Tối" title="Chuyển giao diện Sáng / Tối">
+          <span class="theme-switch-thumb">☀️</span>
+        </button>
+        <button id="lang-toggle" type="button" class="toggle-btn" title="Chuyển ngôn ngữ / Switch language">🌐 VI</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">iViDLab</a><span aria-hidden="true">›</span><a href="/tekla-component/">Tekla App &amp; Component</a><span aria-hidden="true">›</span><span>Beam to Built-up (CC11)</span>
+    </nav>
+
+    <article class="article">
+
+      <div lang="vi" data-lang="vi">
+        <header class="article-hero">
+          <div class="eyebrow">Tekla Component // Tekla Modeling</div>
+          <h1>Beam to Built-up (CC11) — Đổi thép hình I/H sang thép tổ hợp, giữ bu-lông, đường hàn và assembly</h1>
+          <p class="lead">Dầm, cột thép hình I/H được thay bằng bản bụng và 2 bản cánh hàn với nhau. Bu-lông, đường hàn, vết cắt và thông tin assembly đi theo tấm mới.</p>
+          <ul class="meta-row">
+            <li>Phiên bản 1.0</li>
+            <li>Tekla 2017 trở lên</li>
+            <li>Miễn phí, không cần kích hoạt</li>
+          </ul>
+          <div class="cta-row">
+            <a class="btn btn--primary" href="#tai-ve">⬇ Tải Beam to Built-up (CC11)</a>
+            <a class="btn btn--ghost" href="#lich-su">Lịch sử phiên bản</a>
+          </div>
+        </header>
+
+        <div class="callout">
+          <p><strong>Lưu model trước khi đổi</strong></p>
+          <p>Công cụ xoá thanh cũ và tạo 3 tấm mới. Nên chạy thử trên vài thanh, kiểm lại rồi mới làm hàng loạt.</p>
+        </div>
+
+        <figure class="media">
+          <img src="img/beam-to-built-up-1-0.png" width="796" height="499" alt="Cửa sổ Beam to Built-up sau khi đổi một dầm: 3 tấm, bu-lông, đường hàn, vết cắt và assembly" loading="lazy">
+          <figcaption>Sau khi đổi, cửa sổ liệt kê từng tấm, từng liên kết đã chuyển và assembly.</figcaption>
+        </figure>
+
+        <h2 id="cach-dung">1. Cách dùng</h2>
+        <ol class="steps">
+          <li>Mở <em>Applications &amp; components</em>, tìm <strong>iVidLab Beam to Built-up (CC11)</strong> trong nhóm <strong>iViDLab</strong> và chạy.</li>
+          <li>Chọn dầm, cột cần đổi trong model (chọn chi tiết, không chọn assembly).</li>
+          <li>Bấm <strong>Preview</strong> để xem thanh nào đổi được. Model chưa bị sửa.</li>
+          <li>Nhập cỡ đường hàn bụng–cánh nếu muốn (0 = tự tính), bấm <strong>Convert selected</strong> rồi đọc báo cáo.</li>
+        </ol>
+        <p>Giao diện công cụ bằng tiếng Anh.</p>
+
+        <h2 id="giu-gi">2. Cái gì được giữ, cái gì đổi</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Đối tượng</th><th>Sau khi đổi</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Hình dạng</strong></td><td>Thay bằng 3 Contour Plate: bản bụng và 2 bản cánh, kích thước lấy từ tiết diện cũ. Bản bụng là main part.</td></tr>
+              <tr><td><strong>Đường hàn bụng–cánh</strong></td><td>Thêm 2 đường hàn góc hai phía, hàn xưởng. Cỡ hàn để 0 thì tự tính theo bề dày bụng (5–10 mm), hoặc bạn nhập.</td></tr>
+              <tr><td><strong>Bu-lông</strong></td><td>Chuyển sang tấm mà bu-lông xuyên qua.</td></tr>
+              <tr><td><strong>Đường hàn sẵn có</strong></td><td>Chuyển sang tấm mà chi tiết hàn chạm vào; chạm nhiều tấm thì tách thành mối hàn trên từng tấm.</td></tr>
+              <tr><td><strong>Vết cắt, fitting</strong></td><td>Chép sang cả 3 tấm (fitting đổi thành đường cắt).</td></tr>
+              <tr><td><strong>Thông tin assembly</strong></td><td>Giữ prefix, số, tên, UDA và các thành viên; tên, class, vật liệu, finish, UDA của thanh cũ gán cho bản bụng.</td></tr>
+              <tr><td><strong>GUID</strong></td><td>3 tấm là đối tượng mới. Đánh số lại sau khi đổi; bản vẽ đã tạo cho thanh cũ không tự chuyển sang.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Nếu một liên kết không chuyển được, hoặc thể tích 3 tấm lệch quá mức cho phép, tấm mới bị bỏ và thanh cũ được giữ nguyên.</p>
+
+        <h2 id="gioi-han">3. Giới hạn</h2>
+        <ul>
+          <li>Chỉ nhận dầm, cột thẳng tạo bằng lệnh Beam/Column, tiết diện I hoặc H. Chưa hỗ trợ U, T, hộp, thép góc, dầm cong.</li>
+          <li>Bỏ qua thanh thuộc component hoặc làm đầu vào của component (explode trước), thanh có vát cạnh (edge chamfer), cốt thép hoặc surface treatment. Phần chặn component chưa được thử với component thật: hãy explode trước khi đổi.</li>
+          <li>Không dựng lại góc lượn của thép cán, nên khối lượng thép cán giảm khoảng 5–6 %.</li>
+          <li>Đã thử trên model thử ở Tekla 2017 SP4; phần đổi thép (không qua cửa sổ) thử thêm ở 2022 SP5. Chưa thử trên model dự án thật, thanh nghiêng hoặc xoay.</li>
+        </ul>
+
+        <h2 id="cai-dat">4. Cài đặt</h2>
+        <ol class="steps">
+          <li>Tải gói <code>.tsep</code> ở mục <a href="#tai-ve">Tải về</a> bên dưới.</li>
+          <li>Nhấp đúp file <code>.tsep</code>, tick phiên bản Tekla rồi bấm <strong>Import</strong>. Gói được cài khi Tekla khởi động lần tiếp theo.</li>
+        </ol>
+
+        <h2 id="lich-su">5. Lịch sử phiên bản</h2>
+        <div class="table-wrap">
+          <table class="version-history">
+            <thead><tr><th>Phiên bản</th><th>Ngày</th><th>Sửa lỗi, nâng cấp</th></tr></thead>
+            <tbody>
+              <tr><td><strong>1.0</strong></td><td>23/12/2026</td><td>Bản đầu tiên: đổi thép hình I/H sang bản bụng và bản cánh có hàn, giữ bu-lông, đường hàn, vết cắt, UDA và assembly.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div lang="en" data-lang="en">
+        <header class="article-hero">
+          <div class="eyebrow">Tekla Component // Tekla Modeling</div>
+          <h1>Beam to Built-up (CC11) — Turn rolled I/H members into built-up plates, keeping bolts, welds and assembly data</h1>
+          <p class="lead">A rolled I/H beam or column is replaced by a web plate and two flange plates welded together. Bolts, welds, cuts and assembly data follow the new plates.</p>
+          <ul class="meta-row">
+            <li>Version 1.0</li>
+            <li>Tekla 2017 or newer</li>
+            <li>Free, no activation</li>
+          </ul>
+          <div class="cta-row">
+            <a class="btn btn--primary" href="#tai-ve">⬇ Download Beam to Built-up (CC11)</a>
+            <a class="btn btn--ghost" href="#version-history">Version history</a>
+          </div>
+        </header>
+
+        <div class="callout">
+          <p><strong>Save the model before converting</strong></p>
+          <p>The tool deletes the old member and creates three plates. Try a few members and check them before converting many.</p>
+        </div>
+
+        <figure class="media">
+          <img src="img/beam-to-built-up-1-0.png" width="796" height="499" alt="Beam to Built-up window after converting a beam: 3 plates, bolts, welds, cuts and assembly" loading="lazy">
+          <figcaption>After converting, the window lists each plate, each moved item and the assembly.</figcaption>
+        </figure>
+
+        <h2 id="how-to-use">1. How to use it</h2>
+        <ol class="steps">
+          <li>Open <em>Applications &amp; components</em>, find <strong>iVidLab Beam to Built-up (CC11)</strong> in the <strong>iViDLab</strong> group and run it.</li>
+          <li>Select the beams or columns in the model (select the parts, not assemblies).</li>
+          <li>Click <strong>Preview</strong> to see which members can be converted. Nothing is changed.</li>
+          <li>Enter a web–flange weld size if you like (0 = automatic), click <strong>Convert selected</strong> and read the report.</li>
+        </ol>
+        <p>The tool window is in English.</p>
+
+        <h2 id="what-is-kept">2. What is kept and what changes</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Item</th><th>After converting</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Shape</strong></td><td>Replaced by 3 contour plates: a web and two flanges, sized from the old section. The web is the main part.</td></tr>
+              <tr><td><strong>Web–flange welds</strong></td><td>Two double-sided shop fillet welds are added. With size 0 it is taken from the web thickness (5–10 mm), or enter your own.</td></tr>
+              <tr><td><strong>Bolts</strong></td><td>Moved to the plate each bolt group goes through.</td></tr>
+              <tr><td><strong>Existing welds</strong></td><td>Moved to the plate the welded part touches; if it touches several plates, one weld is created on each.</td></tr>
+              <tr><td><strong>Cuts and fittings</strong></td><td>Copied to all three plates (a fitting becomes a cut plane).</td></tr>
+              <tr><td><strong>Assembly data</strong></td><td>Prefix, number, name, UDAs and members are kept; name, class, material, finish and UDAs of the old member go to the web.</td></tr>
+              <tr><td><strong>GUID</strong></td><td>The plates are new objects. Run Numbering afterwards; drawings made for the old member do not move over.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>If an item cannot be moved, or the volume of the three plates differs too much, the new plates are discarded and the old member is kept.</p>
+
+        <h2 id="limits">3. Limitations</h2>
+        <ul>
+          <li>Only straight members made with the beam/column command with an I or H section. U, T, box, angle and curved members are not supported.</li>
+          <li>Members that belong to or are input of a component (explode it first), have edge chamfers, reinforcement or surface treatment are skipped. The component check has not been tried with a real component: explode before converting.</li>
+          <li>Root fillets of rolled sections are not modelled, so the weight of a rolled section drops by about 5–6 %.</li>
+          <li>Tested on test models in Tekla 2017 SP4; the conversion itself (without the window) also in 2022 SP5. Not yet tested on real project models or on sloped or rotated members.</li>
+        </ul>
+
+        <h2 id="install">4. Installing</h2>
+        <ol class="steps">
+          <li>Download the <code>.tsep</code> package in the <a href="#tai-ve">Download</a> section below.</li>
+          <li>Double-click the <code>.tsep</code> file, tick your Tekla version and click <strong>Import</strong>. The package is installed the next time Tekla starts.</li>
+        </ol>
+
+        <h2 id="version-history">5. Version history</h2>
+        <div class="table-wrap">
+          <table class="version-history">
+            <thead><tr><th>Version</th><th>Date</th><th>Fixes and upgrades</th></tr></thead>
+            <tbody>
+              <tr><td><strong>1.0</strong></td><td>23 Dec 2026</td><td>First release: converts rolled I/H members into welded web and flange plates, keeping bolts, welds, cuts, UDAs and assembly.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <section aria-labelledby="tai-ve">
+        <h2 id="tai-ve"><span lang="vi" data-lang="vi">Tải về</span><span lang="en" data-lang="en">Download</span></h2>
+        <div data-peb-download="/tekla/component/downloads-beam-to-built-up.json"></div>
+
+        <div class="key-card">
+          <img class="key-card__qr" src="/tekla/peb-member/img/zalo-group-qr.png" width="516" height="516" alt="Mã QR nhóm Zalo người dùng iViDLab" loading="lazy">
+          <div class="key-card__body">
+            <p class="key-card__title"><span lang="vi" data-lang="vi">Nhóm Zalo người dùng iViDLab</span><span lang="en" data-lang="en">iViDLab user group on Zalo</span></p>
+            <p lang="vi" data-lang="vi">Quét mã QR hoặc bấm nút bên cạnh để vào nhóm: hỏi đáp khi sử dụng, báo lỗi và nhận thông báo bản cập nhật mới.</p>
+            <p lang="en" data-lang="en">Scan the QR code or use the button to join the group: usage questions, bug reports and new release announcements.</p>
+          </div>
+          <div class="key-card__actions">
+            <a class="btn btn--zalo" href="https://zalo.me/g/jqsxa7ptubdcqxf5inwz" target="_blank" rel="noopener"><span lang="vi" data-lang="vi">Vào nhóm Zalo</span><span lang="en" data-lang="en">Join the Zalo group</span></a>
+            <button type="button" class="btn btn--ghost" data-copy="https://zalo.me/g/jqsxa7ptubdcqxf5inwz"><span lang="vi" data-lang="vi">Chép link nhóm</span><span lang="en" data-lang="en">Copy group link</span></button>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-card__body">
+            <p class="key-card__title"><span lang="vi" data-lang="vi">Liên hệ iViDLab</span><span lang="en" data-lang="en">Contact iViDLab</span></p>
+            <p lang="vi" data-lang="vi">Theo dõi fanpage Facebook hoặc gửi email để được hỗ trợ và góp ý.</p>
+            <p lang="en" data-lang="en">Follow the Facebook page or send an email for support and feedback.</p>
+          </div>
+          <div class="key-card__actions">
+            <a class="btn btn--facebook" href="https://www.facebook.com/people/IVidLab/61594900149481/" target="_blank" rel="noopener"><span lang="vi" data-lang="vi">Fanpage Facebook</span><span lang="en" data-lang="en">Facebook page</span></a>
+            <a class="btn btn--ghost" href="mailto:ividlab.com@gmail.com">ividlab.com@gmail.com</a>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <section class="related" hidden>
+      <div class="related__head">
+        <h2><span lang="vi" data-lang="vi">Bài viết khác trong chuyên mục</span><span lang="en" data-lang="en">More in this category</span></h2>
+        <a class="related__all" href="/tekla-component/"><span lang="vi" data-lang="vi">Xem tất cả →</span><span lang="en" data-lang="en">View all →</span></a>
+      </div>
+      <div class="related-grid" data-peb-posts="/tekla/component/posts.json"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="/">iViD<span>Lab</span></a>
+    <p>© 2026 iViDLab. All rights reserved.</p>
+    <p><a href="/privacy/"><span lang="vi" data-lang="vi">Chính sách bảo mật</span><span lang="en" data-lang="en">Privacy policy</span></a></p>
+  </footer>
+
+</body>
+</html>

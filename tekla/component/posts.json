@@ -57,6 +57,25 @@
     "cover": "/tekla/component/img/splice-bracket/tekla-moi-noi.png"
   },
   {
+    "id": "beam-to-built-up",
+    "link": "/tekla/component/beam-to-built-up.html",
+    "product": "Beam to Built-up (CC11)",
+    "title": {
+      "vi": "Beam to Built-up (CC11) — Đổi thép hình I/H sang thép tổ hợp, giữ bu-lông, đường hàn và assembly",
+      "en": "Beam to Built-up (CC11) — Turn rolled I/H members into built-up plates, keeping bolts, welds and assembly data"
+    },
+    "description": {
+      "vi": "Chọn dầm, cột thép hình I/H, bấm Convert: thành bản bụng và 2 bản cánh có hàn, giữ bu-lông, đường hàn, vết cắt và thông tin assembly. Miễn phí, Tekla 2017 trở lên.",
+      "en": "Select rolled I/H beams or columns and click Convert: they become a welded web and two flange plates, keeping bolts, welds, cuts and assembly data. Free, Tekla 2017 or newer."
+    },
+    "tag": {
+      "vi": "Mới",
+      "en": "New"
+    },
+    "date": "2026-12-23",
+    "cover": "/tekla/component/img/beam-to-built-up-1-0.png"
+  },
+  {
     "id": "beam-to-contour-plate",
     "link": "/tekla/component/beam-to-contour-plate.html",
     "product": "Beam to Contour Plate",
