@@ -57,6 +57,25 @@
     "cover": "/tekla/component/img/splice-bracket/tekla-moi-noi.png"
   },
   {
+    "id": "drawing-numbering",
+    "link": "/tekla/component/drawing-numbering.html",
+    "product": "Drawing Numbering",
+    "title": {
+      "vi": "Drawing Numbering — Đánh số hàng loạt bản vẽ Tekla: xem trước, hoàn tác, cảnh báo trùng số",
+      "en": "Drawing Numbering — Number Tekla drawings in bulk, with preview, undo and duplicate check"
+    },
+    "description": {
+      "vi": "Chọn bản vẽ trong Drawing list, bấm Number drawings: ghi số theo tiền tố, số bắt đầu vào Name, Title hoặc UDA. Miễn phí, đã thử trên Tekla 2017.",
+      "en": "Select drawings in the Drawing list and click Number drawings: writes prefixed numbers to Name, Title or a UDA. Free, tested on Tekla 2017."
+    },
+    "tag": {
+      "vi": "Mới",
+      "en": "New"
+    },
+    "date": "2026-12-24",
+    "cover": "/tekla/component/img/drawing-numbering-1-0.png"
+  },
+  {
     "id": "beam-to-built-up",
     "link": "/tekla/component/beam-to-built-up.html",
     "product": "Beam to Built-up (CC11)",

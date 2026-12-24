@@ -19,7 +19,8 @@
     ['Bolt Quick Dim V2', C + 'bolt-quick-dim.json', NONE],
     ['Tube Round Connect', C + 'tube-round-connect.json', NONE],
     ['Beam to Contour Plate', C + 'beam-to-contour.json', NONE],
-    ['Beam to Built-up (CC11)', C + 'beam-to-built-up.json', NONE]
+    ['Beam to Built-up (CC11)', C + 'beam-to-built-up.json', NONE],
+    ['Drawing Numbering', C + 'drawing-numbering.json', NONE]
   ];
   var list = document.getElementById('latest-list');
   if (!list) return;
