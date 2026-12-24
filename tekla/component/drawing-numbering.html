@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <!-- Hộp miễn trừ trước khi tải file: giữ dòng này ở mọi trang công khai -->
+  <script src="/download-consent.js?v=7b300c8877" defer></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-en="Drawing Numbering — Number Tekla drawings in bulk, with preview, undo and duplicate check - iViDLab">Drawing Numbering — Đánh số hàng loạt bản vẽ Tekla: xem trước, hoàn tác, cảnh báo trùng số - iViDLab</title>
+  <meta name="description" content="Chọn bản vẽ trong Drawing list, bấm Number drawings: ghi số theo tiền tố, số bắt đầu vào Name, Title hoặc UDA. Miễn phí, đã thử trên Tekla 2017." />
+  <link rel="canonical" href="https://ividlab.com/tekla/component/drawing-numbering.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="iViDLab" />
+  <meta property="og:title" content="Drawing Numbering — Đánh số hàng loạt bản vẽ Tekla: xem trước, hoàn tác, cảnh báo trùng số" />
+  <meta property="og:description" content="Chọn bản vẽ trong Drawing list, bấm Number drawings: ghi số theo tiền tố, số bắt đầu vào Name, Title hoặc UDA. Miễn phí, đã thử trên Tekla 2017." />
+  <meta property="og:url" content="https://ividlab.com/tekla/component/drawing-numbering.html" />
+  <meta property="og:image" content="https://ividlab.com/tekla/component/img/drawing-numbering-1-0.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link href="/fonts/fonts.css?v=5462d837e4" rel="stylesheet">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      try {
+        root.setAttribute('data-theme', localStorage.getItem('ividlab-theme') || 'light');
+        // ?lang=en|vi (link trong thư MailBot): ghi nhớ như nút chuyển ngôn ngữ rồi bỏ khỏi URL.
+        var q = /[?&]lang=(en|vi)(?:&|$)/.exec(location.search);
+        if (q) {
+          if (q[1] === 'en') root.classList.add('lang-en');
+          var u = new URL(location.href); u.searchParams.delete('lang');
+          history.replaceState(history.state, '', u.pathname + u.search + u.hash);
+          localStorage.setItem('ividlab-lang', q[1]);
+        } else if (localStorage.getItem('ividlab-lang') === 'en') root.classList.add('lang-en');
+      } catch (e) {
+        root.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="/tekla/peb-member/assets/article.css?v=5e23a95ce4" />
+  <script src="/tekla/peb-member/assets/article.js?v=d0117792df" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Drawing Numbering — Đánh số hàng loạt bản vẽ Tekla: xem trước, hoàn tác, cảnh báo trùng số","url":"https://ividlab.com/tekla/component/drawing-numbering.html","description":"Chọn bản vẽ trong Drawing list, bấm Number drawings: ghi số theo tiền tố, số bắt đầu vào Name, Title hoặc UDA. Miễn phí, đã thử trên Tekla 2017.","image":"https://ividlab.com/tekla/component/img/drawing-numbering-1-0.png","inLanguage":"vi","datePublished":"2026-12-24","dateModified":"2026-12-24","author":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com"},"publisher":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com","logo":{"@type":"ImageObject","url":"https://ividlab.com/logo.svg"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"iViDLab","item":"https://ividlab.com/"},{"@type":"ListItem","position":2,"name":"Tekla App & Component","item":"https://ividlab.com/tekla-component/"},{"@type":"ListItem","position":3,"name":"Drawing Numbering — Đánh số hàng loạt bản vẽ Tekla: xem trước, hoàn tác, cảnh báo trùng số","item":"https://ividlab.com/tekla/component/drawing-numbering.html"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"iViDLab Drawing Numbering","applicationCategory":"DesignApplication","applicationSubCategory":"Tekla Structures extension","operatingSystem":"Windows","url":"https://ividlab.com/tekla/component/drawing-numbering.html","description":"Chọn bản vẽ trong Drawing list, bấm Number drawings: ghi số theo tiền tố, số bắt đầu vào Name, Title hoặc UDA. Miễn phí, đã thử trên Tekla 2017.","image":"https://ividlab.com/tekla/component/img/drawing-numbering-1-0.png","publisher":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com"}}</script>
+  <link rel="stylesheet" href="/noel.css?v=5fbbe88b4c">
+  <script src="/tet.js?v=0d038a7ea8"></script>
+  <link rel="stylesheet" href="/site-chrome.css?v=e3fa0e8ce1">
+  <script src="/site-chrome.js?v=4d24c1d878" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-brand" href="/">iViD<span class="brand-lab">Lab</span></a>
+      <nav class="site-nav" aria-label="Menu">
+        <a class="nav-link" href="/"><span lang="vi" data-lang="vi">// TRANG CHỦ</span><span lang="en" data-lang="en">// HOME</span></a>
+        <a class="nav-link" href="/tools/"><span lang="vi" data-lang="vi">// CÔNG CỤ</span><span lang="en" data-lang="en">// TOOLS</span></a>
+        <a class="nav-link" href="/guides/"><span lang="vi" data-lang="vi">// HƯỚNG DẪN &amp; CHIA SẺ</span><span lang="en" data-lang="en">// GUIDES &amp; TIPS</span></a>
+        <a class="nav-link" href="/tekla-component/" aria-current="page">// TEKLA APP &amp; COMPONENT</a>
+        <a class="nav-link" href="/about/"><span lang="vi" data-lang="vi">// GIỚI THIỆU</span><span lang="en" data-lang="en">// ABOUT</span></a>
+      </nav>
+      <div class="site-header__toggles">
+        <button id="theme-toggle" type="button" class="theme-switch" role="switch" aria-checked="false" aria-label="Chuyển giao diện Sáng / Tối" title="Chuyển giao diện Sáng / Tối">
+          <span class="theme-switch-thumb">☀️</span>
+        </button>
+        <button id="lang-toggle" type="button" class="toggle-btn" title="Chuyển ngôn ngữ / Switch language">🌐 VI</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">iViDLab</a><span aria-hidden="true">›</span><a href="/tekla-component/">Tekla App &amp; Component</a><span aria-hidden="true">›</span><span>Drawing Numbering</span>
+    </nav>
+
+    <article class="article">
+
+      <div lang="vi" data-lang="vi">
+        <header class="article-hero">
+          <div class="eyebrow">Tekla Component // Tekla Drawing</div>
+          <h1>Drawing Numbering — Đánh số hàng loạt bản vẽ Tekla: xem trước, hoàn tác, cảnh báo trùng số</h1>
+          <p class="lead">Chọn nhiều bản vẽ, đặt tiền tố và số bắt đầu, công cụ ghi số cho cả loạt. Xem trước khi ghi, hoàn tác được lần chạy cuối.</p>
+          <ul class="meta-row">
+            <li>Phiên bản 1.0</li>
+            <li>Tekla 2016 trở lên (đã thử 2017 SP4)</li>
+            <li>Miễn phí, không cần kích hoạt</li>
+          </ul>
+          <div class="cta-row">
+            <a class="btn btn--primary" href="#tai-ve">⬇ Tải Drawing Numbering</a>
+            <a class="btn btn--ghost" href="#lich-su">Lịch sử phiên bản</a>
+          </div>
+        </header>
+
+        <figure class="media">
+          <img src="img/drawing-numbering-1-0.png" width="520" height="480" alt="Hộp thoại Drawing Numbering: tiền tố, số bắt đầu, nơi ghi, thứ tự đánh số, kiểm trùng và xem trước" loading="lazy">
+          <figcaption>Hộp thoại Drawing Numbering.</figcaption>
+        </figure>
+
+        <h2 id="cach-dung">1. Cách dùng</h2>
+        <ol class="steps">
+          <li>Mở <em>Applications &amp; components</em>, chạy <strong>iVidLab Drawing Numbering</strong> trong nhóm <strong>iViDLab</strong>.</li>
+          <li>Mở <em>Drawing list</em> và chọn các bản vẽ cần đánh số.</li>
+          <li>Đặt Prefix, Start, Digits, Postfix, chọn nơi ghi và thứ tự.</li>
+          <li>Bấm <strong>Number drawings</strong>, kiểm bảng xem trước rồi bấm <strong>Apply</strong>.</li>
+        </ol>
+        <p>Giao diện công cụ bằng tiếng Anh.</p>
+
+        <h2 id="tuy-chon">2. Các tuỳ chọn</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Ô</th><th>Tác dụng</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Prefix / Start / Digits / Postfix</strong></td><td>Tiền tố, số bắt đầu, số chữ số, hậu tố. Dòng Preview cho xem ba số đầu.</td></tr>
+              <tr><td><strong>Write to</strong></td><td>Nơi ghi: Name, Title 1–3 hoặc UDA của bản vẽ.</td></tr>
+              <tr><td><strong>Numbered / Only prefix</strong></td><td>Đánh số, hoặc chỉ ghi nguyên tiền tố cho mọi bản vẽ đã chọn.</td></tr>
+              <tr><td><strong>Order by</strong></td><td>Thứ tự đánh số: theo thứ tự chọn, Name, Mark, Title 1, ngày tạo, hoặc loại rồi tới Mark.</td></tr>
+              <tr><td><strong>Check duplicates</strong></td><td>Báo số trùng với bản vẽ ngoài vùng chọn. Có trùng thì luôn mở bảng xem trước.</td></tr>
+              <tr><td><strong>Preview before writing</strong></td><td>Mở bảng Mark, giá trị cũ, giá trị mới trước khi ghi.</td></tr>
+              <tr><td><strong>Undo last run</strong></td><td>Trả lại giá trị cũ của lần đánh số gần nhất trong model đó.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="gioi-han">3. Giới hạn</h2>
+        <ul>
+          <li>Chỉ hoàn tác được lần chạy gần nhất. Bản vẽ đã đổi Mark sau khi đánh số thì không khôi phục được.</li>
+          <li>Nên chạy thử trên vài bản vẽ trước khi đánh số cả loạt.</li>
+          <li>Đã thử trên Tekla 2017 SP4; chưa thử các bản Tekla khác, chưa thử riêng bản vẽ assembly, single part, GA.</li>
+        </ul>
+
+        <h2 id="cai-dat">4. Cài đặt</h2>
+        <ol class="steps">
+          <li>Tải gói <code>.tsep</code> ở mục <a href="#tai-ve">Tải về</a> bên dưới.</li>
+          <li>Nhấp đúp file <code>.tsep</code>, tick phiên bản Tekla rồi bấm <strong>Import</strong>. Gói được cài khi Tekla khởi động lần tiếp theo.</li>
+        </ol>
+        <p>Phát triển từ mã nguồn mở Drawing Numbering Tool của Dawid Dyrcz (giấy phép MIT, kèm trong gói).</p>
+
+        <h2 id="lich-su">5. Lịch sử phiên bản</h2>
+        <div class="table-wrap">
+          <table class="version-history">
+            <thead><tr><th>Phiên bản</th><th>Ngày</th><th>Sửa lỗi, nâng cấp</th></tr></thead>
+            <tbody>
+              <tr><td><strong>1.0</strong></td><td>24/12/2026</td><td>Bản đầu tiên: đánh số hàng loạt, 6 kiểu sắp xếp, xem trước, hoàn tác, cảnh báo trùng số.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div lang="en" data-lang="en">
+        <header class="article-hero">
+          <div class="eyebrow">Tekla Component // Tekla Drawing</div>
+          <h1>Drawing Numbering — Number Tekla drawings in bulk, with preview, undo and duplicate check</h1>
+          <p class="lead">Select many drawings, set a prefix and a first number, and the tool numbers them all. Preview before writing and undo the last run.</p>
+          <ul class="meta-row">
+            <li>Version 1.0</li>
+            <li>Tekla 2016 or newer (tested on 2017 SP4)</li>
+            <li>Free, no activation</li>
+          </ul>
+          <div class="cta-row">
+            <a class="btn btn--primary" href="#tai-ve">⬇ Download Drawing Numbering</a>
+            <a class="btn btn--ghost" href="#version-history">Version history</a>
+          </div>
+        </header>
+
+        <figure class="media">
+          <img src="img/drawing-numbering-1-0.png" width="520" height="480" alt="Drawing Numbering dialog: prefix, first number, target field, order, duplicate check and preview" loading="lazy">
+          <figcaption>The Drawing Numbering dialog.</figcaption>
+        </figure>
+
+        <h2 id="how-to-use">1. How to use it</h2>
+        <ol class="steps">
+          <li>Open <em>Applications &amp; components</em> and run <strong>iVidLab Drawing Numbering</strong> in the <strong>iViDLab</strong> group.</li>
+          <li>Open the <em>Drawing list</em> and select the drawings to number.</li>
+          <li>Set Prefix, Start, Digits and Postfix, then choose the target field and order.</li>
+          <li>Click <strong>Number drawings</strong>, check the preview table and click <strong>Apply</strong>.</li>
+        </ol>
+        <p>The tool window is in English.</p>
+
+        <h2 id="options">2. Options</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Field</th><th>What it does</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Prefix / Start / Digits / Postfix</strong></td><td>Prefix, first number, number of digits and suffix. The Preview line shows the first three numbers.</td></tr>
+              <tr><td><strong>Write to</strong></td><td>Where to write: drawing Name, Title 1–3 or a drawing UDA.</td></tr>
+              <tr><td><strong>Numbered / Only prefix</strong></td><td>Number the drawings, or write only the prefix to every selected drawing.</td></tr>
+              <tr><td><strong>Order by</strong></td><td>Numbering order: selection order, Name, Mark, Title 1, creation date, or type then Mark.</td></tr>
+              <tr><td><strong>Check duplicates</strong></td><td>Flags numbers already used by drawings outside the selection. If there is a duplicate, the preview table always opens.</td></tr>
+              <tr><td><strong>Preview before writing</strong></td><td>Shows Mark, old value and new value before anything is written.</td></tr>
+              <tr><td><strong>Undo last run</strong></td><td>Restores the previous values of the most recent run in that model.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="limits">3. Limitations</h2>
+        <ul>
+          <li>Only the most recent run can be undone. A drawing whose Mark changed after numbering cannot be restored.</li>
+          <li>Try a few drawings before numbering a large set.</li>
+          <li>Tested on Tekla 2017 SP4; other Tekla versions and assembly, single part or GA drawings have not been tested separately.</li>
+        </ul>
+
+        <h2 id="install">4. Installing</h2>
+        <ol class="steps">
+          <li>Download the <code>.tsep</code> package in the <a href="#tai-ve">Download</a> section below.</li>
+          <li>Double-click the <code>.tsep</code> file, tick your Tekla version and click <strong>Import</strong>. The package is installed the next time Tekla starts.</li>
+        </ol>
+        <p>Based on the open-source Drawing Numbering Tool by Dawid Dyrcz (MIT license, included in the package).</p>
+
+        <h2 id="version-history">5. Version history</h2>
+        <div class="table-wrap">
+          <table class="version-history">
+            <thead><tr><th>Version</th><th>Date</th><th>Fixes and upgrades</th></tr></thead>
+            <tbody>
+              <tr><td><strong>1.0</strong></td><td>24 Dec 2026</td><td>First release: bulk numbering, 6 sort orders, preview, undo and duplicate check.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <section aria-labelledby="tai-ve">
+        <h2 id="tai-ve"><span lang="vi" data-lang="vi">Tải về</span><span lang="en" data-lang="en">Download</span></h2>
+        <div data-peb-download="/tekla/component/downloads-drawing-numbering.json"></div>
+
+        <div class="key-card">
+          <img class="key-card__qr" src="/tekla/peb-member/img/zalo-group-qr.png" width="516" height="516" alt="Mã QR nhóm Zalo người dùng iViDLab" loading="lazy">
+          <div class="key-card__body">
+            <p class="key-card__title"><span lang="vi" data-lang="vi">Nhóm Zalo người dùng iViDLab</span><span lang="en" data-lang="en">iViDLab user group on Zalo</span></p>
+            <p lang="vi" data-lang="vi">Quét mã QR hoặc bấm nút bên cạnh để vào nhóm: hỏi đáp khi sử dụng, báo lỗi và nhận thông báo bản cập nhật mới.</p>
+            <p lang="en" data-lang="en">Scan the QR code or use the button to join the group: usage questions, bug reports and new release announcements.</p>
+          </div>
+          <div class="key-card__actions">
+            <a class="btn btn--zalo" href="https://zalo.me/g/jqsxa7ptubdcqxf5inwz" target="_blank" rel="noopener"><span lang="vi" data-lang="vi">Vào nhóm Zalo</span><span lang="en" data-lang="en">Join the Zalo group</span></a>
+            <button type="button" class="btn btn--ghost" data-copy="https://zalo.me/g/jqsxa7ptubdcqxf5inwz"><span lang="vi" data-lang="vi">Chép link nhóm</span><span lang="en" data-lang="en">Copy group link</span></button>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-card__body">
+            <p class="key-card__title"><span lang="vi" data-lang="vi">Liên hệ iViDLab</span><span lang="en" data-lang="en">Contact iViDLab</span></p>
+            <p lang="vi" data-lang="vi">Theo dõi fanpage Facebook hoặc gửi email để được hỗ trợ và góp ý.</p>
+            <p lang="en" data-lang="en">Follow the Facebook page or send an email for support and feedback.</p>
+          </div>
+          <div class="key-card__actions">
+            <a class="btn btn--facebook" href="https://www.facebook.com/people/IVidLab/61594900149481/" target="_blank" rel="noopener"><span lang="vi" data-lang="vi">Fanpage Facebook</span><span lang="en" data-lang="en">Facebook page</span></a>
+            <a class="btn btn--ghost" href="mailto:ividlab.com@gmail.com">ividlab.com@gmail.com</a>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <section class="related" hidden>
+      <div class="related__head">
+        <h2><span lang="vi" data-lang="vi">Bài viết khác trong chuyên mục</span><span lang="en" data-lang="en">More in this category</span></h2>
+        <a class="related__all" href="/tekla-component/"><span lang="vi" data-lang="vi">Xem tất cả →</span><span lang="en" data-lang="en">View all →</span></a>
+      </div>
+      <div class="related-grid" data-peb-posts="/tekla/component/posts.json"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="/">iViD<span>Lab</span></a>
+    <p>© 2026 iViDLab. All rights reserved.</p>
+    <p><a href="/privacy/"><span lang="vi" data-lang="vi">Chính sách bảo mật</span><span lang="en" data-lang="en">Privacy policy</span></a></p>
+  </footer>
+
+</body>
+</html>

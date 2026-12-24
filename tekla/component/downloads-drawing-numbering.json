@@ -1,0 +1,95 @@
+{
+  "version": "1.0",
+  "released": "2026-12-24",
+  "guide": "/tekla/component/drawing-numbering.html",
+  "baseUrl": "/fordownload/tekla-component/",
+  "title": {
+    "vi": "Tải iViDLab Drawing Numbering",
+    "en": "Download iViDLab Drawing Numbering"
+  },
+  "packages": {
+    "drawing": {
+      "file": "iVidLab.DrawingNumbering_1.0P.tsep",
+      "size": "100 KB",
+      "bytes": 102855,
+      "range": "2016+"
+    }
+  },
+  "tekla": [
+    {
+      "value": "2026",
+      "label": "Tekla Structures 2026",
+      "package": "drawing"
+    },
+    {
+      "value": "2025",
+      "label": "Tekla Structures 2025",
+      "package": "drawing"
+    },
+    {
+      "value": "2024",
+      "label": "Tekla Structures 2024",
+      "package": "drawing"
+    },
+    {
+      "value": "2023",
+      "label": "Tekla Structures 2023",
+      "package": "drawing"
+    },
+    {
+      "value": "2022",
+      "label": "Tekla Structures 2022",
+      "package": "drawing"
+    },
+    {
+      "value": "2021",
+      "label": "Tekla Structures 2021",
+      "package": "drawing"
+    },
+    {
+      "value": "2020",
+      "label": "Tekla Structures 2020",
+      "package": "drawing"
+    },
+    {
+      "value": "2019",
+      "label": "Tekla Structures 2019 / 2019i",
+      "package": "drawing"
+    },
+    {
+      "value": "2018",
+      "label": "Tekla Structures 2018 / 2018i",
+      "package": "drawing"
+    },
+    {
+      "value": "2017",
+      "label": "Tekla Structures 2017 / 2017i",
+      "package": "drawing"
+    },
+    {
+      "value": "2016",
+      "label": "Tekla Structures 2016 / 2016i",
+      "package": "drawing"
+    },
+    {
+      "value": "2027+",
+      "label": {
+        "vi": "Tekla Structures 2027 trở lên",
+        "en": "Tekla Structures 2027 or newer"
+      },
+      "package": "drawing"
+    }
+  ],
+  "notes": {
+    "vi": [
+      "Đánh số hàng loạt bản vẽ đang chọn, có xem trước và hoàn tác.",
+      "Miễn phí, không cần kích hoạt.",
+      "Đã thử trên Tekla 2017 SP4."
+    ],
+    "en": [
+      "Numbers the selected drawings in bulk, with preview and undo.",
+      "Free, no activation needed.",
+      "Tested on Tekla 2017 SP4."
+    ]
+  }
+}
