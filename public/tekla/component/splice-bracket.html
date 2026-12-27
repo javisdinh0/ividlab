@@ -94,7 +94,7 @@
           <div class="eyebrow">Tekla Component // Mối nối dầm qua đoạn chờ</div>
           <h1>iVidLab Splice Bracket (CC10) — Nối dầm qua đoạn chờ bằng bản ốp cánh, ốp bụng và bu-lông</h1>
           <p class="lead">Một đoạn dầm chờ (bracket) hàn xưởng vào cột hoặc dầm chính, nối với dầm bằng bản ốp cánh ngoài và trong, hai bản ốp bụng, tấm đệm và bu-lông. Chọn cấu kiện chính và 1 đến 4 dầm là có cả mối nối.</p>
-          <ul class="meta-row"><li>Phiên bản 1.15P</li><li>Tekla 2016 trở lên</li><li>Dùng thử 15 ngày</li></ul>
+          <ul class="meta-row"><li>Phiên bản 1.16P</li><li>Tekla 2016 trở lên</li><li>Dùng thử 15 ngày</li></ul>
           <div class="cta-row"><a class="btn btn--primary" href="#tai-ve">⬇ Tải Splice Bracket (CC10)</a><a class="btn btn--ghost" href="#lich-su">Lịch sử phiên bản</a></div>
         </header>
 
@@ -136,7 +136,7 @@
               <tr><td><strong>Dầm vào bụng cột</strong></td><td>Cánh đoạn chờ nằm giữa hai cánh cột, vát hoặc cắt bậc theo tab Column web; gân phía sau bụng cột.</td></tr>
               <tr><td><strong>Dầm phụ vào dầm chính</strong></td><td>Đoạn chờ tựa bụng dầm chính, khoét theo cánh; có gân dầm chính. Dầm chính cao hơn thì thêm tấm gusset.</td></tr>
               <tr><td><strong>Đỉnh cột</strong></td><td>Dầm bằng hoặc cao hơn đỉnh cột: cánh trên đoạn chờ làm bản đậy đỉnh cột; cột thấp hơn được kéo dài (Fit part end) lên tới cánh trên.</td></tr>
-              <tr><td><strong>2 đến 4 dầm</strong></td><td>Mỗi dầm một mối nối; khi nút ở đỉnh cột thì cánh trên gộp thành một tấm (giữa thân cột thì cột giữ nguyên); mỗi nút đặt chiều dài đoạn chờ riêng, có chữ Joint 1…4 trên model.</td></tr>
+              <tr><td><strong>2 đến 4 dầm</strong></td><td>Mỗi dầm một mối nối; khi nút ở đỉnh cột thì cánh trên gộp thành một tấm (giữa thân cột thì cột giữ nguyên); mỗi mối nối chỉnh riêng được: ở góc dưới phải các tab Plates, Web bolts, Flange bolts, Bracket, Column web chọn <strong>Joint 2, 3 hoặc 4</strong> rồi nhập ô cần khác, ô để trống theo Joint 1 (chiều dài đoạn chờ ở tab Picture). Tấm đỉnh cột vẫn dùng chung cho cả nút. Trên model có chữ Joint 1…4.</td></tr>
             </tbody>
           </table>
         </div>
@@ -167,15 +167,10 @@
 
         <ul>
           <li>Profile phải là I/H đối xứng, cao và rộng lệch dầm tối đa 3 mm.</li>
-          <li>Dầm PEB Member (tổ hợp hoặc vát) luôn dựng tấm tổ hợp; hộp thoại khoá hai ô khi liên kết đang chọn không có dầm thép hình.</li>
+          <li>Dầm PEB Member (tổ hợp hoặc vát) luôn dựng tấm tổ hợp; hai ô Bracket type và Rolled profile không có tác dụng với dầm này.</li>
           <li>Nút nhiều dầm xét từng dầm: dầm thép hình ra đoạn chờ thép hình, dầm PEB ra tấm tổ hợp.</li>
           <li>Cột thấp hơn mặt trên dầm (dầm đè đầu cột) thì không dựng được, hãy dùng tấm tổ hợp.</li>
         </ul>
-
-        <figure class="media">
-          <img src="img/splice-bracket/khoa-bracket-type.png" width="351" height="152" alt="Hai ô Bracket type và Rolled profile bị khoá và mở" loading="lazy">
-          <figcaption>Trên: dầm PEB Member, hai ô bị khoá. Dưới: dầm thép hình, chọn được.</figcaption>
-        </figure>
 
         <h2 id="tu-dong">4. Phần tự động</h2>
         <ul>
@@ -429,6 +424,7 @@
           <table class="version-history">
             <thead><tr><th>Phiên bản</th><th>Ngày</th><th>Sửa lỗi, nâng cấp</th></tr></thead>
             <tbody>
+              <tr><td><strong>1.16P</strong></td><td>27/12/2026</td><td><strong>Sửa lỗi Tekla bị treo</strong> sau khi bấm Modify khi hộp thoại đang mở, và hộp thoại nháy liên tục (nên cập nhật ngay nếu dùng bản 1.09P đến 1.15P). Thêm ô chọn <strong>Joint 1-4</strong> để chỉnh riêng từng mối nối. Ô Bracket type không còn tự khoá.</td></tr>
               <tr><td><strong>1.15P</strong></td><td>27/12/2026</td><td>Đỉnh cột có dầm dốc: bản đỉnh ở hai bên cột nay <strong>liền một tấm</strong>, gân cột không còn chồng vào bản đỉnh. Cột thấp hơn nút với dầm dốc không còn thiếu gân hoặc va chạm. Cột PEB Member đặt điểm theo Position option 2 và 4 nay dựng được. Lưu ý: Position option 3 của PEB Member chưa dùng được với liên kết này; nút ngang đỉnh cột với dầm dốc chưa tạo được gân trên.</td></tr>
               <tr><td><strong>1.10P</strong></td><td>26/12/2026</td><td>Sửa một trường hợp tấm đỉnh cột bị cụt khi mép cánh đoạn chờ lệch mép cột rất ít. Chọn ngược dầm và cột nay báo lỗi thay vì dựng mối nối hỏng.</td></tr>
               <tr><td><strong>1.09P</strong></td><td>19/12/2026</td><td>Đoạn chờ thép hình nay <strong>chỉ dùng cho dầm thép hình</strong> (một thanh I/H): dầm PEB Member luôn dựng tấm tổ hợp. Hộp thoại khoá ô Bracket type và Rolled profile khi liên kết đang chọn không có dầm thép hình (ở 1.08P, chọn Rolled section cho dầm PEB thì báo lỗi, hoặc dựng thép hình nếu đã gõ profile).</td></tr>
@@ -448,7 +444,7 @@
           <div class="eyebrow">Tekla Component // Bracket splice</div>
           <h1>iVidLab Splice Bracket (CC10) – Shop-welded bracket with a bolted flange and web cover plate splice</h1>
           <p class="lead">A shop-welded bracket stub on a column or main beam, spliced to the beam with outer and inner flange plates, two web plates, filler plates and bolts. Pick the main member and 1 to 4 beams to get the whole joint.</p>
-          <ul class="meta-row"><li>Version 1.15P</li><li>Tekla 2016 or newer</li><li>15-day trial</li></ul>
+          <ul class="meta-row"><li>Version 1.16P</li><li>Tekla 2016 or newer</li><li>15-day trial</li></ul>
           <div class="cta-row"><a class="btn btn--primary" href="#tai-ve">⬇ Download Splice Bracket (CC10)</a><a class="btn btn--ghost" href="#version-history">Version history</a></div>
         </header>
 
@@ -490,7 +486,7 @@
               <tr><td><strong>Beam to column web</strong></td><td>Bracket flanges between the column flanges, chamfered or notched per the Column web tab; stiffeners behind the web.</td></tr>
               <tr><td><strong>Secondary to main beam</strong></td><td>Bracket against the main web, coped around its flanges, with a main beam stiffener; a gusset if the main beam is deeper.</td></tr>
               <tr><td><strong>Column top</strong></td><td>Beam level with or above the top: the bracket top flange becomes the cap plate; a shorter column is extended (Fit part end) up to it.</td></tr>
-              <tr><td><strong>2 to 4 beams</strong></td><td>One splice per beam; at a column top the top flanges merge into one plate (at mid-column the column is kept whole); a bracket length per joint and Joint 1…4 labels in the model.</td></tr>
+              <tr><td><strong>2 to 4 beams</strong></td><td>One splice per beam; at a column top the top flanges merge into one plate (at mid-column the column is kept whole); each splice can be set separately: pick <strong>Joint 2, 3 or 4</strong> at the bottom right of the Plates, Web bolts, Flange bolts, Bracket and Column web tabs and fill only what differs; blank follows Joint 1 (bracket length is on the Picture tab). The column cap plate stays shared by the node. Joint 1…4 labels are shown in the model.</td></tr>
             </tbody>
           </table>
         </div>
@@ -521,15 +517,10 @@
 
         <ul>
           <li>The profile must be a symmetric I/H whose depth and width differ from the beam by 3 mm at most.</li>
-          <li>PEB Member beams (built-up or tapered) always get welded plates; the dialog locks both boxes when the selected connection has no rolled beam.</li>
+          <li>PEB Member beams (built-up or tapered) always get welded plates; the Bracket type and Rolled profile boxes have no effect on them.</li>
           <li>At a node with several beams each one is judged on its own: rolled beams get a rolled bracket, PEB beams welded plates.</li>
           <li>A column lower than the beam top (beam over the column end) cannot be built this way; use welded plates.</li>
         </ul>
-
-        <figure class="media">
-          <img src="img/splice-bracket/khoa-bracket-type.png" width="351" height="152" alt="Bracket type and Rolled profile, locked and enabled" loading="lazy">
-          <figcaption>Top: PEB Member beam, both boxes locked. Bottom: rolled beam, selectable.</figcaption>
-        </figure>
 
         <h2 id="automatic">4. What is automatic</h2>
         <ul>
@@ -783,6 +774,7 @@
           <table class="version-history">
             <thead><tr><th>Version</th><th>Date</th><th>Fixes and improvements</th></tr></thead>
             <tbody>
+              <tr><td><strong>1.16P</strong></td><td>Dec 27, 2026</td><td><strong>Fixes Tekla hanging</strong> after Modify with the dialog open, and the dialog flickering (update if you use 1.09P to 1.15P). Adds a <strong>Joint 1-4</strong> selector to set each splice separately. The Bracket type box is no longer locked automatically.</td></tr>
               <tr><td><strong>1.15P</strong></td><td>Dec 27, 2026</td><td>Column top with sloped beams: the cap plate on both sides of the column is now <strong>one plate</strong>, and column stiffeners no longer overlap it. A column ending below the node under a sloped beam no longer loses stiffeners or clashes. PEB Member columns placed with Position option 2 or 4 now build. Note: PEB Member Position option 3 cannot be used with this connection yet; with sloped beams at a node level with the column top, no upper stiffener is created.</td></tr>
               <tr><td><strong>1.10P</strong></td><td>Dec 26, 2026</td><td>Fixes one case of a truncated column cap plate when the bracket flange edge is very slightly off the column edge. Picking beam and column in the wrong order now raises an error instead of building a broken splice.</td></tr>
               <tr><td><strong>1.09P</strong></td><td>Dec 19, 2026</td><td>The rolled bracket now applies to <strong>rolled beams only</strong> (one I/H member): PEB Member beams always get welded plates. The dialog locks Bracket type and Rolled profile when the selected connection has no rolled beam (in 1.08P, Rolled section on a PEB beam raised an error, or built a rolled bracket if a profile had been typed).</td></tr>

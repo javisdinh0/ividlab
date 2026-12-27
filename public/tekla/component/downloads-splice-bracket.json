@@ -1,5 +1,5 @@
 {
-  "version": "1.15P",
+  "version": "1.16P",
   "released": "2026-12-27",
   "guide": "/tekla/component/splice-bracket.html",
   "baseUrl": "/fordownload/tekla-component/",
@@ -9,9 +9,9 @@
   },
   "packages": {
     "splice": {
-      "file": "iVidLab.SpliceBracket_1.15P.tsep",
-      "size": "218 KB",
-      "bytes": 223301,
+      "file": "iVidLab.SpliceBracket_1.16P.tsep",
+      "size": "233 KB",
+      "bytes": 239005,
       "range": "2016+"
     }
   },
@@ -82,6 +82,7 @@
   ],
   "notes": {
     "vi": [
+      "1.16P: sửa Tekla bị treo sau Modify và hộp thoại nháy; thêm chỉnh riêng từng mối nối Joint 1-4.",
       "1.15P: bản đỉnh hai bên cột liền một tấm khi dầm dốc; sửa thiếu gân, va chạm khi cột thấp hơn nút; nhận cột PEB Position option 2 và 4.",
       "1.09P: đoạn chờ thép hình chỉ dùng cho dầm thép hình; dầm PEB Member luôn là tấm tổ hợp.",
       "1.08P: thêm đoạn chờ bằng thép hình; sửa cánh đoạn chờ phía bụng cột bị hở ở nút nhiều dầm.",
@@ -89,6 +90,7 @@
       "Dùng thử 15 ngày. Yêu cầu Tekla 2016 trở lên (mới chạy thử trên Tekla 2017)."
     ],
     "en": [
+      "1.16P: fixes Tekla hanging after Modify and the dialog flickering; adds per-joint settings (Joint 1-4).",
       "1.15P: one cap plate across the column under sloped beams; fixes missing stiffeners and clashes when the column ends below the node; handles PEB columns with Position option 2 and 4.",
       "1.09P: the rolled bracket applies to rolled beams only; PEB Member beams always get welded plates.",
       "1.08P: adds a rolled section bracket; fixes a short web-side bracket flange at multi-beam nodes.",
