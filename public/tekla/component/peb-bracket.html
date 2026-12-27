@@ -37,7 +37,7 @@
   </script>
   <link rel="stylesheet" href="/tekla/peb-member/assets/article.css" />
   <script src="/tekla/peb-member/assets/article.js" defer></script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"iVidLab PEB Bracket (CC3) — Nối dầm PEB vào cột bằng đoạn dầm chờ và hai bản mã bu-lông","url":"https://ividlab.com/tekla/component/peb-bracket.html","description":"PEB Bracket (CC3): nối dầm PEB vào cột PEB hoặc dầm vào dầm bằng đoạn dầm chờ hàn xưởng và hai bản mã bu-lông trong Tekla Structures. Tekla 2016 trở lên.","image":"https://ividlab.com/tekla/component/img/peb-bracket-icon.png","inLanguage":"vi","datePublished":"2026-11-15","dateModified":"2026-12-19","author":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com"},"publisher":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com","logo":{"@type":"ImageObject","url":"https://ividlab.com/logo.svg"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"iVidLab PEB Bracket (CC3) — Nối dầm PEB vào cột bằng đoạn dầm chờ và hai bản mã bu-lông","url":"https://ividlab.com/tekla/component/peb-bracket.html","description":"PEB Bracket (CC3): nối dầm PEB vào cột PEB hoặc dầm vào dầm bằng đoạn dầm chờ hàn xưởng và hai bản mã bu-lông trong Tekla Structures. Tekla 2016 trở lên.","image":"https://ividlab.com/tekla/component/img/peb-bracket-icon.png","inLanguage":"vi","datePublished":"2026-11-15","dateModified":"2026-12-27","author":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com"},"publisher":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com","logo":{"@type":"ImageObject","url":"https://ividlab.com/logo.svg"}}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"iViDLab","item":"https://ividlab.com/"},{"@type":"ListItem","position":2,"name":"Tekla App & Component","item":"https://ividlab.com/tekla-component/"},{"@type":"ListItem","position":3,"name":"iVidLab PEB Bracket (CC3) — Nối dầm PEB vào cột bằng đoạn dầm chờ và hai bản mã bu-lông","item":"https://ividlab.com/tekla/component/peb-bracket.html"}]}</script>
   <style>
     .opt-head { margin: 26px 0 0; }
@@ -94,7 +94,7 @@
           <div class="eyebrow">Tekla Component // Liên kết dầm PEB vào cột</div>
           <h1>iVidLab PEB Bracket (CC3) — Nối dầm PEB vào cột bằng đoạn dầm chờ và hai bản mã bu-lông</h1>
           <p class="lead">Nối dầm PEB vào cột PEB (hoặc dầm vào dầm) bằng một đoạn dầm chờ (bracket) hàn xưởng tại cột, rồi bắt bu-lông hai bản mã giữa bracket và dầm. Bản mã, bu-lông và gân dùng cùng bộ tuỳ chọn như PEB Splice.</p>
-          <ul class="meta-row"><li>Phiên bản 1.79P</li><li>Tekla 2016 trở lên</li></ul>
+          <ul class="meta-row"><li>Phiên bản 1.80P</li><li>Tekla 2016 trở lên</li></ul>
           <div class="cta-row"><a class="btn btn--primary" href="#tai-ve">⬇ Tải PEB Bracket (CC3)</a><a class="btn btn--ghost" href="#lich-su">Lịch sử phiên bản</a></div>
         </header>
 
@@ -116,7 +116,7 @@
         <h2 id="cach-dung">1. Cách dùng</h2>
         <ol class="steps">
           <li>Mở component <strong>PEB Bracket (CC3)</strong> (gõ CC3 để tìm) trong bảng Applications &amp; components.</li>
-          <li>Chọn <strong>cột</strong> trước, rồi chọn <strong>dầm</strong> (chọn tới 4 dầm cho nút đỉnh cột). Cột và dầm là <strong>PEB Member</strong> hoặc thanh thẳng tiết diện <strong>I / H đối xứng, không đổi</strong> (thép cán hoặc <code>HI…</code>).</li>
+          <li>Chọn <strong>cột</strong> trước, rồi chọn <strong>dầm</strong> (chọn tới 4 dầm cho nút đỉnh cột). Cột và dầm là <strong>PEB Member</strong> (từ 1.80P nhận thêm <strong>CPE Member</strong>, <strong>CPE Mid Column</strong>, <strong>CPE Curved Rafter</strong>) hoặc thanh thẳng tiết diện <strong>I / H đối xứng, không đổi</strong> (thép cán hoặc <code>HI…</code>).</li>
           <li>Chỉnh tuỳ chọn trong hộp thoại rồi bấm OK, Apply hoặc Modify.</li>
         </ol>
 
@@ -172,7 +172,7 @@
           <img src="img/peb-bracket-cot-thap.webp" width="900" height="506" alt="Cột thấp hơn dầm" loading="lazy">
         </figure>
         <h3>Nút đỉnh cột 2 dầm</h3>
-        <p>Mỗi nút cấu hình riêng ở tab Joint; cánh trên hợp thành một bản mã chung khi đỉnh cột bằng hoặc thấp hơn mặt trên dầm. <strong>Cột cao hơn dầm quá 1 mm</strong> thì mỗi dầm giữ cánh trên riêng, cột có gân và không bị cắt (từ 1.78P).</p>
+        <p>Mỗi dầm một Joint, chỉnh riêng ở tab Joint (<a href="#tab-joints">chọn Joint 1–4</a>); cánh trên hợp thành một bản mã chung khi đỉnh cột bằng hoặc thấp hơn mặt trên dầm. <strong>Cột cao hơn dầm quá 1 mm</strong> thì mỗi dầm giữ cánh trên riêng, cột có gân và không bị cắt (từ 1.78P).</p>
         <figure class="media">
           <img src="img/peb-bracket-dinh-2.webp" width="900" height="506" alt="Nút đỉnh cột 2 dầm" loading="lazy">
         </figure>
@@ -193,8 +193,9 @@
           <li><strong>Hình dạng cánh bracket</strong> khi dầm vào bụng cột: vát, cắt bậc, cắt chéo; góc lõm No / Line / Cope / Arc; vát hai góc bụng.</li>
           <li><strong>Bracket bằng thép hình</strong> (từ 1.79P) khi dầm nối là thép hình; mặc định vẫn tổ hợp từ tấm. <a href="#bracket-thep-hinh">Cách dùng →</a></li>
           <li><strong>Gân phía gối</strong> chọn tam giác hoặc chữ nhật có hai chamfer; gân phía dầm luôn tam giác.</li>
-          <li><strong>Gân cột:</strong> bật tắt từng gân trên dưới và chamfer ngay trên hình tab Picture; dày, Pos No, vật liệu, tên, class ở tab Parts; Offset gân cho cả gân cột và gân dầm chính.</li>
+          <li><strong>Gân cột:</strong> bật tắt từng gân trên dưới và chamfer ngay trên hình tab Picture; dày, Pos No, vật liệu, tên, class ở tab Joint; Offset gân cho cả gân cột và gân dầm chính.</li>
           <li><strong>Chi tiết bracket tách riêng:</strong> cánh trên, cánh dưới, bụng, mỗi cái có chiều dày, Pos No, Material, Name, Class. Để 0 là theo dầm.</li>
+          <li><strong>Chỉnh riêng từng Joint</strong> ở nút nhiều dầm: chọn Joint 1–4 ngay đầu tab Joint (từ 1.80P). <a href="#tab-joints">Cách dùng →</a></li>
           <li><strong>Nhãn JOINT 1/2/3/4</strong> trên model: chữ đậm nền trắng, chữ nhẹ hoặc tắt.</li>
           <li>Tự tick ô lọc khi bạn sửa giá trị; nút <strong>Get</strong> lấy giá trị từ liên kết khác; <strong>Save / Load</strong> bộ thuộc tính.</li>
         </ul>
@@ -207,7 +208,7 @@
         <div class="table-wrap"><table><thead><tr><th>Ô</th><th>Mặc định</th><th>Ý nghĩa</th></tr></thead><tbody>
         <tr><td><span class="dlg-num">1</span> <strong>Joint 1</strong><br><code>BracketLen</code></td><td>216</td><td>Chiều dài bracket, tính từ mặt cột tới mặt nối bu-lông. Khi dầm dốc làm bản mã hoặc bu-lông chạm cột, component tự kéo dài và cảnh báo.</td></tr>
         <tr><td><span class="dlg-num">2</span> <strong>Joint 2 · Joint 3 · Joint 4</strong><br><code>BracketLenJ2</code>, <code>BracketLenJ3</code>, <code>BracketLenJ4</code></td><td>0</td><td>Chiều dài bracket của dầm thứ 2, 3, 4 ở nút đỉnh cột. 0 = lấy theo Joint 1.</td></tr>
-        <tr><td><span class="dlg-num">3</span> <strong>Joint labels</strong><br><code>JointLabels</code></td><td>Bold (white)</td><td>Nhãn JOINT 1–4 vẽ trên model ở nút đỉnh cột có từ 2 dầm, để biết dầm nào dùng tab nào.</td></tr>
+        <tr><td><span class="dlg-num">3</span> <strong>Joint labels</strong><br><code>JointLabels</code></td><td>Bold (white)</td><td>Nhãn JOINT 1–4 vẽ trên model ở nút đỉnh cột có từ 2 dầm, để biết dầm nào là Joint mấy.</td></tr>
         <tr><td><span class="dlg-num">4</span> <strong>Top extension</strong><br><code>EndPlOutProjFlg</code></td><td>100</td><td>Phần bản mã nhô lên trên mặt ngoài cánh trên.</td></tr>
         <tr><td><span class="dlg-num">5</span> <strong>Bottom extension</strong><br><code>EndPlInProjFlg</code></td><td>100</td><td>Phần bản mã nhô xuống dưới mặt ngoài cánh dưới.</td></tr>
         <tr><td><span class="dlg-num">6</span> <strong>Erection gap</strong><br><code>ErectionGap</code></td><td>0</td><td>Khe hở giữa hai bản mã.</td></tr>
@@ -222,8 +223,18 @@
         <div class="feature"><img src="img/peb-bracket/opt_ColStif_2.png" width="280" height="152" alt="Top only" loading="lazy"><p><strong>Top only</strong></p><p>Chỉ gân ở cao độ cánh trên.</p></div>
         <div class="feature"><img src="img/peb-bracket/opt_ColStif_3.png" width="280" height="152" alt="Bottom only" loading="lazy"><p><strong>Bottom only</strong></p><p>Chỉ gân ở cao độ cánh dưới.</p></div>
         </div>
-        <h3 id="tab-bolts">Tab Joint 1 — Bu-lông</h3>
-        <figure class="media"><img src="img/peb-bracket/dlg-bolts.png" width="655" height="380" alt="Tab Joint 1 — Bu-lông" loading="lazy"><figcaption>Tab Joint 1 — Bu-lông — PEB Bracket (CC3)</figcaption></figure>
+        <h3 id="tab-joints">Tab Joint — Chọn Joint 1–4 (từ 1.80P)</h3>
+        <figure class="media"><img src="img/peb-bracket/dlg-joints.png" width="720" height="53" alt="Ô chọn Joint và các nút Get from Joint" loading="lazy"><figcaption>Đầu tab Joint: đang chọn Joint 4 của nút 4 dầm — PEB Bracket (CC3)</figcaption></figure>
+        <p>Nút đỉnh cột có nhiều dầm thì mỗi dầm là một Joint. Chọn số Joint ở đầu tab, mọi ô bên dưới là thông số của Joint đó. Ô chọn này thay cho ba tab Joint 2, 3, 4 của bản trước; thông số của liên kết đã dựng giữ nguyên.</p>
+        <ul>
+          <li>Đặt liên kết trước, rồi mở hộp thoại của liên kết đó: ô chọn có đủ số Joint theo số dầm. Liên kết một dầm thì ô khoá ở 1.</li>
+          <li>Joint 2–4 chưa sửa gì thì lấy theo Joint 1. Sửa một ô rồi bấm <strong>Modify</strong> thì Joint đó có bộ số riêng; sau này đổi Joint 1 không đổi theo.</li>
+          <li>Ô không tick: Modify giữ nguyên số cũ của liên kết. Ô số có tick mà để 0 hoặc trống: lấy theo Joint 1.</li>
+          <li><strong>Get from Joint 1</strong>: Joint đang chọn lấy lại hết theo Joint 1. <strong>Get from Joint 2</strong> (3): chép số của Joint đó. Bấm xong cần <strong>Modify</strong>.</li>
+          <li>Chiều dài bracket của từng Joint nằm ở tab Picture. Gân (tab Stiffeners), đường hàn (tab Welds) và Bracket type dùng chung cho mọi Joint.</li>
+        </ul>
+        <h3 id="tab-bolts">Tab Joint — Bu-lông</h3>
+        <figure class="media"><img src="img/peb-bracket/dlg-bolts.png" width="655" height="380" alt="Tab Joint — Bu-lông" loading="lazy"><figcaption>Tab Joint — Bu-lông — PEB Bracket (CC3)</figcaption></figure>
         <p>Phần trên bên trái của tab Joint: bu-lông nối hai bản mã. Hàng bu-lông tính từ cánh dầm.</p>
         <div class="table-wrap"><table><thead><tr><th>Ô</th><th>Mặc định</th><th>Ý nghĩa</th></tr></thead><tbody>
         <tr><td><span class="dlg-num">1</span> <strong>Bolt diameter</strong><br><code>BoltDiameter</code></td><td>20</td><td>Đường kính bu-lông (lấy từ danh mục bu-lông của Tekla).</td></tr>
@@ -251,8 +262,8 @@
         <div class="feature"><img src="img/peb-bracket/opt_BoltFlip_1.png" width="200" height="152" alt="Normal" loading="lazy"><p><strong>Normal</strong></p><p>Chiều thường.</p></div>
         <div class="feature"><img src="img/peb-bracket/opt_BoltFlip_2.png" width="200" height="152" alt="Flipped" loading="lazy"><p><strong>Flipped</strong></p><p>Lật chiều bu-lông; vị trí lỗ giữ nguyên.</p></div>
         </div>
-        <h3 id="tab-parts">Tab Joint 1 — Bản mã và chi tiết</h3>
-        <figure class="media"><img src="img/peb-bracket/dlg-parts.png" width="720" height="370" alt="Tab Joint 1 — Bản mã và chi tiết" loading="lazy"><figcaption>Tab Joint 1 — Bản mã và chi tiết — PEB Bracket (CC3)</figcaption></figure>
+        <h3 id="tab-parts">Tab Joint — Bản mã và chi tiết</h3>
+        <figure class="media"><img src="img/peb-bracket/dlg-parts.png" width="720" height="370" alt="Tab Joint — Bản mã và chi tiết" loading="lazy"><figcaption>Tab Joint — Bản mã và chi tiết — PEB Bracket (CC3)</figcaption></figure>
         <p>Phần dưới bên trái: thuộc tính bản mã, tiền tố profile tấm, và bốn loại chi tiết của bracket và gân cột. Hai bản mã luôn giống nhau.</p>
         <div class="table-wrap"><table><thead><tr><th>Ô</th><th>Mặc định</th><th>Ý nghĩa</th></tr></thead><tbody>
         <tr><td><span class="dlg-num">1</span> <strong>End plate · Width</strong><br><code>EndPlWidth</code></td><td>trống</td><td>Bề rộng bản mã. Trống = theo cánh rộng nhất của dầm.</td></tr>
@@ -264,8 +275,8 @@
         <tr><td><span class="dlg-num">7</span> <strong>Web</strong><br><code>BracketTw</code>, <code>BracketWPrefix</code>, <code>BracketWStNo</code>, <code>BracketWMat</code>, <code>BracketWName</code>, <code>BracketWClass</code></td><td>0 · S / 1, SS400, BRACKET, 4</td><td>Bụng bracket. Thickness 0 = bằng bụng dầm.</td></tr>
         <tr><td><span class="dlg-num">8</span> <strong>Column stiffener</strong><br><code>ColStifThk</code>, <code>ColStifPrefix</code>, <code>ColStifStNo</code>, <code>ColStifMat</code>, <code>ColStifName</code>, <code>ColStifClass</code></td><td>0 · S / 1, SS400, STIFFENER, 5</td><td>Gân cột; cũng áp cho gân dầm chính và tấm gusset ở ca dầm vào dầm. Thickness 0 = bằng cánh bracket (dầm vào dầm: bằng bụng).</td></tr>
         </tbody></table></div>
-        <h3 id="tab-bracket">Tab Joint 1 — Bracket và gân</h3>
-        <figure class="media"><img src="img/peb-bracket/dlg-bracket.png" width="715" height="770" alt="Tab Joint 1 — Bracket và gân" loading="lazy"><figcaption>Tab Joint 1 — Bracket và gân — PEB Bracket (CC3)</figcaption></figure>
+        <h3 id="tab-bracket">Tab Joint — Bracket và gân</h3>
+        <figure class="media"><img src="img/peb-bracket/dlg-bracket.png" width="715" height="770" alt="Tab Joint — Bracket và gân" loading="lazy"><figcaption>Tab Joint — Bracket và gân — PEB Bracket (CC3)</figcaption></figure>
         <p>Nửa phải của tab Joint: hình dạng bracket, gân cột, gân bản mã, ca dầm chính cao hơn, và offset cánh bracket khi dầm vào bụng cột.</p>
         <div class="table-wrap"><table><thead><tr><th>Ô</th><th>Mặc định</th><th>Ý nghĩa</th></tr></thead><tbody>
         <tr><td><span class="dlg-num">1</span> <strong>Bracket web chamfer at column</strong><br><code>BracketWebCham</code></td><td>15</td><td>Vát hai góc bụng bracket phía cột để hàn. 0 = không vát.</td></tr>
@@ -320,7 +331,7 @@
         </div>
         <h3 id="bracket-thep-hinh">Bracket bằng thép hình (từ 1.79P)</h3>
         <p>Khi dầm nối là thép hình (part I / H), đoạn dầm chờ có thể là một cây thép hình thay cho ba tấm hàn. Mặc định vẫn là tấm tổ hợp.</p>
-        <figure class="media"><img src="img/peb-bracket/dlg-bracket-rolled.png" width="702" height="167" alt="Ô Bracket type và Rolled profile trong nhóm 1 Bracket" loading="lazy"><figcaption>Tab Joint 1, nhóm 1 Bracket: Bracket type = Rolled section</figcaption></figure>
+        <figure class="media"><img src="img/peb-bracket/dlg-bracket-rolled.png" width="702" height="167" alt="Ô Bracket type và Rolled profile trong nhóm 1 Bracket" loading="lazy"><figcaption>Tab Joint, nhóm 1 Bracket: Bracket type = Rolled section</figcaption></figure>
         <div class="table-wrap"><table><thead><tr><th>Ô</th><th>Mặc định</th><th>Ý nghĩa</th></tr></thead><tbody>
         <tr><td><strong>Bracket type</strong><br><code>BrRolled</code></td><td>Built-up plates</td><td>Built-up plates: cánh và bụng bracket hàn từ tấm. Rolled section: bracket là một part I / H.</td></tr>
         <tr><td><strong>Rolled profile</strong><br><code>BrRolledProf</code></td><td>trống</td><td>Trống = cùng tiết diện với dầm. Gõ tên tiết diện khác thì chiều cao và bề rộng cánh phải khớp dầm (lệch tối đa 3 mm), nếu không liên kết không dựng.</td></tr>
@@ -328,12 +339,9 @@
         <ul>
           <li>Dầm PEB Member: hai ô bị mờ, bracket vẫn tổ hợp từ tấm. Trạng thái mờ / sáng cập nhật khi mở hộp thoại hoặc bấm <strong>Get</strong>.</li>
           <li>Nút đỉnh cột (cột ngang hoặc thấp hơn mặt trên dầm) và kiểu Haunch / Straight luôn dùng tấm tổ hợp, có cảnh báo.</li>
-          <li>Vát bụng, Flange shape, Flange width / height offset và chiều dày cánh, bụng ở tab Parts không áp cho thép hình. Pos No, Material, Name, Class của thép hình lấy theo dòng <strong>Web</strong>.</li>
+          <li>Vát bụng, Flange shape, Flange width / height offset và chiều dày cánh, bụng ở tab Joint không áp cho thép hình. Pos No, Material, Name, Class của thép hình lấy theo dòng <strong>Web</strong>.</li>
           <li>Tuỳ chọn dùng chung cho mọi nút của liên kết.</li>
         </ul>
-        <h3 id="tab-joints">Tab Joint 2, 3, 4</h3>
-        <figure class="media"><img src="img/peb-bracket/dlg-joints.png" width="420" height="56" alt="Tab Joint 2, 3, 4" loading="lazy"><figcaption>Tab Joint 2, 3, 4 — PEB Bracket (CC3)</figcaption></figure>
-        <p>Chỉ dùng khi nút đỉnh cột có nhiều dầm: mỗi dầm một tab, cùng các ô như Joint 1. Để nguyên thì lấy theo Joint 1; nút <strong>Get from Joint 1</strong> (2, 3) chép nhanh giá trị. Gân (tab Stiffeners) và đường hàn dùng chung.</p>
         <h3 id="tab-stiffeners">Tab Stiffeners</h3>
         <figure class="media"><img src="img/peb-bracket/dlg-stiffeners.png" width="715" height="645" alt="Tab Stiffeners" loading="lazy"><figcaption>Tab Stiffeners — PEB Bracket (CC3)</figcaption></figure>
         <p>Gân của bản mã: gân bụng và gân cánh, dùng chung cho mọi nút. Nhóm 4 chỉ bật khi Inner flange stiffener không còn là Same as OF stiffener.</p>
@@ -401,6 +409,7 @@
           <table class="version-history">
             <thead><tr><th>Phiên bản</th><th>Ngày</th><th>Sửa lỗi, nâng cấp</th></tr></thead>
             <tbody>
+              <tr><td><strong>1.80P</strong></td><td>27/12/2026</td><td>Tab Joint có ô chọn <strong>Joint 1–4</strong>, thay cho ba tab Joint 2, 3, 4; thông số của liên kết đã dựng giữ nguyên. Sửa lỗi: xem Joint 2–4 rồi quay lại thì mất ô tick, Joint 1 có thể hiện số của Joint khác. Ở Joint 2–4, ô không tick nay giữ nguyên số cũ (trước đây là xoá, lấy theo Joint 1). Nhận thêm <strong>CPE Mid Column</strong> và <strong>CPE Curved Rafter</strong>; gân bản mã trên kèo cong đi theo đúng đường cánh. Sửa lỗi hở cánh bracket: nút có cả dầm vào cánh lẫn dầm vào bụng cột, cánh bracket phía bụng nay chạm bụng cột. Sửa một trường hợp tấm đỉnh cột bị cụt khi mép cánh bracket lệch mép cột rất ít. <a href="#tab-joints">Cách dùng →</a></td></tr>
               <tr><td><strong>1.79P</strong></td><td>19/12/2026</td><td>Thêm bracket bằng thép hình khi dầm nối là thép hình (Bracket type = Rolled section); mặc định vẫn tấm tổ hợp. <a href="#bracket-thep-hinh">Cách dùng →</a></td></tr>
               <tr><td><strong>1.78P</strong></td><td>19/12/2026</td><td>Nút nhiều dầm: cột cao hơn dầm không còn bị cắt và bịt đầu; mỗi dầm giữ cánh trên riêng, cột có gân. <a href="cap-nhat-peb-bracket-cc3-1-78.html">Bài cập nhật →</a></td></tr>
               <tr><td><strong>1.77P</strong></td><td>18/12/2026</td><td>Cột dừng sát mặt dưới cánh trên có tấm đỉnh; dầm dốc trên cột thấp và dầm ngắn dựng được. <a href="cap-nhat-peb-bracket-cc3-1-78.html">Bài cập nhật →</a></td></tr>
@@ -426,7 +435,7 @@
           <div class="eyebrow">Tekla Component // PEB beam to column connection</div>
           <h1>iVidLab PEB Bracket (CC3) — Connect PEB beams to columns with a bracket stub and two bolted plates</h1>
           <p class="lead">Connects a PEB beam to a PEB column (or beam to beam) with a bracket stub welded in the shop at the column, then bolts two plates between the bracket and the beam. Plates, bolts and stiffeners use the same options as PEB Splice.</p>
-          <ul class="meta-row"><li>Version 1.79P</li><li>Tekla 2016 or newer</li></ul>
+          <ul class="meta-row"><li>Version 1.80P</li><li>Tekla 2016 or newer</li></ul>
           <div class="cta-row"><a class="btn btn--primary" href="#tai-ve">⬇ Download PEB Bracket (CC3)</a><a class="btn btn--ghost" href="#version-history">Version history</a></div>
         </header>
 
@@ -448,7 +457,7 @@
         <h2 id="how-to-use">1. How to use it</h2>
         <ol class="steps">
           <li>Open the <strong>PEB Bracket (CC3)</strong> component (type CC3 to find it) in the Applications &amp; components panel.</li>
-          <li>Pick the <strong>column</strong> first, then the <strong>beam</strong> (up to 4 beams for a column-top joint). Both are <strong>PEB members</strong> or straight parts with a <strong>constant, symmetric I / H profile</strong> (rolled or <code>HI…</code>).</li>
+          <li>Pick the <strong>column</strong> first, then the <strong>beam</strong> (up to 4 beams for a column-top joint). Both are <strong>PEB members</strong> (from 1.80P also <strong>CPE Member</strong>, <strong>CPE Mid Column</strong> and <strong>CPE Curved Rafter</strong>) or straight parts with a <strong>constant, symmetric I / H profile</strong> (rolled or <code>HI…</code>).</li>
           <li>Set the options in the dialog and click OK, Apply or Modify.</li>
         </ol>
 
@@ -504,7 +513,7 @@
           <img src="img/peb-bracket-cot-thap.webp" width="900" height="506" alt="Column lower than the beam" loading="lazy">
         </figure>
         <h3>Two beams at the column top</h3>
-        <p>Each joint is set on its own Joint tab; the top flanges merge into one common plate when the column top is level with or below the top of the beams. A column <strong>more than 1 mm taller than the beams</strong> is not cut: each beam keeps its own top flange and the column gets stiffeners (from 1.78P).</p>
+        <p>Each beam is one Joint with its own settings on the Joint tab (<a href="#tab-joints-en">Joint 1–4 selector</a>); the top flanges merge into one common plate when the column top is level with or below the top of the beams. A column <strong>more than 1 mm taller than the beams</strong> is not cut: each beam keeps its own top flange and the column gets stiffeners (from 1.78P).</p>
         <figure class="media">
           <img src="img/peb-bracket-dinh-2.webp" width="900" height="506" alt="Two beams at the column top" loading="lazy">
         </figure>
@@ -524,8 +533,9 @@
           <li><strong>Plates, bolts and plate stiffeners</strong> as in PEB Splice: thickness, projection, gage, bolt rows, spacing list, bolt removal, upper and lower triangular stiffeners, web stiffeners.</li>
           <li><strong>Bracket flange shape</strong> when the beam meets the column web: tapered, stepped or diagonal; re-entrant corner No / Line / Cope / Arc; chamfer at the two web corners.</li>
           <li><strong>Support-side stiffener</strong> as a triangle or as a rectangle with two chamfers; the beam-side stiffener is always a triangle.</li>
-          <li><strong>Column stiffeners:</strong> toggle each upper and lower stiffener and chamfer on the Picture tab image; thickness, Pos No, material, name and class on the Parts tab; stiffener Offset for both column and main-beam stiffeners.</li>
+          <li><strong>Column stiffeners:</strong> toggle each upper and lower stiffener and chamfer on the Picture tab image; thickness, Pos No, material, name and class on the Joint tab; stiffener Offset for both column and main-beam stiffeners.</li>
           <li><strong>Separate bracket parts:</strong> top flange, bottom flange and web, each with thickness, Pos No, Material, Name and Class. Leave 0 to follow the beam.</li>
+          <li><strong>Separate settings per Joint</strong> at multi-beam joints: pick Joint 1–4 at the top of the Joint tab (from 1.80P). <a href="#tab-joints-en">How to use →</a></li>
           <li><strong>JOINT 1/2/3/4 labels</strong> on the model: bold on white, light, or off.</li>
           <li>The filter checkbox ticks itself when you edit a value; the <strong>Get</strong> button takes values from another connection; <strong>Save / Load</strong> property sets.</li>
           <li><strong>Rolled-section bracket</strong> (from 1.79P) for I / H profile beams; built-up plates remain the default. <a href="#rolled-bracket-en">How to use →</a></li>
@@ -539,12 +549,12 @@
         <div class="table-wrap"><table><thead><tr><th>Box</th><th>Default</th><th>What it does</th></tr></thead><tbody>
         <tr><td><span class="dlg-num">1</span> <strong>Joint 1</strong><br><code>BracketLen</code></td><td>216</td><td>Bracket length from the column face to the bolted joint. If a sloped beam would make the end plate or bolts touch the column, the component lengthens it and warns.</td></tr>
         <tr><td><span class="dlg-num">2</span> <strong>Joint 2 · Joint 3 · Joint 4</strong><br><code>BracketLenJ2</code>, <code>BracketLenJ3</code>, <code>BracketLenJ4</code></td><td>0</td><td>Bracket length of the 2nd, 3rd and 4th beam at a column top. 0 = same as Joint 1.</td></tr>
-        <tr><td><span class="dlg-num">3</span> <strong>Joint labels</strong><br><code>JointLabels</code></td><td>Bold (white)</td><td>JOINT 1–4 labels drawn on the model at a column top with 2 or more beams, so you know which tab drives which beam.</td></tr>
+        <tr><td><span class="dlg-num">3</span> <strong>Joint labels</strong><br><code>JointLabels</code></td><td>Bold (white)</td><td>JOINT 1–4 labels drawn on the model at a column top with 2 or more beams, so you know which beam is which Joint.</td></tr>
         <tr><td><span class="dlg-num">4</span> <strong>Top extension</strong><br><code>EndPlOutProjFlg</code></td><td>100</td><td>End plate projection above the outer face of the top flange.</td></tr>
         <tr><td><span class="dlg-num">5</span> <strong>Bottom extension</strong><br><code>EndPlInProjFlg</code></td><td>100</td><td>End plate projection below the outer face of the bottom flange.</td></tr>
         <tr><td><span class="dlg-num">6</span> <strong>Erection gap</strong><br><code>ErectionGap</code></td><td>0</td><td>Gap between the two end plates.</td></tr>
         <tr><td><span class="dlg-num">7</span> <strong>Column stiffeners</strong><br><code>ColStif</code></td><td>Both</td><td>Column stiffeners at the bracket flange levels. Beam to beam: Both, Top only and Bottom only each create <strong>one</strong> main beam stiffener; None creates none.</td></tr>
-        <tr><td><span class="dlg-num">8</span> <strong>Chamfer</strong><br><code>ColStifCham</code></td><td>15</td><td>Chamfer of the column stiffener corners at the column web and flanges. It also sets the size of the four bracket flange corner chamfers in group 5 of the Joint tabs.</td></tr>
+        <tr><td><span class="dlg-num">8</span> <strong>Chamfer</strong><br><code>ColStifCham</code></td><td>15</td><td>Chamfer of the column stiffener corners at the column web and flanges. It also sets the size of the four bracket flange corner chamfers in group 5 of the Joint tab.</td></tr>
         <tr><td><span class="dlg-num">9</span> <strong>Cap offset</strong><br><code>CapOffset</code></td><td>0</td><td>Column top cap plate: moves the two plate edges at the column flange outer faces. 0 = flush, positive = projects, negative = set back.</td></tr>
         </tbody></table></div>
         <p class="opt-head"><span class="dlg-num">7</span> <strong>Column stiffeners</strong> <code>ColStif</code><br>Which column stiffeners are created.</p>
@@ -554,9 +564,19 @@
         <div class="feature"><img src="img/peb-bracket/opt_ColStif_2.png" width="280" height="152" alt="Top only" loading="lazy"><p><strong>Top only</strong></p><p>Top level only.</p></div>
         <div class="feature"><img src="img/peb-bracket/opt_ColStif_3.png" width="280" height="152" alt="Bottom only" loading="lazy"><p><strong>Bottom only</strong></p><p>Bottom level only.</p></div>
         </div>
-        <h3 id="tab-bolts-en">Tab Joint 1 — Bolts</h3>
-        <figure class="media"><img src="img/peb-bracket/dlg-bolts.png" width="655" height="380" alt="Tab Joint 1 — Bolts" loading="lazy"><figcaption>Tab Joint 1 — Bolts — PEB Bracket (CC3)</figcaption></figure>
-        <p>Upper left of a Joint tab: the bolts through the two end plates. Rows are measured from the beam flanges.</p>
+        <h3 id="tab-joints-en">Tab Joint — Joint 1–4 selector (from 1.80P)</h3>
+        <figure class="media"><img src="img/peb-bracket/dlg-joints.png" width="720" height="53" alt="Joint selector and Get from Joint buttons" loading="lazy"><figcaption>Top of the Joint tab with Joint 4 of a four-beam joint selected — PEB Bracket (CC3)</figcaption></figure>
+        <p>When several beams meet at a column top, each beam is one Joint. Pick the Joint number at the top of the tab; all boxes below then belong to that Joint. The selector replaces the Joint 2, 3, 4 tabs of earlier versions; values stored in existing connections are kept.</p>
+        <ul>
+          <li>Create the connection first, then open its dialog: the list offers as many Joints as there are beams. With one beam it stays locked at 1.</li>
+          <li>Joint 2–4 follow Joint 1 until you edit them. Change a box and press <strong>Modify</strong>, and that Joint gets its own set of values; later changes to Joint 1 no longer affect it.</li>
+          <li>Unticked box: Modify keeps the value stored in the connection. Ticked number box with 0 or blank: same as Joint 1.</li>
+          <li><strong>Get from Joint 1</strong> makes the selected Joint follow Joint 1 again. <strong>Get from Joint 2</strong> (3) copies the values of that Joint. Press <strong>Modify</strong> afterwards.</li>
+          <li>The bracket length of each Joint is on the Picture tab. Stiffeners (Stiffeners tab), welds (Welds tab) and Bracket type are shared by all Joints.</li>
+        </ul>
+        <h3 id="tab-bolts-en">Tab Joint — Bolts</h3>
+        <figure class="media"><img src="img/peb-bracket/dlg-bolts.png" width="655" height="380" alt="Tab Joint — Bolts" loading="lazy"><figcaption>Tab Joint — Bolts — PEB Bracket (CC3)</figcaption></figure>
+        <p>Upper left of the Joint tab: the bolts through the two end plates. Rows are measured from the beam flanges.</p>
         <div class="table-wrap"><table><thead><tr><th>Box</th><th>Default</th><th>What it does</th></tr></thead><tbody>
         <tr><td><span class="dlg-num">1</span> <strong>Bolt diameter</strong><br><code>BoltDiameter</code></td><td>20</td><td>Bolt diameter (from the Tekla bolt catalog).</td></tr>
         <tr><td><span class="dlg-num">2</span> <strong>Bolt standard</strong><br><code>BoltStandard</code></td><td>8.8XOX</td><td>Bolt standard. If your catalog has no such standard, pick another one.</td></tr>
@@ -583,8 +603,8 @@
         <div class="feature"><img src="img/peb-bracket/opt_BoltFlip_1.png" width="200" height="152" alt="Normal" loading="lazy"><p><strong>Normal</strong></p><p>Normal direction.</p></div>
         <div class="feature"><img src="img/peb-bracket/opt_BoltFlip_2.png" width="200" height="152" alt="Flipped" loading="lazy"><p><strong>Flipped</strong></p><p>Reverses the bolt; hole positions stay.</p></div>
         </div>
-        <h3 id="tab-parts-en">Tab Joint 1 — End plate and parts</h3>
-        <figure class="media"><img src="img/peb-bracket/dlg-parts.png" width="720" height="370" alt="Tab Joint 1 — End plate and parts" loading="lazy"><figcaption>Tab Joint 1 — End plate and parts — PEB Bracket (CC3)</figcaption></figure>
+        <h3 id="tab-parts-en">Tab Joint — End plate and parts</h3>
+        <figure class="media"><img src="img/peb-bracket/dlg-parts.png" width="720" height="370" alt="Tab Joint — End plate and parts" loading="lazy"><figcaption>Tab Joint — End plate and parts — PEB Bracket (CC3)</figcaption></figure>
         <p>Lower left: end plate attributes, plate profile prefix, and the bracket and column stiffener parts. Both end plates are always identical.</p>
         <div class="table-wrap"><table><thead><tr><th>Box</th><th>Default</th><th>What it does</th></tr></thead><tbody>
         <tr><td><span class="dlg-num">1</span> <strong>End plate · Width</strong><br><code>EndPlWidth</code></td><td>blank</td><td>End plate width. Blank = widest beam flange.</td></tr>
@@ -596,9 +616,9 @@
         <tr><td><span class="dlg-num">7</span> <strong>Web</strong><br><code>BracketTw</code>, <code>BracketWPrefix</code>, <code>BracketWStNo</code>, <code>BracketWMat</code>, <code>BracketWName</code>, <code>BracketWClass</code></td><td>0 · S / 1, SS400, BRACKET, 4</td><td>Bracket web. Thickness 0 = same as the beam web.</td></tr>
         <tr><td><span class="dlg-num">8</span> <strong>Column stiffener</strong><br><code>ColStifThk</code>, <code>ColStifPrefix</code>, <code>ColStifStNo</code>, <code>ColStifMat</code>, <code>ColStifName</code>, <code>ColStifClass</code></td><td>0 · S / 1, SS400, STIFFENER, 5</td><td>Column stiffeners; also used for the main beam stiffener and gusset in beam to beam cases. Thickness 0 = bracket flange thickness (beam to beam: web thickness).</td></tr>
         </tbody></table></div>
-        <h3 id="tab-bracket-en">Tab Joint 1 — Bracket and stiffeners</h3>
-        <figure class="media"><img src="img/peb-bracket/dlg-bracket.png" width="715" height="770" alt="Tab Joint 1 — Bracket and stiffeners" loading="lazy"><figcaption>Tab Joint 1 — Bracket and stiffeners — PEB Bracket (CC3)</figcaption></figure>
-        <p>Right half of a Joint tab: bracket shape, column stiffeners, end plate stiffeners, the deeper main beam case, and flange offsets for beam to column web.</p>
+        <h3 id="tab-bracket-en">Tab Joint — Bracket and stiffeners</h3>
+        <figure class="media"><img src="img/peb-bracket/dlg-bracket.png" width="715" height="770" alt="Tab Joint — Bracket and stiffeners" loading="lazy"><figcaption>Tab Joint — Bracket and stiffeners — PEB Bracket (CC3)</figcaption></figure>
+        <p>Right half of the Joint tab: bracket shape, column stiffeners, end plate stiffeners, the deeper main beam case, and flange offsets for beam to column web.</p>
         <div class="table-wrap"><table><thead><tr><th>Box</th><th>Default</th><th>What it does</th></tr></thead><tbody>
         <tr><td><span class="dlg-num">1</span> <strong>Bracket web chamfer at column</strong><br><code>BracketWebCham</code></td><td>15</td><td>Chamfers the two bracket web corners at the column for weld access. 0 = none.</td></tr>
         <tr><td><span class="dlg-num">2</span> <strong>Flange shape (column web)</strong><br><code>BracketFlgShape</code></td><td>Tapered</td><td>Beam to column web: shape of the bracket flange, see pictures.</td></tr>
@@ -652,7 +672,7 @@
         </div>
         <h3 id="rolled-bracket-en">Rolled-section bracket (from 1.79P)</h3>
         <p>When the connected beam is an I / H profile part, the bracket stub can be one rolled section instead of three welded plates. Built-up plates remain the default.</p>
-        <figure class="media"><img src="img/peb-bracket/dlg-bracket-rolled.png" width="702" height="167" alt="Bracket type and Rolled profile fields in group 1 Bracket" loading="lazy"><figcaption>Tab Joint 1, group 1 Bracket: Bracket type = Rolled section</figcaption></figure>
+        <figure class="media"><img src="img/peb-bracket/dlg-bracket-rolled.png" width="702" height="167" alt="Bracket type and Rolled profile fields in group 1 Bracket" loading="lazy"><figcaption>Tab Joint, group 1 Bracket: Bracket type = Rolled section</figcaption></figure>
         <div class="table-wrap"><table><thead><tr><th>Field</th><th>Default</th><th>Meaning</th></tr></thead><tbody>
         <tr><td><strong>Bracket type</strong><br><code>BrRolled</code></td><td>Built-up plates</td><td>Built-up plates: bracket flanges and web are welded from plates. Rolled section: the bracket is one I / H part.</td></tr>
         <tr><td><strong>Rolled profile</strong><br><code>BrRolledProf</code></td><td>empty</td><td>Empty = same profile as the beam. A typed profile must match the beam depth and flange width (within 3 mm), otherwise the connection is not built.</td></tr>
@@ -660,12 +680,9 @@
         <ul>
           <li>PEB member beams: both fields are greyed out and the bracket stays built from plates. The greying updates when the dialog opens or after <strong>Get</strong>.</li>
           <li>Column-top joints (column level with or below the top of the beam) and the Haunch / Straight types always use built-up plates, with a warning.</li>
-          <li>Web chamfer, Flange shape, Flange width / height offset and the flange and web thickness on the Parts tab do not apply to a rolled section. Pos No, Material, Name and Class come from the <strong>Web</strong> row.</li>
+          <li>Web chamfer, Flange shape, Flange width / height offset and the flange and web thickness on the Joint tab do not apply to a rolled section. Pos No, Material, Name and Class come from the <strong>Web</strong> row.</li>
           <li>The option is shared by all joints of the connection.</li>
         </ul>
-        <h3 id="tab-joints-en">Tab Joint 2, 3, 4</h3>
-        <figure class="media"><img src="img/peb-bracket/dlg-joints.png" width="420" height="56" alt="Tab Joint 2, 3, 4" loading="lazy"><figcaption>Tab Joint 2, 3, 4 — PEB Bracket (CC3)</figcaption></figure>
-        <p>Used only when several beams meet at a column top: one tab per beam, with the same boxes as Joint 1. Unchanged boxes follow Joint 1; <strong>Get from Joint 1</strong> (2, 3) copies values. Stiffeners and welds are shared.</p>
         <h3 id="tab-stiffeners-en">Tab Stiffeners</h3>
         <figure class="media"><img src="img/peb-bracket/dlg-stiffeners.png" width="715" height="645" alt="Tab Stiffeners" loading="lazy"><figcaption>Tab Stiffeners — PEB Bracket (CC3)</figcaption></figure>
         <p>End plate stiffeners: web and flange stiffeners, shared by all joints. Group 4 is enabled only when Inner flange stiffener is not Same as OF stiffener.</p>
@@ -733,6 +750,7 @@
           <table class="version-history">
             <thead><tr><th>Version</th><th>Date</th><th>Fixes and upgrades</th></tr></thead>
             <tbody>
+              <tr><td><strong>1.80P</strong></td><td>27 Dec 2026</td><td>The Joint tab has a <strong>Joint 1–4</strong> selector instead of the Joint 2, 3, 4 tabs; values of existing connections are kept. Fixed: after viewing Joint 2–4, ticks were lost and Joint 1 could show the values of another Joint. An unticked box at Joint 2–4 now keeps the stored value (it used to be cleared and follow Joint 1). Now accepts <strong>CPE Mid Column</strong> and <strong>CPE Curved Rafter</strong>; plate stiffeners on a curved rafter follow the flange line. Fixed a gap in the bracket flange: at a joint with beams into both the column flange and web, the bracket flange on the web side now meets the column web. Fixed a cap plate that was cut short when the bracket flange edge was only slightly off the column edge. <a href="#tab-joints-en">How to use →</a></td></tr>
               <tr><td><strong>1.79P</strong></td><td>19 Dec 2026</td><td>Optional rolled-section bracket when the connected beam is an I / H profile (Bracket type = Rolled section); built-up plates remain the default. <a href="#rolled-bracket-en">How to use →</a></td></tr>
               <tr><td><strong>1.78P</strong></td><td>19 Dec 2026</td><td>Multi-beam joints: a column taller than the beams is no longer cut and capped; each beam keeps its own top flange and the column gets stiffeners. <a href="cap-nhat-peb-bracket-cc3-1-78.html">Update article →</a></td></tr>
               <tr><td><strong>1.77P</strong></td><td>18 Dec 2026</td><td>A column stopping at the underside of the top flange gets its cap plate; sloped beams on a low column and short beams are built. <a href="cap-nhat-peb-bracket-cc3-1-78.html">Update article →</a></td></tr>
