@@ -37,7 +37,7 @@ meta = f'''  <title data-en="{TITLE_EN} - iViDLab">{TITLE_VI} - iViDLab</title>
 head = head[:start] + meta + head[end:]
 start = head.index('  <script type="application/ld+json">')
 end = head.index('  <style>')
-ld = f'''  <script type="application/ld+json">{{"@context":"https://schema.org","@type":"Article","headline":"{TITLE_VI}","url":"{URL}","description":"{DESC}","image":"{COVER}","inLanguage":"vi","datePublished":"2026-12-19","dateModified":"2026-12-19","author":{{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com"}},"publisher":{{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com","logo":{{"@type":"ImageObject","url":"https://ividlab.com/logo.svg"}}}}}}</script>
+ld = f'''  <script type="application/ld+json">{{"@context":"https://schema.org","@type":"Article","headline":"{TITLE_VI}","url":"{URL}","description":"{DESC}","image":"{COVER}","inLanguage":"vi","datePublished":"2026-12-19","dateModified":"2026-12-27","author":{{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com"}},"publisher":{{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com","logo":{{"@type":"ImageObject","url":"https://ividlab.com/logo.svg"}}}}}}</script>
   <script type="application/ld+json">{{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{{"@type":"ListItem","position":1,"name":"iViDLab","item":"https://ividlab.com/"}},{{"@type":"ListItem","position":2,"name":"Tekla App & Component","item":"https://ividlab.com/tekla-component/"}},{{"@type":"ListItem","position":3,"name":"{TITLE_VI}","item":"{URL}"}}]}}</script>
 '''
 head = head[:start] + ld + head[end:]
@@ -213,6 +213,8 @@ def tabs(lang):
 
 
 HISTORY = [
+    ('1.15P', '27/12/2026', 'Dec 27, 2026', 'Đỉnh cột có dầm dốc: bản đỉnh ở hai bên cột nay <strong>liền một tấm</strong>, gân cột không còn chồng vào bản đỉnh. Cột thấp hơn nút với dầm dốc không còn thiếu gân hoặc va chạm. Cột PEB Member đặt điểm theo Position option 2 và 4 nay dựng được. Lưu ý: Position option 3 của PEB Member chưa dùng được với liên kết này; nút ngang đỉnh cột với dầm dốc chưa tạo được gân trên.', 'Column top with sloped beams: the cap plate on both sides of the column is now <strong>one plate</strong>, and column stiffeners no longer overlap it. A column ending below the node under a sloped beam no longer loses stiffeners or clashes. PEB Member columns placed with Position option 2 or 4 now build. Note: PEB Member Position option 3 cannot be used with this connection yet; with sloped beams at a node level with the column top, no upper stiffener is created.'),
+    ('1.10P', '26/12/2026', 'Dec 26, 2026', 'Sửa một trường hợp tấm đỉnh cột bị cụt khi mép cánh đoạn chờ lệch mép cột rất ít. Chọn ngược dầm và cột nay báo lỗi thay vì dựng mối nối hỏng.', 'Fixes one case of a truncated column cap plate when the bracket flange edge is very slightly off the column edge. Picking beam and column in the wrong order now raises an error instead of building a broken splice.'),
     ('1.09P', '19/12/2026', 'Dec 19, 2026', 'Đoạn chờ thép hình nay <strong>chỉ dùng cho dầm thép hình</strong> (một thanh I/H): dầm PEB Member luôn dựng tấm tổ hợp. Hộp thoại khoá ô Bracket type và Rolled profile khi liên kết đang chọn không có dầm thép hình (ở 1.08P, chọn Rolled section cho dầm PEB thì báo lỗi, hoặc dựng thép hình nếu đã gõ profile).', 'The rolled bracket now applies to <strong>rolled beams only</strong> (one I/H member): PEB Member beams always get welded plates. The dialog locks Bracket type and Rolled profile when the selected connection has no rolled beam (in 1.08P, Rolled section on a PEB beam raised an error, or built a rolled bracket if a profile had been typed).'),
     ('1.08P', '19/12/2026', 'Dec 19, 2026', 'Thêm <strong>đoạn chờ bằng thép hình</strong> (tab Picture, Bracket type = Rolled section). Sửa lỗi có từ 1.07: nút có cả dầm vào cánh cột và dầm vào bụng cột thì cánh đoạn chờ phía bụng bị hở khoảng 95 mm so với bụng cột.', 'Adds a <strong>rolled section bracket</strong> (Picture tab, Bracket type = Rolled section). Fixes a bug present since 1.07: at a node with beams into both the column flange and the column web, the web-side bracket flange stopped about 95 mm short of the web.'),
     ('1.07P', '19/12/2026', 'Dec 19, 2026', 'Hai tab <strong>Web bolts</strong>, <strong>Flange bolts</strong> dựng lại theo kiểu tab bu-lông của Tekla: lỗ ô-van riêng cho phía đoạn chờ và phía dầm, Rotate Slots, khoảng mép riêng cho bản ốp bụng; Hole type Default có chiều dài ô-van thì tạo lỗ slotted. Sửa: Get rồi Modify ghi đè bu-lông bằng mặc định (có ở 1.05P, 1.06P); nút 2 dầm trở lên giữa thân cột làm cột bị cắt; dầm vào dầm chính chọn Along beam ra gân sai hướng; chỉ nhập khoảng cách đường bu-lông cánh ngoài thì bị bỏ qua.', 'The <strong>Web bolts</strong> and <strong>Flange bolts</strong> tabs rebuilt like Tekla bolt tabs: separate slots for the bracket and beam sides, Rotate Slots, own edge distances for the web plates; Hole type Default now makes slotted holes when a slot length is given. Fixes: Get then Modify overwrote bolts with defaults (in 1.05P and 1.06P); a node with 2 or more beams at mid-column cut the column; Along beam on a main beam gave wrongly oriented stiffeners; an outer flange bolt gauge entered on its own was ignored.'),
@@ -236,7 +238,7 @@ VI = f'''      <div data-lang="vi">
           <div class="eyebrow">Tekla Component // Mối nối dầm qua đoạn chờ</div>
           <h1>{TITLE_VI}</h1>
           <p class="lead">Một đoạn dầm chờ (bracket) hàn xưởng vào cột hoặc dầm chính, nối với dầm bằng bản ốp cánh ngoài và trong, hai bản ốp bụng, tấm đệm và bu-lông. Chọn cấu kiện chính và 1 đến 4 dầm là có cả mối nối.</p>
-          <ul class="meta-row"><li>Phiên bản 1.09P</li><li>Tekla 2016 trở lên</li><li>Dùng thử 15 ngày</li></ul>
+          <ul class="meta-row"><li>Phiên bản 1.15P</li><li>Tekla 2016 trở lên</li><li>Dùng thử 15 ngày</li></ul>
           <div class="cta-row"><a class="btn btn--primary" href="#tai-ve">⬇ Tải Splice Bracket (CC10)</a><a class="btn btn--ghost" href="#lich-su">Lịch sử phiên bản</a></div>
         </header>
 
@@ -332,7 +334,7 @@ EN = f'''      <div data-lang="en" lang="en">
           <div class="eyebrow">Tekla Component // Bracket splice</div>
           <h1>{TITLE_EN}</h1>
           <p class="lead">A shop-welded bracket stub on a column or main beam, spliced to the beam with outer and inner flange plates, two web plates, filler plates and bolts. Pick the main member and 1 to 4 beams to get the whole joint.</p>
-          <ul class="meta-row"><li>Version 1.09P</li><li>Tekla 2016 or newer</li><li>15-day trial</li></ul>
+          <ul class="meta-row"><li>Version 1.15P</li><li>Tekla 2016 or newer</li><li>15-day trial</li></ul>
           <div class="cta-row"><a class="btn btn--primary" href="#tai-ve">⬇ Download Splice Bracket (CC10)</a><a class="btn btn--ghost" href="#version-history">Version history</a></div>
         </header>
 
