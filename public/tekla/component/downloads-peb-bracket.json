@@ -1,6 +1,6 @@
 {
-  "version": "1.80P",
-  "released": "2026-12-27",
+  "version": "1.81P",
+  "released": "2026-12-28",
   "guide": "/tekla/component/peb-bracket.html",
   "baseUrl": "/fordownload/tekla-component/",
   "title": {
@@ -9,9 +9,9 @@
   },
   "packages": {
     "bracket": {
-      "file": "iVidLab.PEBBracket_1.80P.tsep",
-      "size": "554 KB",
-      "bytes": 567095,
+      "file": "iVidLab.PEBBracket_1.81P.tsep",
+      "size": "580 KB",
+      "bytes": 593427,
       "range": "2016+"
     }
   },
@@ -82,6 +82,7 @@
   ],
   "notes": {
     "vi": [
+      "1.81P: sửa liên kết sai ở cột PEB nghiêng, cột vát, cột nhiều đoạn; dựng được nhiều nút trước đây báo lỗi; hết hở cánh bracket ở nút nóc, máng xối; bracket quá ngắn tự kéo dài để hết va chạm.",
       "1.80P: tab Joint có ô chọn Joint 1–4 thay cho ba tab Joint 2, 3, 4; sửa lỗi mất ô tick và hiện nhầm số khi đổi Joint; nhận thêm CPE Mid Column, CPE Curved Rafter; sửa lỗi hở cánh bracket ở nút có dầm vào cánh lẫn bụng cột.",
       "1.79P: thêm bracket bằng thép hình cho dầm thép hình; mặc định vẫn tấm tổ hợp.",
       "1.78P: nút nhiều dầm, cột cao hơn dầm không còn bị cắt và bịt đầu.",
@@ -95,6 +96,7 @@
       "Yêu cầu Tekla 2016 trở lên."
     ],
     "en": [
+      "1.81P: fixes wrong connections on inclined, tapered and multi-segment PEB columns; builds many joints that used to fail; closes the bracket flange gap at ridge and valley joints; lengthens brackets that are too short to clear clashes.",
       "1.80P: a Joint 1–4 selector on the Joint tab replaces the Joint 2, 3, 4 tabs; fixes lost ticks and wrong values when switching Joints; accepts CPE Mid Column and CPE Curved Rafter; fixes a bracket flange gap at joints with beams into both column flange and web.",
       "1.79P: optional rolled-section bracket for I / H profile beams; built-up plates remain the default.",
       "1.78P: at multi-beam joints a column taller than the beams is no longer cut and capped.",
