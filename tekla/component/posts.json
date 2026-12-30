@@ -1,5 +1,24 @@
 [
   {
+    "id": "wire-mesh",
+    "link": "/tekla/component/wire-mesh.html",
+    "product": "Wire Mesh",
+    "title": {
+      "vi": "Wire Mesh — Lưới thép hàn và lưới dập giãn trong Tekla dựng từ 2 điểm chọn",
+      "en": "Wire Mesh — Welded wire mesh and expanded metal in Tekla from two picked points"
+    },
+    "description": {
+      "vi": "Chọn 2 điểm, nhập bề rộng, khoảng cách và profile dây: dựng cả tấm lưới thép hàn hoặc lưới dập giãn, có góc nghiêng và tuỳ chọn gộp thành một part. Miễn phí, đã thử trên Tekla 2017.",
+      "en": "Pick two points, enter the width, spacing and wire profile: builds a whole welded wire mesh or expanded metal sheet, with a tilt angle and an option to merge into one part. Free, tested on Tekla 2017."
+    },
+    "tag": {
+      "vi": "Mới",
+      "en": "New"
+    },
+    "date": "2026-12-30",
+    "cover": "/tekla/component/img/wire-mesh/tab-picture.png"
+  },
+  {
     "id": "x-bracing-splice",
     "link": "/tekla/component/x-bracing-splice.html",
     "product": "X Bracing Splice (CC8)",
