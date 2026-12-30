@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <!-- Hộp miễn trừ trước khi tải file: giữ dòng này ở mọi trang công khai -->
+  <script src="/download-consent.js" defer></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-en="Wire Mesh — Welded wire mesh and expanded metal in Tekla from two picked points - iViDLab">Wire Mesh — Lưới thép hàn và lưới dập giãn trong Tekla dựng từ 2 điểm chọn - iViDLab</title>
+  <meta name="description" content="Chọn 2 điểm, nhập bề rộng, khoảng cách và profile dây: Wire Mesh dựng cả tấm lưới thép hàn hoặc lưới dập giãn trong Tekla, có góc nghiêng và tuỳ chọn gộp thành một part. Miễn phí." />
+  <link rel="canonical" href="https://ividlab.com/tekla/component/wire-mesh.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="iViDLab" />
+  <meta property="og:title" content="Wire Mesh — Lưới thép hàn và lưới dập giãn trong Tekla dựng từ 2 điểm chọn" />
+  <meta property="og:description" content="Chọn 2 điểm, nhập bề rộng, khoảng cách và profile dây: Wire Mesh dựng cả tấm lưới thép hàn hoặc lưới dập giãn trong Tekla, có góc nghiêng và tuỳ chọn gộp thành một part. Miễn phí." />
+  <meta property="og:url" content="https://ividlab.com/tekla/component/wire-mesh.html" />
+  <meta property="og:image" content="https://ividlab.com/tekla/component/img/wire-mesh/tab-picture.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link href="/fonts/fonts.css" rel="stylesheet">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      try {
+        root.setAttribute('data-theme', localStorage.getItem('ividlab-theme') || 'light');
+        // ?lang=en|vi (link trong thư MailBot): ghi nhớ như nút chuyển ngôn ngữ rồi bỏ khỏi URL.
+        var q = /[?&]lang=(en|vi)(?:&|$)/.exec(location.search);
+        if (q) {
+          if (q[1] === 'en') root.classList.add('lang-en');
+          var u = new URL(location.href); u.searchParams.delete('lang');
+          history.replaceState(history.state, '', u.pathname + u.search + u.hash);
+          localStorage.setItem('ividlab-lang', q[1]);
+        } else if (localStorage.getItem('ividlab-lang') === 'en') root.classList.add('lang-en');
+      } catch (e) {
+        root.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="/tekla/peb-member/assets/article.css" />
+  <script src="/tekla/peb-member/assets/article.js" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Wire Mesh — Lưới thép hàn và lưới dập giãn trong Tekla dựng từ 2 điểm chọn","url":"https://ividlab.com/tekla/component/wire-mesh.html","description":"Chọn 2 điểm, nhập bề rộng, khoảng cách và profile dây: Wire Mesh dựng cả tấm lưới thép hàn hoặc lưới dập giãn trong Tekla, có góc nghiêng và tuỳ chọn gộp thành một part. Miễn phí.","image":"https://ividlab.com/tekla/component/img/wire-mesh/tab-picture.png","inLanguage":"vi","datePublished":"2026-12-30","dateModified":"2026-12-30","author":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com"},"publisher":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com","logo":{"@type":"ImageObject","url":"https://ividlab.com/logo.svg"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"iViDLab","item":"https://ividlab.com/"},{"@type":"ListItem","position":2,"name":"Tekla App & Component","item":"https://ividlab.com/tekla-component/"},{"@type":"ListItem","position":3,"name":"Wire Mesh — Lưới thép hàn và lưới dập giãn trong Tekla dựng từ 2 điểm chọn","item":"https://ividlab.com/tekla/component/wire-mesh.html"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"iViDLab Wire Mesh","applicationCategory":"DesignApplication","applicationSubCategory":"Tekla Structures extension","operatingSystem":"Windows","url":"https://ividlab.com/tekla/component/wire-mesh.html","description":"Chọn 2 điểm, nhập bề rộng, khoảng cách và profile dây: Wire Mesh dựng cả tấm lưới thép hàn hoặc lưới dập giãn trong Tekla, có góc nghiêng và tuỳ chọn gộp thành một part. Miễn phí.","image":"https://ividlab.com/tekla/component/img/wire-mesh/tab-picture.png","publisher":{"@type":"Organization","name":"iViDLab","url":"https://ividlab.com"}}</script>
+  <link rel="stylesheet" href="/noel.css">
+  <script src="/tet.js"></script>
+  <link rel="stylesheet" href="/site-chrome.css">
+  <script src="/site-chrome.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-brand" href="/">iViD<span class="brand-lab">Lab</span></a>
+      <nav class="site-nav" aria-label="Menu">
+        <a class="nav-link" href="/"><span lang="vi" data-lang="vi">// TRANG CHỦ</span><span lang="en" data-lang="en">// HOME</span></a>
+        <a class="nav-link" href="/tools/"><span lang="vi" data-lang="vi">// CÔNG CỤ</span><span lang="en" data-lang="en">// TOOLS</span></a>
+        <a class="nav-link" href="/guides/"><span lang="vi" data-lang="vi">// HƯỚNG DẪN &amp; CHIA SẺ</span><span lang="en" data-lang="en">// GUIDES &amp; TIPS</span></a>
+        <a class="nav-link" href="/tekla-component/" aria-current="page">// TEKLA APP &amp; COMPONENT</a>
+        <a class="nav-link" href="/about/"><span lang="vi" data-lang="vi">// GIỚI THIỆU</span><span lang="en" data-lang="en">// ABOUT</span></a>
+      </nav>
+      <div class="site-header__toggles">
+        <button id="theme-toggle" type="button" class="theme-switch" role="switch" aria-checked="false" aria-label="Chuyển giao diện Sáng / Tối" title="Chuyển giao diện Sáng / Tối">
+          <span class="theme-switch-thumb">☀️</span>
+        </button>
+        <button id="lang-toggle" type="button" class="toggle-btn" title="Chuyển ngôn ngữ / Switch language">🌐 VI</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">iViDLab</a><span aria-hidden="true">›</span><a href="/tekla-component/">Tekla App &amp; Component</a><span aria-hidden="true">›</span><span>Wire Mesh</span>
+    </nav>
+
+    <article class="article">
+
+      <div lang="vi" data-lang="vi">
+        <header class="article-hero">
+          <div class="eyebrow">Tekla Component // Tekla Modeling</div>
+          <h1>Wire Mesh — Lưới thép hàn và lưới dập giãn trong Tekla dựng từ 2 điểm chọn</h1>
+          <p class="lead">Chọn 2 điểm, nhập bề rộng, khoảng cách và profile dây: component dựng cả tấm lưới bằng các Beam tròn (lưới thép hàn) hoặc các dải thép (lưới dập giãn). Dùng cho lan can, hàng rào, tấm chắn.</p>
+          <ul class="meta-row">
+            <li>Phiên bản 1.07</li>
+            <li>Tekla 2016 trở lên (đã thử trên 2017)</li>
+            <li>Miễn phí, không cần kích hoạt</li>
+          </ul>
+          <div class="cta-row">
+            <a class="btn btn--primary" href="#tai-ve">⬇ Tải Wire Mesh</a>
+            <a class="btn btn--ghost" href="#lich-su">Lịch sử phiên bản</a>
+          </div>
+        </header>
+
+        <div class="callout">
+          <p><strong>Mới chạy thử trên Tekla 2017 SP4</strong></p>
+          <p>Gói cài được từ Tekla 2016 nhưng mới thử trên Tekla 2017 SP4. Các bản Tekla khác chưa thử; nếu gặp lỗi, báo trong nhóm Zalo ở cuối bài. Lưới lớn tạo ra hàng nghìn đối tượng, nên lưu model trước khi chạy.</p>
+        </div>
+
+        <figure class="media">
+          <img src="img/wire-mesh/tab-picture.png" width="620" height="431" alt="Hộp thoại Wire Mesh, tab Picture: bề rộng, khoảng cách dây, profile dây, loại lưới và góc nghiêng" loading="lazy">
+          <figcaption>Tab Picture: các thông số chính của tấm lưới.</figcaption>
+        </figure>
+
+        <h2 id="cach-dung">1. Cách dùng</h2>
+        <ol class="steps">
+          <li>Mở <em>Applications &amp; components</em>, tìm <strong>iVidLab Wire Mesh</strong> trong nhóm <strong>iViDLab</strong> và chạy.</li>
+          <li>Trong hộp thoại, đặt bề rộng, khoảng cách, profile dây và các tuỳ chọn (xem mục 2).</li>
+          <li>Bấm điểm 1, rồi điểm 2 trong model. Lưới dựng trên đoạn nối hai điểm; bề rộng đo vuông góc với đoạn này, theo hướng chọn ở ô <strong>Width direction</strong>.</li>
+          <li>Muốn đổi thông số: chọn component Wire Mesh trong model, sửa trong hộp thoại rồi bấm <strong>Modify</strong>, lưới được dựng lại. Xoá component thì xoá cả lưới.</li>
+        </ol>
+        <p>Giao diện công cụ bằng tiếng Anh. Mỗi lần chạy dựng tối đa 4000 dây (hoặc 4000 dải với lưới dập giãn); lưới lớn hơn thì chia thành nhiều tấm.</p>
+
+        <h2 id="hop-thoai">2. Các thông số trong hộp thoại</h2>
+
+        <h3>Tab Picture</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Ô</th><th>Ý nghĩa</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Mesh width</strong></td><td>Bề rộng tấm lưới, đo vuông góc với đoạn nối 2 điểm.</td></tr>
+              <tr><td><strong>Width direction</strong></td><td>Hướng của bề rộng: <em>Up (+Z)</em> và <em>Down (-Z)</em> trong mặt phẳng thẳng đứng chứa đoạn đã chọn; <em>Left</em> và <em>Right</em> trong mặt bằng.</td></tr>
+              <tr><td><strong>Spacing along the line</strong></td><td>Khoảng cách giữa các dây ngang (chạy theo bề rộng), đo dọc đoạn 2 điểm.</td></tr>
+              <tr><td><strong>Spacing across the width</strong></td><td>Khoảng cách giữa các dây dọc (chạy theo đoạn 2 điểm), đo theo bề rộng.</td></tr>
+              <tr><td><strong>Longitudinal wire</strong></td><td>Profile dây dọc, ví dụ <code>D4</code>, <code>D6</code>.</td></tr>
+              <tr><td><strong>Cross wire</strong></td><td>Profile dây ngang. Để trống thì dùng giống dây dọc.</td></tr>
+              <tr><td><strong>Spacing is</strong></td><td><em>Centre to centre</em>: khoảng cách tính từ tâm dây này đến tâm dây kế. <em>Clear opening (inside)</em>: nhập khoảng hở giữa mép hai dây kề nhau, component tự cộng đường kính dây để ra khoảng cách tâm.</td></tr>
+              <tr><td><strong>Mesh type</strong></td><td><em>Welded wire mesh</em> (lưới thép hàn) hoặc <em>Expanded metal</em> (lưới dập giãn, nhập thêm ở tab Expanded).</td></tr>
+              <tr><td><strong>Tilt angle (deg)</strong></td><td>Xoay mặt lưới quanh đoạn nối 2 điểm, theo quy tắc bàn tay phải từ điểm 1 sang điểm 2. Để 0 thì không xoay. Dùng cho cả hai loại lưới.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Tab Options</h3>
+        <figure class="media">
+          <img src="img/wire-mesh/tab-options.png" width="620" height="431" alt="Hộp thoại Wire Mesh, tab Options: Edge wires và Wire layers" loading="lazy">
+          <figcaption>Tab Options: cách chia dây ở mép và cách xếp hai lớp dây.</figcaption>
+        </figure>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Ô và lựa chọn</th><th>Ý nghĩa</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Edge wires</strong><br><em>Exact spacing + edge wire</em></td><td>Mặc định: dây đặt đúng khoảng cách, nếu còn dư thì thêm một dây ở mép xa.</td></tr>
+              <tr><td><strong>Edge wires</strong><br><em>Even spacing</em></td><td>Khoảng cách được chỉnh nhẹ để các dây chia đều bề rộng, có dây ở cả hai mép.</td></tr>
+              <tr><td><strong>Edge wires</strong><br><em>Exact spacing only</em></td><td>Dây đặt đúng khoảng cách, phần dư ở mép xa để trống.</td></tr>
+              <tr><td><strong>Wire layers</strong><br><em>Touching layers</em></td><td>Mặc định: dây dọc và dây ngang nằm sát nhau, hai trục cách nhau (d1 + d2) / 2. Đường kính được đọc từ tên profile (D4, D6…); không đọc được thì hai lớp nằm cùng mặt phẳng và có cảnh báo.</td></tr>
+              <tr><td><strong>Wire layers</strong><br><em>Same plane</em></td><td>Hai lớp dây cùng một mặt phẳng, không lệch nhau.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Tab Parts</h3>
+        <figure class="media">
+          <img src="img/wire-mesh/tab-parts.png" width="620" height="431" alt="Hộp thoại Wire Mesh, tab Parts: vật liệu, tên, tiền tố, assembly và Wires are" loading="lazy">
+          <figcaption>Tab Parts: thuộc tính part và cách gộp dây.</figcaption>
+        </figure>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Ô</th><th>Ý nghĩa</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Material, Name, Class, Finish</strong></td><td>Thuộc tính gán cho các part của lưới.</td></tr>
+              <tr><td><strong>Part prefix / start number, Assembly prefix / start number</strong></td><td>Tiền tố và số bắt đầu khi đánh số part và assembly.</td></tr>
+              <tr><td><strong>Assembly</strong></td><td><em>One assembly (all wires)</em>: gom mọi dây vào một assembly. <em>Loose parts (no assembly)</em>: các part rời.</td></tr>
+              <tr><td><strong>Wires are</strong></td><td><em>Separate beams</em> (mặc định): mỗi dây là một Beam tròn. <em>Merged (Part Add)</em>: gộp dây thành part lớn, xem mục 5.</td></tr>
+              <tr><td><strong>Layer overlap (mm)</strong></td><td>Độ ăn vào nhau của hai lớp dây khi gộp (mặc định 1 mm). Khoảng cách tâm hai lớp bằng (d1 + d2) / 2 trừ đi giá trị này. Chỉ có tác dụng khi chọn <em>Merged</em> và <em>Touching layers</em>.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="luoi-han">3. Lưới thép hàn</h2>
+        <p>Đây là loại mặc định. Dây dọc chạy theo đoạn nối 2 điểm, dây ngang chạy theo bề rộng; mỗi dây là một Beam tròn, Position giữa-giữa. Hai họ dây có profile riêng nên dựng được lưới D4 theo một phương, D6 theo phương kia. Nhập khoảng cách theo tâm–tâm hoặc theo ô trống thông thủy, chọn cách xử lý dây ở mép ở tab Options.</p>
+
+        <h2 id="luoi-dap-gian">4. Lưới dập giãn</h2>
+        <p>Chọn <em>Mesh type = Expanded metal</em> ở tab Picture, rồi nhập các thông số ở tab Expanded. Bề rộng, hướng và góc nghiêng dùng chung với tab Picture; khoảng cách và profile dây của tab Picture không dùng cho loại này.</p>
+        <figure class="media">
+          <img src="img/wire-mesh/tab-expanded.png" width="620" height="431" alt="Hộp thoại Wire Mesh, tab Expanded: SWD, LWD, bề rộng dải, độ dày và hướng LWD" loading="lazy">
+          <figcaption>Tab Expanded: kích thước ô thoi, dải thép và hướng bước dài.</figcaption>
+        </figure>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Ô</th><th>Ý nghĩa</th></tr></thead>
+            <tbody>
+              <tr><td><strong>SWD (short way)</strong></td><td>Bước ngắn của ô thoi, đo tâm đến tâm các nút (mặc định 20 mm).</td></tr>
+              <tr><td><strong>LWD (long way)</strong></td><td>Bước dài của ô thoi (mặc định 40 mm).</td></tr>
+              <tr><td><strong>Strand width b</strong></td><td>Bề rộng một dải thép trong mặt phẳng tấm (mặc định 1,5 mm).</td></tr>
+              <tr><td><strong>Thickness t</strong></td><td>Độ dày tấm (mặc định 1,5 mm).</td></tr>
+              <tr><td><strong>Long way (LWD) runs</strong></td><td><em>Along the picked line</em>: bước dài chạy dọc đoạn 2 điểm. <em>Across the width</em>: bước dài chạy theo bề rộng.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Lưới phẳng, ô thoi. Mỗi dải là một Beam <code>PL&lt;dày&gt;*&lt;rộng&gt;</code> xiên; hai họ dải chồng lên nhau tại nút, và lưới được cắt đúng mép theo kích thước đã chọn. Sau khi bấm Apply, component báo kích thước ô trống và khối lượng ước tính; với 20×40×1,5×1,5 mm là ô trống khoảng 18,3 × 36,6 mm, khoảng 1,87 kg/m².</p>
+        <figure class="media">
+          <img src="img/wire-mesh/expanded-lwd-along.png" width="900" height="560" alt="Mẫu lưới dập giãn 200 x 100 mm, bước dài chạy dọc đoạn chọn" loading="lazy">
+          <figcaption>Mẫu 200 × 100 mm, 20 × 40 × 1,5 × 1,5, <em>Along the picked line</em>. Hình vẽ từ kết quả tính của component, không phải ảnh chụp Tekla.</figcaption>
+        </figure>
+        <figure class="media">
+          <img src="img/wire-mesh/expanded-lwd-across.png" width="900" height="560" alt="Mẫu lưới dập giãn cùng kích thước, bước dài chạy theo bề rộng" loading="lazy">
+          <figcaption>Cùng mẫu với <em>Across the width</em>. Hình vẽ từ kết quả tính của component, không phải ảnh chụp Tekla.</figcaption>
+        </figure>
+
+        <h2 id="gop-part">5. Gộp thành một part</h2>
+        <p>Mặc định mỗi dây là một part, lưới lớn có thể lên hàng nghìn part. Chọn <strong>Wires are = Merged (Part Add)</strong> ở tab Parts để Tekla gộp chúng bằng Part Add.</p>
+        <ul>
+          <li>Tekla bỏ qua việc hợp nhất khi một part quá phức tạp, nên lưới lớn được chia thành các khối (khoảng 2500 giao điểm với lưới thép hàn, khoảng 2000 nút với lưới dập giãn), mỗi khối là một part. Dây dọc bị cắt tại mối nối giữa hai khối.</li>
+          <li>Để hai lớp dây hợp nhất thật, chúng phải ăn vào nhau: giữ <strong>Layer overlap</strong> từ 1 mm trở lên. Để 0 (chỉ chạm mép) thì Tekla không hợp nhất, component thử vài lần rồi cảnh báo.</li>
+          <li>Component kiểm lại từng khối và thử lại với góc xoay mặt cắt khác khi Tekla chưa hợp nhất; hết lượt thử thì giữ khối cuối và hiện cảnh báo.</li>
+          <li>Với lưới dập giãn, đầu dải được kéo dài và thử lại cho tới khi hợp nhất, nên đầu dải ở mép tấm và ở mối nối khối có thể nhô ra khoảng 1–2 lần bề rộng dải.</li>
+        </ul>
+
+        <h2 id="gioi-han">6. Giới hạn</h2>
+        <ul>
+          <li>Mới thử trên Tekla 2017 SP4; Tekla 2016 và 2019–2026 chưa thử.</li>
+          <li>Lưới chỉ dựng trên đoạn thẳng nối 2 điểm, chưa theo đường gấp khúc.</li>
+          <li>Tối đa 4000 dây (hoặc 4000 dải) mỗi lần chạy; vượt thì không tạo gì và có cảnh báo.</li>
+          <li>Gộp một tấm rất dài theo chiều rộng (ví dụ 6 m) chạy chậm và có thể không hợp nhất hết. Dùng dây rời hoặc chia tấm nhỏ hơn.</li>
+          <li>Part đã gộp chưa được kiểm về đánh số, bản vẽ và xuất NC. Hãy thử trên một tấm trước khi làm cả dự án.</li>
+          <li>Lưới dập giãn là tấm phẳng với các dải thẳng xiên, không phải lưới nổi (raised).</li>
+        </ul>
+
+        <h2 id="cai-dat">7. Cài đặt</h2>
+        <ol class="steps">
+          <li>Tải gói <code>.tsep</code> ở mục <a href="#tai-ve">Tải về</a> bên dưới.</li>
+          <li>Nhấp đúp file <code>.tsep</code>, tick phiên bản Tekla rồi bấm <strong>Import</strong>. Gói được cài khi Tekla khởi động lần tiếp theo.</li>
+        </ol>
+
+        <h2 id="lich-su">8. Lịch sử phiên bản</h2>
+        <div class="table-wrap">
+          <table class="version-history">
+            <thead><tr><th>Phiên bản</th><th>Ngày</th><th>Sửa lỗi, nâng cấp</th></tr></thead>
+            <tbody>
+              <tr><td><strong>1.07</strong></td><td>30/12/2026</td><td>Giao diện: thêm ảnh minh hoạ cho Mesh type, Wires are, LWD runs, Tilt angle và hình cho tab Expanded; hộp thoại cao thêm để không bị cắt chữ.</td></tr>
+              <tr><td><strong>1.06</strong></td><td>30/12/2026</td><td>Sửa lỗi: lưới dập giãn bị đặt lệch hàng nghìn mm (trông như "không tạo ra lưới", dù thanh trạng thái báo đã tạo dải) khi mặt phẳng làm việc của model không phải mặt phẳng toàn cục. Lưới thép hàn không bị lỗi này.</td></tr>
+              <tr><td><strong>1.02–1.05</strong></td><td>30/12/2026</td><td>Thêm lưới dập giãn (Mesh type = Expanded metal, tab Expanded). Thêm ô Tilt angle, xoay mặt lưới quanh đoạn chọn, dùng cho cả hai loại lưới. Thêm tuỳ chọn gộp dây thành part bằng Part Add (Wires are = Merged, ô Layer overlap). Thêm ảnh minh hoạ trong hộp thoại và tab Expanded.</td></tr>
+              <tr><td><strong>1.01</strong></td><td>29/12/2026</td><td>Bản đầu tiên: lưới thép hàn dựng qua 2 điểm, đổi được bề rộng, hướng, khoảng cách (tâm–tâm hoặc ô trống thông thủy), profile dây dọc và dây ngang riêng, dây mép, hai lớp dây chạm nhau, một assembly hoặc part rời.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div lang="en" data-lang="en">
+        <header class="article-hero">
+          <div class="eyebrow">Tekla Component // Tekla Modeling</div>
+          <h1>Wire Mesh — Welded wire mesh and expanded metal in Tekla from two picked points</h1>
+          <p class="lead">Pick two points, enter the width, spacing and wire profile: the component builds the whole mesh from round beams (welded wire mesh) or sheet strands (expanded metal). Useful for railings, fences and guards.</p>
+          <ul class="meta-row">
+            <li>Version 1.07</li>
+            <li>Tekla 2016 or newer (tested on 2017)</li>
+            <li>Free, no activation</li>
+          </ul>
+          <div class="cta-row">
+            <a class="btn btn--primary" href="#tai-ve">⬇ Download Wire Mesh</a>
+            <a class="btn btn--ghost" href="#version-history">Version history</a>
+          </div>
+        </header>
+
+        <div class="callout">
+          <p><strong>Only tested on Tekla 2017 SP4 so far</strong></p>
+          <p>The package installs from Tekla 2016 but has only been tested on Tekla 2017 SP4. Other Tekla versions are untested; if you hit a problem, report it in the Zalo group at the end of the article. A large mesh creates thousands of objects, so save the model before running it.</p>
+        </div>
+
+        <figure class="media">
+          <img src="img/wire-mesh/tab-picture.png" width="620" height="431" alt="Wire Mesh dialog, Picture tab: width, wire spacing, wire profiles, mesh type and tilt angle" loading="lazy">
+          <figcaption>Picture tab: the main parameters of the mesh.</figcaption>
+        </figure>
+
+        <h2 id="how-to-use">1. How to use it</h2>
+        <ol class="steps">
+          <li>Open <em>Applications &amp; components</em>, find <strong>iVidLab Wire Mesh</strong> in the <strong>iViDLab</strong> group and run it.</li>
+          <li>In the dialog, set the width, spacing, wire profiles and options (see section 2).</li>
+          <li>Pick point 1, then point 2 in the model. The mesh is built on the line between the two points; the width is measured at right angles to that line, in the direction chosen in <strong>Width direction</strong>.</li>
+          <li>To change it, select the Wire Mesh component in the model, edit the dialog and click <strong>Modify</strong>; the mesh is rebuilt. Deleting the component deletes the mesh.</li>
+        </ol>
+        <p>The tool window is in English. One run builds at most 4000 wires (or 4000 strands for expanded metal); split a bigger mesh into several sheets.</p>
+
+        <h2 id="dialog">2. Dialog parameters</h2>
+
+        <h3>Picture tab</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Field</th><th>Meaning</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Mesh width</strong></td><td>Width of the mesh, measured at right angles to the line between the two points.</td></tr>
+              <tr><td><strong>Width direction</strong></td><td>Direction of the width: <em>Up (+Z)</em> and <em>Down (-Z)</em> in the vertical plane through the picked line; <em>Left</em> and <em>Right</em> in plan.</td></tr>
+              <tr><td><strong>Spacing along the line</strong></td><td>Spacing of the cross wires (running across the width), measured along the picked line.</td></tr>
+              <tr><td><strong>Spacing across the width</strong></td><td>Spacing of the longitudinal wires (running along the picked line), measured across the width.</td></tr>
+              <tr><td><strong>Longitudinal wire</strong></td><td>Profile of the longitudinal wires, for example <code>D4</code>, <code>D6</code>.</td></tr>
+              <tr><td><strong>Cross wire</strong></td><td>Profile of the cross wires. Leave empty to use the same as the longitudinal wire.</td></tr>
+              <tr><td><strong>Spacing is</strong></td><td><em>Centre to centre</em>: spacing from the axis of one wire to the next. <em>Clear opening (inside)</em>: enter the free gap between the edges of neighbouring wires; the component adds the wire diameter to get the axis spacing.</td></tr>
+              <tr><td><strong>Mesh type</strong></td><td><em>Welded wire mesh</em> or <em>Expanded metal</em> (set on the Expanded tab).</td></tr>
+              <tr><td><strong>Tilt angle (deg)</strong></td><td>Turns the mesh about the picked line, right-hand rule from point 1 to point 2. 0 means no turn. Applies to both mesh types.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Options tab</h3>
+        <figure class="media">
+          <img src="img/wire-mesh/tab-options.png" width="620" height="431" alt="Wire Mesh dialog, Options tab: Edge wires and Wire layers" loading="lazy">
+          <figcaption>Options tab: how edge wires are placed and how the two wire layers lie.</figcaption>
+        </figure>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Field and choice</th><th>Meaning</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Edge wires</strong><br><em>Exact spacing + edge wire</em></td><td>Default: wires every spacing, plus one on the far edge when a rest is left.</td></tr>
+              <tr><td><strong>Edge wires</strong><br><em>Even spacing</em></td><td>The spacing is adjusted a little so the wires divide the width evenly, with a wire on both edges.</td></tr>
+              <tr><td><strong>Edge wires</strong><br><em>Exact spacing only</em></td><td>Wires every spacing; the rest at the far edge is left empty.</td></tr>
+              <tr><td><strong>Wire layers</strong><br><em>Touching layers</em></td><td>Default: the two wire layers lie against each other, axes (d1 + d2) / 2 apart. The diameters come from the profile names (D4, D6…); if one cannot be read, the wires share a plane and a warning is given.</td></tr>
+              <tr><td><strong>Wire layers</strong><br><em>Same plane</em></td><td>Both layers in one plane, with no offset.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Parts tab</h3>
+        <figure class="media">
+          <img src="img/wire-mesh/tab-parts.png" width="620" height="431" alt="Wire Mesh dialog, Parts tab: material, name, prefixes, assembly and Wires are" loading="lazy">
+          <figcaption>Parts tab: part properties and how the wires are merged.</figcaption>
+        </figure>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Field</th><th>Meaning</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Material, Name, Class, Finish</strong></td><td>Properties given to the parts of the mesh.</td></tr>
+              <tr><td><strong>Part prefix / start number, Assembly prefix / start number</strong></td><td>Prefix and start number used when numbering parts and assemblies.</td></tr>
+              <tr><td><strong>Assembly</strong></td><td><em>One assembly (all wires)</em>: all wires in one assembly. <em>Loose parts (no assembly)</em>: separate parts.</td></tr>
+              <tr><td><strong>Wires are</strong></td><td><em>Separate beams</em> (default): every wire is a round beam. <em>Merged (Part Add)</em>: wires are merged into big parts, see section 5.</td></tr>
+              <tr><td><strong>Layer overlap (mm)</strong></td><td>How far the two wire layers bite into each other when merging (default 1 mm). The distance between the layer axes is (d1 + d2) / 2 minus this value. Only used with <em>Merged</em> and <em>Touching layers</em>.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="welded">3. Welded wire mesh</h2>
+        <p>This is the default type. Longitudinal wires run along the line between the two points, cross wires run across the width; each wire is a round beam with a middle–middle position. The two families have their own profiles, so you can build D4 one way and D6 the other. Enter the spacing centre to centre or as a clear opening, and set how the edge wires are placed on the Options tab.</p>
+
+        <h2 id="expanded">4. Expanded metal</h2>
+        <p>Set <em>Mesh type = Expanded metal</em> on the Picture tab, then fill in the Expanded tab. Width, direction and tilt angle are shared with the Picture tab; the spacing and wire profiles of the Picture tab are not used for this type.</p>
+        <figure class="media">
+          <img src="img/wire-mesh/tab-expanded.png" width="620" height="431" alt="Wire Mesh dialog, Expanded tab: SWD, LWD, strand width, thickness and LWD direction" loading="lazy">
+          <figcaption>Expanded tab: diamond pitch, strand size and long-way direction.</figcaption>
+        </figure>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Field</th><th>Meaning</th></tr></thead>
+            <tbody>
+              <tr><td><strong>SWD (short way)</strong></td><td>Short pitch of the diamond, measured centre to centre of the bonds (default 20 mm).</td></tr>
+              <tr><td><strong>LWD (long way)</strong></td><td>Long pitch of the diamond (default 40 mm).</td></tr>
+              <tr><td><strong>Strand width b</strong></td><td>Width of one strand in the plane of the sheet (default 1.5 mm).</td></tr>
+              <tr><td><strong>Thickness t</strong></td><td>Thickness of the sheet (default 1.5 mm).</td></tr>
+              <tr><td><strong>Long way (LWD) runs</strong></td><td><em>Along the picked line</em>: the long pitch runs along the picked line. <em>Across the width</em>: the long pitch runs across the width.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The mesh is flat, with diamond openings. Every strand is a slanted beam <code>PL&lt;thickness&gt;*&lt;width&gt;</code>; the two strand families overlap at the bonds, and the mesh is cut off exactly at the edge of the size you chose. After you click Apply, the component reports the opening size and an estimated weight; for 20×40×1.5×1.5 mm that is an opening of about 18.3 × 36.6 mm and about 1.87 kg/m².</p>
+        <figure class="media">
+          <img src="img/wire-mesh/expanded-lwd-along.png" width="900" height="560" alt="Expanded metal sample, 200 x 100 mm, long way along the picked line" loading="lazy">
+          <figcaption>200 × 100 mm sample, 20 × 40 × 1.5 × 1.5, <em>Along the picked line</em>. Drawn from the component's calculated result, not a Tekla screenshot.</figcaption>
+        </figure>
+        <figure class="media">
+          <img src="img/wire-mesh/expanded-lwd-across.png" width="900" height="560" alt="Expanded metal sample of the same size, long way across the width" loading="lazy">
+          <figcaption>The same sample with <em>Across the width</em>. Drawn from the component's calculated result, not a Tekla screenshot.</figcaption>
+        </figure>
+
+        <h2 id="merge">5. Merging into one part</h2>
+        <p>By default every wire is its own part, so a large mesh can be thousands of parts. Set <strong>Wires are = Merged (Part Add)</strong> on the Parts tab to have Tekla merge them with Part Add.</p>
+        <ul>
+          <li>Tekla silently skips the merge when a part is too complex, so a large mesh is split into blocks (about 2500 crossings for welded mesh, about 2000 bonds for expanded metal), each block being one part. Longitudinal wires are cut at the joint between two blocks.</li>
+          <li>For the two wire layers to really fuse they must overlap: keep <strong>Layer overlap</strong> at 1 mm or more. With 0 (edges just touching) Tekla does not fuse them; the component tries a few times and then warns.</li>
+          <li>The component checks each block and retries with another section rotation when Tekla did not fuse it; when the tries run out it keeps the last block and shows a warning.</li>
+          <li>For expanded metal, strand ends are extended and retried until the merge works, so strand ends at the sheet edge and at block joints may stick out by about 1–2 strand widths.</li>
+        </ul>
+
+        <h2 id="limits">6. Limitations</h2>
+        <ul>
+          <li>Tested on Tekla 2017 SP4 only; Tekla 2016 and 2019–2026 are untested.</li>
+          <li>The mesh is built on a straight line between two points, not along a polyline.</li>
+          <li>At most 4000 wires (or 4000 strands) per run; beyond that nothing is created and a warning is given.</li>
+          <li>Merging a very long sheet across its width (for example 6 m) is slow and may not fuse everything. Use separate wires or split the sheet.</li>
+          <li>Merged parts have not been checked for numbering, drawings and NC output. Try one sheet before using it across a project.</li>
+          <li>Expanded metal is a flat sheet of straight slanted strands, not raised expanded metal.</li>
+        </ul>
+
+        <h2 id="install">7. Installing</h2>
+        <ol class="steps">
+          <li>Download the <code>.tsep</code> package in the <a href="#tai-ve">Download</a> section below.</li>
+          <li>Double-click the <code>.tsep</code> file, tick your Tekla version and click <strong>Import</strong>. The package is installed the next time Tekla starts.</li>
+        </ol>
+
+        <h2 id="version-history">8. Version history</h2>
+        <div class="table-wrap">
+          <table class="version-history">
+            <thead><tr><th>Version</th><th>Date</th><th>Fixes and upgrades</th></tr></thead>
+            <tbody>
+              <tr><td><strong>1.07</strong></td><td>30 Dec 2026</td><td>Dialog: added pictures for Mesh type, Wires are, LWD runs and Tilt angle, plus a picture on the Expanded tab; the dialog is taller so no text is cut off.</td></tr>
+              <tr><td><strong>1.06</strong></td><td>30 Dec 2026</td><td>Fix: expanded metal was placed thousands of mm off (it looked as if "no mesh was created" although the status bar reported the strands) when the model's work plane was not the global plane. Welded mesh was not affected.</td></tr>
+              <tr><td><strong>1.02–1.05</strong></td><td>30 Dec 2026</td><td>Added expanded metal (Mesh type = Expanded metal, Expanded tab). Added the Tilt angle field, turning the mesh about the picked line, for both mesh types. Added the option to merge wires into parts with Part Add (Wires are = Merged, Layer overlap field). Added pictures in the dialog and the Expanded tab.</td></tr>
+              <tr><td><strong>1.01</strong></td><td>29 Dec 2026</td><td>First release: welded wire mesh built from two points, with adjustable width, direction, spacing (centre to centre or clear opening), separate longitudinal and cross wire profiles, edge wires, two touching wire layers, and one assembly or loose parts.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <section aria-labelledby="tai-ve">
+        <h2 id="tai-ve"><span lang="vi" data-lang="vi">Tải về</span><span lang="en" data-lang="en">Download</span></h2>
+        <div data-peb-download="/tekla/component/downloads-wire-mesh.json"></div>
+
+        <div class="key-card">
+          <img class="key-card__qr" src="/tekla/peb-member/img/zalo-group-qr.png" width="516" height="516" alt="Mã QR nhóm Zalo người dùng iViDLab" loading="lazy">
+          <div class="key-card__body">
+            <p class="key-card__title"><span lang="vi" data-lang="vi">Nhóm Zalo người dùng iViDLab</span><span lang="en" data-lang="en">iViDLab user group on Zalo</span></p>
+            <p lang="vi" data-lang="vi">Quét mã QR hoặc bấm nút bên cạnh để vào nhóm: hỏi đáp khi sử dụng, báo lỗi và nhận thông báo bản cập nhật mới.</p>
+            <p lang="en" data-lang="en">Scan the QR code or use the button to join the group: usage questions, bug reports and new release announcements.</p>
+          </div>
+          <div class="key-card__actions">
+            <a class="btn btn--zalo" href="https://zalo.me/g/jqsxa7ptubdcqxf5inwz" target="_blank" rel="noopener"><span lang="vi" data-lang="vi">Vào nhóm Zalo</span><span lang="en" data-lang="en">Join the Zalo group</span></a>
+            <button type="button" class="btn btn--ghost" data-copy="https://zalo.me/g/jqsxa7ptubdcqxf5inwz"><span lang="vi" data-lang="vi">Chép link nhóm</span><span lang="en" data-lang="en">Copy group link</span></button>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-card__body">
+            <p class="key-card__title"><span lang="vi" data-lang="vi">Liên hệ iViDLab</span><span lang="en" data-lang="en">Contact iViDLab</span></p>
+            <p lang="vi" data-lang="vi">Theo dõi fanpage Facebook hoặc gửi email để được hỗ trợ và góp ý.</p>
+            <p lang="en" data-lang="en">Follow the Facebook page or send an email for support and feedback.</p>
+          </div>
+          <div class="key-card__actions">
+            <a class="btn btn--facebook" href="https://www.facebook.com/people/IVidLab/61594900149481/" target="_blank" rel="noopener"><span lang="vi" data-lang="vi">Fanpage Facebook</span><span lang="en" data-lang="en">Facebook page</span></a>
+            <a class="btn btn--ghost" href="mailto:ividlab.com@gmail.com">ividlab.com@gmail.com</a>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <section class="related" hidden>
+      <div class="related__head">
+        <h2><span lang="vi" data-lang="vi">Bài viết khác trong chuyên mục</span><span lang="en" data-lang="en">More in this category</span></h2>
+        <a class="related__all" href="/tekla-component/"><span lang="vi" data-lang="vi">Xem tất cả →</span><span lang="en" data-lang="en">View all →</span></a>
+      </div>
+      <div class="related-grid" data-peb-posts="/tekla/component/posts.json"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="/">iViD<span>Lab</span></a>
+    <p>© 2026 iViDLab. All rights reserved.</p>
+    <p><a href="/privacy/"><span lang="vi" data-lang="vi">Chính sách bảo mật</span><span lang="en" data-lang="en">Privacy policy</span></a></p>
+  </footer>
+
+</body>
+</html>
